@@ -24,7 +24,7 @@ Vendor datasheets are not stored in this repository. Links to the main parts are
 
 | Ref | Part | Manufacturer | Datasheet |
 |---|---|---|---|
-| U201 | MPQ4242GVE-AEC1 (USB PD buck controller) | MPS | — |
+| U201 | MPQ4242BGVE-0000-AEC1 (USB PD buck-boost) | MPS | [product page](https://www.monolithicpower.com/en/mpq4242b-aec1.html) |
 | Q201 | NTTFS5D1N06HLTAG (high-side FET) | onsemi | — |
 | U202 | TPD4E05U06DQA (USB ESD) | Texas Instruments | [tpd4e05u06.pdf](https://www.ti.com/lit/ds/symlink/tpd4e05u06.pdf) |
 | J201 | UJ20-C-H-G-SMT-1-P16-TR (USB-C receptacle) | Same Sky | — |

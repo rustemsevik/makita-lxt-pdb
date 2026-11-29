@@ -1265,7 +1265,7 @@
 			(color 0 0 0 0.0000)
 		)
 		(uuid "7e61040e-4801-4cf1-86ef-45b5259b98ee")
-		(property "Sheetname" "USB-PD"
+		(property "Sheetname" "100W USB-C PD"
 			(at 177.8 100.8884 0)
 			(effects
 				(font

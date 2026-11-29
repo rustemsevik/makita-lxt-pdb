@@ -12,7 +12,7 @@ and will also carry the on-board DC/DC converters.
 | Block | Sheet | Status |
 |---|---|---|
 | Protection (TPS12120-Q1 high-side switch) | `hardware/sheets/protection.kicad_sch` | Schematic done |
-| USB-C PD output (MPQ4242) | `hardware/sheets/usb_pd.kicad_sch` | Schematic adapted, values not reviewed yet |
+| 100W USB-C PD output (MPQ4242B) | `hardware/sheets/usb_pd.kicad_sch` | Schematic done |
 | Other DC/DC converters | — | Not started |
 | PCB layout | `hardware/makita_lxt_pdb.kicad_pcb` | Not started |
 
@@ -21,8 +21,8 @@ and will also carry the on-board DC/DC converters.
 ```
  Makita LXT pack        Protection (TPS12120-Q1)                 Outputs
  J1 BAT+ ──VBAT──► [ UVLO ─ precharge (Q103) ─ main FET (Q101) ] ──VOUT──► J3/J4 XT30 (loads)
- J2 BAT- ──GND                      │                             └──────► DC/DC converters (planned)
-                                    └─ EN_LOADS ──────────────────────────► converter enables (planned)
+ J2 BAT- ──GND                      │                             └──────► 100W USB-C PD (MPQ4242B)
+                                    └─ EN_LOADS ──────────────────────────► converter EN pins
 ```
 
 ## Protection features
