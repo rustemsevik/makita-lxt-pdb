@@ -1,0 +1,28 @@
+# Datasheets
+
+Vendor datasheets are not stored in this repository. Links to the main parts are listed below.
+
+## Protection sheet (`hardware/sheets/protection.kicad_sch`)
+
+| Ref | Part | Manufacturer | Datasheet |
+|---|---|---|---|
+| U101 | TPS12120QRGERQ1 (high-side switch controller) | Texas Instruments | [tps1212-q1.pdf](https://www.ti.com/lit/ds/symlink/tps1212-q1.pdf) |
+| Q101 | IAUAN04S7N004AUMA1 (main FET, 40 V) | Infineon | [datasheet](https://www.infineon.com/assets/row/public/documents/10/49/infineon-iauan04s7n004-datasheet-cn.pdf) |
+| Q103 | BUK7Y12-40EX (precharge FET) | Nexperia | [BUK7Y12-40E.pdf](https://assets.nexperia.com/documents/data-sheet/BUK7Y12-40E.pdf) |
+| R103 | PEWM1216FL500K9 (0.5 mΩ shunt) | RESI | — |
+| R115 | CRCW25121R00FKEGHP (1 Ω pulse-proof) | Vishay Dale | [crcwhpe3.pdf](https://www.vishay.com/docs/20043/crcwhpe3.pdf) |
+| RT101 | NCU18XH103F6SRB (10 k NTC) | Murata | [L0770E.pdf](https://www.murata.com/en-us/products/productdata/8796836233246/L0770E.pdf) |
+| D101, D104 | SZ1SMC22AT3G / SZ1SMC24AT3G (TVS) | Littelfuse | [SZ1SMCxxA](https://www.littelfuse.com/media?resourcetype=datasheets&itemid=EF14A087-3CB0-42B5-9558-C6C6434E3449&filename=Littelfuse-TVS-Diode-SZ1SMCxxA-Datasheet) |
+| D102 | SS10P4HM3_A/H (Schottky) | Vishay | [ss10p4.pdf](https://www.vishay.com/docs/88983/ss10p4.pdf) |
+| D103 | SZBZX84C15LT1G (15 V zener) | onsemi | [bzx84c2v4lt1-d.pdf](https://www.onsemi.com/pdf/datasheet/bzx84c2v4lt1-d.pdf) |
+| D105 | SBAS16LT1G | onsemi | [bas16lt1-d.pdf](https://www.onsemi.com/pdf/datasheet/bas16lt1-d.pdf) |
+| D108 | SML-D12P8WT86C (green LED) | Rohm | [datasheet](https://www.rohm.com/datasheet?p=SML-D12P8W(C)) |
+| Q104 | SBC857BLT1G | onsemi | [bc856alt1-d.pdf](https://www.onsemi.com/pdf/datasheet/bc856alt1-d.pdf) |
+| Q105 | SBC847BLT1G | onsemi | [bc846alt1-d.pdf](https://www.onsemi.com/pdf/datasheet/bc846alt1-d.pdf) |
+
+## Root sheet
+
+| Ref | Part | Manufacturer | Datasheet |
+|---|---|---|---|
+| J1, J2 | KLS8-01128-PC-250A (battery terminal) | KLS | — |
+| J3, J4 | XT30 (output to ODrives) | Amass | — |

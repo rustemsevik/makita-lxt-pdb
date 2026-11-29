@@ -1,0 +1,195 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<title>Makita PDB Flowchart</title>
+<style>
+  @page { size: A4; margin: 10mm; }
+  body { font-family: "DejaVu Sans", Arial, sans-serif; color: #1d1d1f; background: #fff; margin: 0; }
+  h1 { font-size: 15pt; margin: 0 0 2px; }
+  .sub { color: #555; font-size: 8.5pt; margin-bottom: 6px; }
+  svg { width: 100%; height: auto; display: block; }
+  svg text { font-family: "DejaVu Sans", Arial, sans-serif; }
+  .t { font-size: 12.5px; fill: #1d1d1f; }
+  .tb { font-size: 13px; font-weight: bold; fill: #1d1d1f; }
+  .lbl { font-size: 11.5px; fill: #1f5fa8; font-weight: bold; }
+  .box { fill: #f8fafc; stroke: #1f5fa8; stroke-width: 1.4; }
+  .state { fill: #eef5ff; stroke: #1f5fa8; stroke-width: 2.2; }
+  .fault { fill: #fff3f2; stroke: #b3261e; stroke-width: 2.2; }
+  .uvlo { fill: #fffaf0; stroke: #a45a00; stroke-width: 2.2; }
+  .dec { fill: #fff; stroke: #1d1d1f; stroke-width: 1.4; }
+  .term { fill: #1f5fa8; stroke: none; }
+  .ar { fill: none; stroke: #333; stroke-width: 1.5; marker-end: url(#a); }
+  .arr { fill: none; stroke: #b3261e; stroke-width: 1.5; marker-end: url(#ar); }
+  .aro { fill: none; stroke: #a45a00; stroke-width: 1.5; marker-end: url(#ao); }
+  .on { fill: #2ea043; stroke: #145c24; }
+  .off { fill: #c8ccd2; stroke: #777; }
+</style>
+</head>
+<body>
+<h1>Makita 5S PDB – Sistem Akışı</h1>
+<div class="sub">TPS12120-Q1 · UVLO 16.1 / 14.9 V · I²t 50 A · SCP 80 A · Latch-off · Güncel şematik (VOUT LED, TP102 = FLT) · 2026-11-26</div>
+<svg viewBox="0 0 1000 1190" xmlns="http://www.w3.org/2000/svg">
+<defs>
+  <marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#333"/></marker>
+  <marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b3261e"/></marker>
+  <marker id="ao" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#a45a00"/></marker>
+</defs>
+
+<!-- N1 start -->
+<rect class="term" x="380" y="10" width="240" height="40" rx="20"/>
+<text x="500" y="35" text-anchor="middle" style="font-size:13px;font-weight:bold;fill:#fff">Pack takılı, SW101 OFF</text>
+<path class="ar" d="M500,50 V88"/>
+
+<!-- N2 storage -->
+<rect class="state" x="330" y="90" width="340" height="78" rx="6"/>
+<circle class="off" cx="652" cy="106" r="7"/>
+<text x="500" y="112" text-anchor="middle" class="tb">STORAGE</text>
+<text x="500" y="131" text-anchor="middle" class="t">EN/UVLO &lt; 0.3 V → U101 shutdown</text>
+<text x="500" y="148" text-anchor="middle" class="t">Q101, Q103 kapalı · VOUT = 0 · LED sönük</text>
+<text x="500" y="163" text-anchor="middle" class="t">Battery'den ~1–5 µA</text>
+<path class="ar" d="M500,168 V194"/>
+<text x="508" y="186" class="lbl">SW101 ON</text>
+
+<!-- N3 -->
+<rect class="box" x="330" y="196" width="340" height="42" rx="4"/>
+<text x="500" y="214" text-anchor="middle" class="t">SW_EN = VBAT → EN/UVLO divider, INP high</text>
+<text x="500" y="231" text-anchor="middle" class="t">Q104/Q105: EN_LOADS low (converter'lar kapalı)</text>
+<path class="ar" d="M500,238 V256"/>
+
+<!-- N4 decision -->
+<polygon class="dec" points="500,258 630,303 500,348 370,303"/>
+<text x="500" y="300" text-anchor="middle" class="tb">VBAT &gt; 16.1 V ?</text>
+<text x="500" y="317" text-anchor="middle" class="t">(UVLO rising)</text>
+<path class="ar" d="M500,348 V380"/>
+<text x="508" y="368" class="lbl">Evet</text>
+<path class="aro" d="M370,303 H170 V398"/>
+<text x="300" y="296" class="lbl" style="fill:#a45a00">Hayır</text>
+
+<!-- N5 -->
+<rect class="box" x="330" y="382" width="340" height="44" rx="4"/>
+<text x="500" y="400" text-anchor="middle" class="t">Charge pump CBST'yi doldurur (~13 ms)</text>
+<text x="500" y="418" text-anchor="middle" class="t">Bu sırada FLT kısa süre low (TP102'de görülür)</text>
+<path class="ar" d="M500,426 V452"/>
+
+<!-- N6 precharge -->
+<rect class="state" x="330" y="454" width="340" height="96" rx="6"/>
+<circle class="on" cx="652" cy="470" r="7"/>
+<text x="500" y="476" text-anchor="middle" class="tb">PRECHARGE (LPM)</text>
+<text x="500" y="495" text-anchor="middle" class="t">G 100 µA → Q103 lineer açılır (R115 üzerinden)</text>
+<text x="500" y="512" text-anchor="middle" class="t">VOUT 45–70 V/s yükselir (0.3–0.46 s)</text>
+<text x="500" y="529" text-anchor="middle" class="t">LED VOUT ile birlikte yanmaya başlar</text>
+<text x="500" y="545" text-anchor="middle" class="t">Inrush 10 mF'ta ≤ 0.7 A (&lt; 2 A LPM SC)</text>
+<path class="ar" d="M500,550 V574"/>
+
+<!-- N7 decision -->
+<polygon class="dec" points="500,576 640,621 500,666 360,621"/>
+<text x="500" y="615" text-anchor="middle" class="tb">Kısa devre / &gt; 2 A ?</text>
+<text x="500" y="633" text-anchor="middle" class="t">V(DRN − CS2N) &gt; 2 V</text>
+<path class="ar" d="M500,666 V696"/>
+<text x="508" y="686" class="lbl">Hayır</text>
+<path class="arr" d="M640,621 H758"/>
+<text x="650" y="612" class="lbl" style="fill:#b3261e">Evet</text>
+<text x="650" y="640" class="t" style="font-size:10.5px;fill:#b3261e">Q101 zorla açılır</text>
+<text x="650" y="654" class="t" style="font-size:10.5px;fill:#b3261e">→ SCP ≤ 5 µs</text>
+
+<!-- N8 -->
+<rect class="box" x="330" y="698" width="340" height="62" rx="4"/>
+<text x="500" y="716" text-anchor="middle" class="t">G_GOOD: VOUT ≈ VBAT · Q104 kapanır</text>
+<text x="500" y="734" text-anchor="middle" class="t">+0.1 s (R120·C112) → Q105 EN_LOADS'u bırakır</text>
+<text x="500" y="752" text-anchor="middle" class="t">Converter'lar başlar</text>
+<path class="ar" d="M500,760 V782"/>
+
+<!-- N9 decision -->
+<polygon class="dec" points="500,784 630,829 500,874 370,829"/>
+<text x="500" y="825" text-anchor="middle" class="tb">Yük &gt; 0.2 A ?</text>
+<text x="500" y="843" text-anchor="middle" class="t">(V_LWU 0.2 V / R115 1 Ω)</text>
+<path class="ar" d="M500,874 V904"/>
+<text x="508" y="894" class="lbl">Evet</text>
+<path class="ar" d="M370,829 H282"/>
+<text x="296" y="822" class="lbl">Hayır</text>
+
+<!-- LPM idle (left) -->
+<rect class="state" x="60" y="780" width="220" height="100" rx="6"/>
+<circle class="on" cx="264" cy="796" r="7"/>
+<text x="170" y="802" text-anchor="middle" class="tb">LPM BEKLEME</text>
+<text x="170" y="821" text-anchor="middle" class="t">Q103 yükü taşır (≤ 0.2 A)</text>
+<text x="170" y="838" text-anchor="middle" class="t">Q101 kapalı · U101 20–24 µA</text>
+<text x="170" y="855" text-anchor="middle" class="t">Toplam ~1.7–2.4 mA</text>
+<text x="170" y="872" text-anchor="middle" class="t">UVLO aktif</text>
+<path class="ar" d="M170,880 V945 H328"/>
+<text x="180" y="935" class="lbl">yük &gt; 0.2 A</text>
+
+<!-- N10 active -->
+<rect class="state" x="330" y="906" width="340" height="84" rx="6"/>
+<circle class="on" cx="652" cy="922" r="7"/>
+<text x="500" y="928" text-anchor="middle" class="tb">ACTIVE</text>
+<text x="500" y="947" text-anchor="middle" class="t">GATE Q101'i açar (4–5.5 µs)</text>
+<text x="500" y="964" text-anchor="middle" class="t">+9–15 µs sonra G Q103'ü kapatır</text>
+<text x="500" y="981" text-anchor="middle" class="t">Q101, SW101 kapanana kadar açık kalır</text>
+<path class="ar" d="M500,990 V1016"/>
+
+<!-- N11 monitor -->
+<rect class="box" x="330" y="1018" width="340" height="60" rx="4" style="stroke-dasharray:5 3"/>
+<text x="500" y="1040" text-anchor="middle" class="tb">Sürekli koruma izleme</text>
+<text x="500" y="1058" text-anchor="middle" class="t">SCP · I²t · NTC · UVLO</text>
+<text x="500" y="1073" text-anchor="middle" class="t" style="font-size:11px">(sorun yoksa ACTIVE'de kal)</text>
+<path class="ar" d="M640,1018 V992"/>
+<text x="590" y="1009" class="lbl" style="font-size:10.5px">normal</text>
+
+<!-- to fault -->
+<path class="arr" d="M670,1048 H870 V742"/>
+<text x="682" y="1040" class="lbl" style="fill:#b3261e;font-size:11px">I &gt; 80 A (≤ 5 µs)</text>
+<text x="880" y="900" class="t" style="font-size:10.5px;fill:#b3261e">I²t: 50 A üstü</text>
+<text x="880" y="914" class="t" style="font-size:10.5px;fill:#b3261e">(55 A 1.27 s,</text>
+<text x="880" y="928" class="t" style="font-size:10.5px;fill:#b3261e">72 A 0.23 s)</text>
+<text x="880" y="948" class="t" style="font-size:10.5px;fill:#b3261e">NTC &gt; ~100 °C</text>
+
+<!-- to UVLO -->
+<path class="aro" d="M330,1048 H35 V480 H58"/>
+<text x="120" y="1040" class="lbl" style="fill:#a45a00;font-size:11px">VBAT &lt; 14.9 V</text>
+
+<!-- FAULT box (right) -->
+<rect class="fault" x="760" y="560" width="225" height="180" rx="6"/>
+<circle class="off" cx="969" cy="576" r="7"/>
+<text x="872" y="582" text-anchor="middle" class="tb" style="fill:#b3261e">FAULT (latch-off)</text>
+<text x="872" y="604" text-anchor="middle" class="t">Q101 + Q103 kapalı</text>
+<text x="872" y="622" text-anchor="middle" class="t">VOUT = 0 · LED sönük</text>
+<text x="872" y="640" text-anchor="middle" class="t">FLT low (TP102)</text>
+<text x="872" y="658" text-anchor="middle" class="t">EN_LOADS low (Q104/Q105)</text>
+<text x="872" y="680" text-anchor="middle" class="t" style="font-size:11.5px">Kendiliğinden</text>
+<text x="872" y="696" text-anchor="middle" class="t" style="font-size:11.5px">yeniden denemez</text>
+<text x="872" y="718" text-anchor="middle" class="t" style="font-size:11.5px">Reset: SW101 OFF → ON</text>
+<path class="arr" d="M872,560 V129 H672"/>
+<text x="880" y="300" class="lbl" style="fill:#b3261e">SW101 OFF</text>
+<text x="880" y="315" class="lbl" style="fill:#b3261e">(reset)</text>
+
+<!-- UVLO box (left) -->
+<rect class="uvlo" x="60" y="400" width="220" height="168" rx="6"/>
+<circle class="off" cx="264" cy="416" r="7"/>
+<text x="170" y="422" text-anchor="middle" class="tb" style="fill:#a45a00">UVLO (pack boş)</text>
+<text x="170" y="443" text-anchor="middle" class="t">Q101 + Q103 kapalı</text>
+<text x="170" y="460" text-anchor="middle" class="t">VOUT = 0 · LED sönük</text>
+<text x="170" y="477" text-anchor="middle" class="t">ODrive + converter'lar</text>
+<text x="170" y="493" text-anchor="middle" class="t">tamamen kesik</text>
+<text x="170" y="512" text-anchor="middle" class="t">Battery'den ~60–85 µA</text>
+<text x="170" y="530" text-anchor="middle" class="t" style="font-size:11.5px">(divider + Q104 yolu + U101)</text>
+<text x="170" y="554" text-anchor="middle" class="t" style="font-size:11.5px">Çözüm: SW101 OFF, şarj et</text>
+<path class="aro" d="M280,412 H328"/>
+<text x="286" y="378" class="lbl" style="fill:#a45a00;font-size:10.5px">VBAT &gt;</text>
+<text x="286" y="392" class="lbl" style="fill:#a45a00;font-size:10.5px">16.1 V</text>
+
+<!-- legend -->
+<g transform="translate(20,1110)">
+  <rect x="0" y="0" width="960" height="72" rx="6" fill="#f8fafc" stroke="#c8ccd2"/>
+  <circle class="on" cx="20" cy="20" r="7"/><text x="34" y="25" class="t">LED yanık (VOUT var)</text>
+  <circle class="off" cx="220" cy="20" r="7"/><text x="234" y="25" class="t">LED sönük</text>
+  <rect class="state" x="350" y="11" width="22" height="16" rx="3"/><text x="380" y="25" class="t">Kararlı durum</text>
+  <rect class="fault" x="520" y="11" width="22" height="16" rx="3"/><text x="550" y="25" class="t">Fault</text>
+  <rect class="uvlo" x="630" y="11" width="22" height="16" rx="3"/><text x="660" y="25" class="t">UVLO</text>
+  <text x="14" y="50" class="t" style="font-size:11.5px">• Her durumdan SW101 OFF → STORAGE (EN &lt; 0.3 V, INP düşen kenar). Fault'u sadece SW101 OFF → ON siler.</text>
+  <text x="14" y="66" class="t" style="font-size:11.5px">• SW101 ON ve LED sönükse: fault veya boş pack. Ayırmak için TP102 ölç (low = fault).</text>
+</g>
+</svg>
+</body>
+</html>

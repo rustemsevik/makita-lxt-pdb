@@ -1,0 +1,24 @@
+# KiCad temporary / per-user files
+*.kicad_prl
+*.lck
+*.bak
+*-bak
+*-backups/
+_autosave-*
+\#auto_saved_files\#
+fp-info-cache
+~*.lck
+
+# Fabrication scratch output (release files go to outputs/ on purpose)
+*.zip
+gerber/
+*-gerbers/
+
+# Vendor datasheets: links are in datasheets.md instead
+datasheets/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

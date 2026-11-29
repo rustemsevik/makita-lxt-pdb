@@ -1,0 +1,191 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<title>Makita PDB Tasarım Raporu</title>
+<style>
+  @page { size: A4; margin: 16mm 14mm; }
+  body { font-family: "DejaVu Sans", Arial, sans-serif; font-size: 10pt; line-height: 1.45; color: #1d1d1f; background: #fff; }
+  h1 { font-size: 18pt; margin: 0 0 4px; }
+  h2 { font-size: 13pt; margin: 22px 0 6px; border-bottom: 2px solid #1f5fa8; padding-bottom: 2px; color: #1f5fa8; }
+  h3 { font-size: 11pt; margin: 14px 0 4px; }
+  .sub { color: #555; margin-bottom: 12px; }
+  table { border-collapse: collapse; width: 100%; margin: 6px 0 10px; font-size: 8.8pt; page-break-inside: auto; }
+  tr { page-break-inside: avoid; }
+  th, td { border: 1px solid #c8ccd2; padding: 3px 5px; vertical-align: top; text-align: left; }
+  th { background: #eef2f7; }
+  code { font-family: "DejaVu Sans Mono", monospace; font-size: 8.8pt; background: #f3f4f6; padding: 0 2px; }
+  .ok { color: #13703a; font-weight: bold; }
+  .warn { color: #a45a00; font-weight: bold; }
+  .bad { color: #b3261e; font-weight: bold; }
+  .box { border: 1px solid #c8ccd2; border-left: 4px solid #1f5fa8; padding: 6px 10px; margin: 8px 0; background: #f8fafc; }
+  .box.w { border-left-color: #a45a00; background: #fffaf2; }
+  .box.r { border-left-color: #b3261e; background: #fff6f5; }
+  ul { margin: 4px 0 8px 18px; padding: 0; }
+  li { margin: 2px 0; }
+</style>
+</head>
+<body>
+
+<h1>Makita 5S PDB – Elektriksel Tasarım Raporu</h1>
+<div class="sub">Şematik: <code>makita_pdb.kicad_sch</code> (2026-11-17 kullanıcı yerleşimi) · Controller: TPS12120-Q1 (SLUSFL9) · Tarih: 2026-11-20</div>
+
+<h2>1. Özet</h2>
+<div class="box">
+<b>Genel sonuç:</b> Tasarım TPS1212-Q1 datasheet'indeki Typical Application 2 (bypass FET ile bulk capacitor charging + automatic load wakeup) ile uyumlu. Tüm controller pin'leri Recommended Operating Conditions içinde, ERC 0 hata.
+Hesaplanan koruma eşikleri hedeflerle örtüşüyor: I²t start 50 A, SCP 80 A, UVLO 16.1/14.9 V, OT ≈100 °C.
+</div>
+<div class="box"><b>Derin deşarj:</b> SW101 açık unutulsa bile UVLO (14.9 V) sonrası battery'den çekiş ~60–85 µA. Tek LED VOUT'tan beslenir, UVLO/fault'ta kendiliğinden söner ve akım çekmez. Kalan ~150–250 mAh pay ~2.5–4 ayda biter, yani pack self-discharge'ı ile aynı mertebe (bkz. 3.9 ve 5).</div>
+
+<h2>2. Sistem Davranışı (Sıralı)</h2>
+<ol>
+<li><b>SW101 kapalı (storage):</b> SW_EN ≈ 0 V, yani EN/UVLO &lt; 0.3 V ve controller shutdown'da (0.9–3.4 µA). VS doğrudan VBAT'tan beslenir (R108). Battery'den çekilen toplam akım birkaç µA (controller + TVS/cap kaçağı).</li>
+<li><b>SW101 açılır:</b> EN/UVLO divider 16.1 V üstünde enable eder ve INP high olur. Charge pump CBST'yi doldurur (T<sub>DRV_EN</sub> ≈ 1 µF·7.6 V/600 µA ≈ 13 ms). Bu sırada FLT kısa süre low olur (charge-pump UVLO); FLT sadece TP102'ye gider, LED yoktur.</li>
+<li><b>Precharge (LPM, LPM pin = low):</b> G pini 100 µA ile Q103'ü açar. Cg (C113) gate'i yavaşlatır ve VOUT ≈ 45–70 V/s ile yükselir (21 V'a ~0.3–0.46 s). Inrush = C<sub>LOAD</sub>·dV/dt: 1 mF → ~0.05–0.07 A, 10 mF → 0.45–0.7 A. G_GOOD öncesinde DRN–CS2− &gt; 2 V olursa (2 A/R115) power-up-into-short algılanır.</li>
+<li><b>EN_LOADS:</b> Q104, VOUT &lt; SW_EN − 1.2 V iken iletimdedir. Q105 de EN_LOADS'u low tutar ve converter'lar kapalı kalır. VOUT yükselince Q104 kapanır. C112/R120 (~0.1 s) sonra Q105 bırakır ve converter'lar başlar.</li>
+<li><b>Load wakeup:</b> Yük &gt; 0.2 A olunca (V<sub>LWU</sub>/R115), GATE 4–5.5 µs içinde Q101'i açar, 9–15 µs sonra G Q103'ü kapatır (WAKE kullanılmıyor). Q101, SW101 tekrar kapatılıp açılana kadar açık kalır.</li>
+<li><b>UVLO (pack boş):</b> VBAT &lt; 14.9 V → GATE ve G kapanır, VOUT 0 olur, yeşil LED söner. ODrive'lar ve converter'lar VOUT arkasında olduğu için tamamen kesilir. SW_EN'de sadece EN divider, Q104 yolu ve U101 kalır (~60–85 µA).</li>
+<li><b>Fault'lar (latch-off):</b> I²t, SCP ve NTC OT Q101'i kapatır, FLT low olur (TP102'den ölçülebilir), VOUT düşer ve <b>yeşil LED söner</b>. Reset için SW101 kapat/aç (INP düşen kenar + EN &lt; 0.3 V).</li>
+<li><b>UVLO:</b> 14.9 V altında GATE/G kapanır. 16.1 V üstünde yeniden precharge'dan başlar.</li>
+</ol>
+
+<h2>3. Blok Blok Analiz ve Seçim Gerekçeleri</h2>
+
+<h3>3.1 Power path girişi (J1, J2, D101, C102/C103/C109, R125/C110)</h3>
+<table>
+<tr><th>Ref</th><th>Parça</th><th>Neden</th><th>Datasheet kontrolü</th></tr>
+<tr><td>J1 / J2</td><td>KLS8-01128-PC-250A ×2</td><td>Her pole için tek terminal (root sayfada). Tüm battery akımı bu terminalden geçer; terminal ve kablo akım değeri I²t başlangıcına (50 A) göre seçilmeli.</td><td>Placeholder</td></tr>
+<tr><td>D101</td><td>SZ1SMC22AT3G</td><td>Input TVS, 1500 W. Hot-plug ringing ve kesilme spike'ını sınırlar. VWM 22 V ≥ 21 V max pack; 21 V'u kesmeyen en düşük seri, clamp 35.5 V ile Q101'in 40 V'una ~4.5 V marj bırakır.</td><td>VBR 24.4–26.9 V, Vc 35.5 V @ 42.2 A, IR ≤ 5 µA @ 22 V, AEC-Q101 <span class="ok">✓</span></td></tr>
+<tr><td>C102, C103, C109</td><td>10 µF 50 V X7R 1210</td><td>Input decoupling. Kesilmede inductive enerjiyi kısmen alır. TI 9.4: TVS + input cap kombinasyonu.</td><td>50 V/21 V = %42 kullanım <span class="ok">✓</span>. DC-bias ile efektif ~%50.</td></tr>
+<tr><td>R125 + C110</td><td>0.22 Ω + 100 µF (DNP)</td><td>Hot-plug ringing görülürse damping RC. DNP bırakmak takma kıvılcımını küçük tutar.</td><td>Opsiyon, test sırasında karar verilir.</td></tr>
+</table>
+
+<h3>3.2 Akım ölçümü (R103, R104, R105, R106, R109, R110, C107, C116)</h3>
+<table>
+<tr><th>Ref</th><th>Değer</th><th>Neden / hesap</th><th>Kontrol</th></tr>
+<tr><td>R103</td><td>0.5 mΩ 1% PEWM1216 (9 W, 134 A)</td><td>50 A'da 25 mV (TI önerisi 6–200 mV aralığı), 80 A'da 40 mV. 4-terminal Kelvin.</td><td>P(50 A) = 1.25 W ≪ 9 W, AEC-Q200 <span class="ok">✓</span></td></tr>
+<tr><td>R104, R105</td><td>249 Ω 1% (RSETF/RSETR)</td><td>K = (0.1·RSNS/RSET)²/5 µA = 8.06·10⁻⁹. I<sub>I2t_MAX</sub> = K·ISC² = 51.6 µA &lt; 100 µA.</td><td>Önerilen 100–500 Ω aralığında <span class="ok">✓</span></td></tr>
+<tr><td>R109</td><td>9.76 kΩ (RIOC)</td><td>IOC = √(0.2/(K·R)) = 50.4 A (±7.5% → 46.6–54.2 A).</td><td><span class="ok">✓</span></td></tr>
+<tr><td>C107</td><td>3.3 µF 10 V X7R (CI2t)</td><td>t = 1.5·C/(K·(I²−IOC²)): 55 A 1.27 s, 60 A 0.58 s, 65 A 0.36 s, 72 A 0.23 s → I²t ≈ 1200 A²s. IOC_MAX 72 A = ISC'nin %10 altı (TI kuralı).</td><td>≥10 nF, pin ≤ 2.1 V; 10 V yeterli <span class="ok">✓</span></td></tr>
+<tr><td>R106</td><td>1.54 kΩ (RISCP)</td><td>ISC = (1.54k·25 µA + 1.8 mV)/0.5 mΩ = 80.6 A (±5% → 76.6–84.6 A). Yanıt ≤ 5 µs.</td><td><span class="ok">✓</span></td></tr>
+<tr><td>C116</td><td>1 nF C0G (DNP)</td><td>TI 9.4: büyük di/dt'de false SCP için placeholder. Test sırasında gerekirse takılır.</td><td><span class="ok">✓</span></td></tr>
+<tr><td>R110</td><td>24.9 kΩ (RIMON)</td><td>V<sub>IMON</sub> = 0.9·RIMON/RSET·VSNS = 45 mV/A. 72 A → 3.24 V, 80 A → 3.6 V.</td><td>Lineer limit min(VS−0.5, 5.5 V), ROC ≤ 5 V <span class="ok">✓</span></td></tr>
+</table>
+
+<h3>3.3 Ana FET ve gate drive (Q101, R113, C108, C111, D102, D104)</h3>
+<table>
+<tr><th>Ref</th><th>Parça</th><th>Neden</th><th>Kontrol</th></tr>
+<tr><td>Q101</td><td>IAUAN04S7N004 (40 V, 0.33/0.39 mΩ, PG-HSOF-5)</td><td>Tek FET ile 50 A: kayıp 25 °C'de ~0.85 W, sıcakta ~1.5 W. Paralel FET gerekmez. Reverse blocking FET (TI'deki Q2) yok, çünkü Makita yuvası ters takmayı mekanik olarak engeller.</td><td>VGS ±20 V ≥ 15 V (TI kuralı), drive 12 V, Vth 2.2–3.0 V, EAS 470 mJ, RthJC 0.63 K/W, AEC-Q101 <span class="ok">✓</span></td></tr>
+<tr><td>C108</td><td>1 µF 25 V X7R (CBST)</td><td>CBST ≥ Qg/1 V. Qg max 190 nC → ΔV 0.19 V (DC-bias ile ~0.3 V).</td><td>≥ 0.1 µF, BST–SRC ≤ 13 V <span class="ok">✓</span></td></tr>
+<tr><td>R113</td><td>0 Ω</td><td>TI layout önerisi: osilasyon görülürse gate damping resistor için yer.</td><td><span class="ok">✓</span></td></tr>
+<tr><td>C111</td><td>100 nF 50 V (SRC–GND)</td><td>ROC: VS ve SRC'de ≥ 22 nF.</td><td><span class="ok">✓</span></td></tr>
+<tr><td>D102</td><td>SS10P4 (40 V 10 A Schottky)</td><td>Hızlı kesilmede output inductance'ın negatif spike'ını clamp eder (TI 9.4).</td><td>IFSM yüksek, AEC-Q101 <span class="ok">✓</span></td></tr>
+<tr><td>D104</td><td>SZ1SMC24A</td><td>Output TVS: converter/motor geri beslemesi ve pozitif spike'lar.</td><td><span class="ok">✓</span></td></tr>
+</table>
+
+<h3>3.4 Bypass / precharge path (Q103, R115, R116, C113, D103)</h3>
+<table>
+<tr><th>Ref</th><th>Parça</th><th>Neden</th><th>Kontrol</th></tr>
+<tr><td>R115</td><td>1 Ω 1.5 W CRCW25121R00FKEGHP</td><td>RBYPASS: ILWU = 0.2 V/1 Ω = 0.2 A, ILPM_SC = 2 V/1 Ω = 2 A. Precharge inrush (≤0.7 A) &lt; ILPM_SC <span class="ok">✓</span>. Ortalama güç 40 mW.</td><td>Pulse: CRCW2512-HP 10 µs'de ~1.5–2 kW, 20 µs'de ~1 kW → 440 W'ye 2–4× marj <span class="ok">✓</span></td></tr>
+<tr><td>Q103</td><td>BUK7Y12-40E (40 V, 12 mΩ, LFPAK56)</td><td>Precharge sırasında lineer mod. 10 mF'ta enerji ½CV² = 2.2 J, tepe güç ~10–15 W, ~0.3–0.5 s.</td><td>SOA DC hattı 21 V'ta ~1.5–2 A (Tmb 25 °C) → 0.7 A'da marj var. Sıcak kartta marj azalır, gerçek C<sub>LOAD</sub> ≪ 10 mF olacağı için <span class="ok">✓</span>. VGS(th) 2.4–4 V, G drive ~9–10 V <span class="ok">✓</span></td></tr>
+<tr><td>C113</td><td>2.2 µF 50 V X7R (Cg)</td><td>dV/dt = I<sub>G</sub>/Cg = 100 µA/2.2 µF ≈ 45 V/s nominal; DC-bias ile ~70 V/s.</td><td>Max VOUT+12 ≈ 33 V &lt; 50 V <span class="ok">✓</span></td></tr>
+<tr><td>R116</td><td>330 Ω (Rg)</td><td>TI: Cg ile seri 220–470 Ω, kapanışta Cg deşarj akımını sınırlar.</td><td><span class="ok">✓</span></td></tr>
+<tr><td>D103</td><td>BZX84C15</td><td>VOUT ani düşerse C113 gate'i yukarıda tutar. Zener G/Q103 VGS'yi ≤ ~16 V'a sınırlar (G–SRC abs max 19 V, Q103 VGS ±20 V).</td><td>Normalde Cg düğümü VOUT+10 V, iletim yok <span class="ok">✓</span></td></tr>
+</table>
+<div class="box"><b>R115 neden pulse-proof (HP):</b> LPM'de (Q103 tam açık, Q101 kapalı) çıkış kısa devre olursa R115 üzerinden 21 V/1 Ω ≈ 21 A akar, yani ~440 W.
+<ul>
+<li>Bu akım LWU ile Q101 açılana kadar (≤ 5.5 µs) sürer.</li>
+<li>Q101 SCP ile kapanır (~5 µs). Ama G, Q103'ü GATE'ten 9–15 µs sonra kapattığı için R115 yeniden ~9 µs daha akım taşır.</li>
+<li>Toplam ~15 µs, ~6–7 mJ.</li>
+</ul>
+CRCW2512-HP bu sürede ~1–2 kW dayanır, yani 2–4× marj var. TI datasheet'i de RBYPASS için darbe profilinin kontrol edilmesini istiyor.</div>
+
+<h3>3.5 Controller çevresi (U101, R108, C114, R122, C115, R114, C106, R117, R118)</h3>
+<table>
+<tr><th>Ref</th><th>Değer</th><th>Neden</th><th>Kontrol</th></tr>
+<tr><td>U101</td><td>TPS12120QRGERQ1</td><td>I²t + SCP + bypass precharge + load wakeup + NTC tek çipte. TPS12121 pin uyumlu fallback'tir (I²t yok).</td><td>VS 3.5–73 V, tüm pin'ler ROC içinde, EP → GND <span class="ok">✓</span></td></tr>
+<tr><td>R108 + C114</td><td>100 Ω + 100 nF</td><td>TI 9.4 RVS–CVS filtresi (birebir önerilen değerler).</td><td>Drop ~0.1 V, CVS ≥ 22 nF <span class="ok">✓</span></td></tr>
+<tr><td>R122 + C115</td><td>10 Ω + 100 nF 50 V</td><td>TI 9.4 RDRN–CDRN filtresi (birebir önerilen). DRN hem SCP'nin negatif girişi hem LWU comparator'ı.</td><td>τ = 1 µs, SCP'ye etkisi ≪ 5 µs <span class="ok">✓</span></td></tr>
+<tr><td>R114 ∥ C106</td><td>100 kΩ ∥ 47 nF</td><td>DS 8.3.3.1.2: TMR'ye 100 kΩ = latch-off.</td><td>CTMR ≥ 1 nF <span class="ok">✓</span></td></tr>
+<tr><td>R117</td><td>100 kΩ SW_EN→INP</td><td>INP SW101 ile high olur. SW101 kapatınca düşen kenar latch'i resetler.</td><td>Leakage 200 nA → 20 mV <span class="ok">✓</span></td></tr>
+<tr><td>R118</td><td>100 kΩ LPM→GND</td><td>LPM sürekli low: hep bypass ile başla, Q101'e load wakeup ile geç. MCU yok.</td><td><span class="ok">✓</span></td></tr>
+<tr><td>I_DIR</td><td>NC</td><td>Kullanılmıyor. Open-drain olduğu için boşta bırakılabilir.</td><td><span class="ok">✓</span></td></tr>
+</table>
+
+<h3>3.6 Enable / UVLO (SW101, R101, R102, C101)</h3>
+<table>
+<tr><th>Ref</th><th>Değer</th><th>Neden</th><th>Kontrol</th></tr>
+<tr><td>R101/R102</td><td>634 kΩ / 51.1 kΩ 0.1%</td><td>Rising 1.2·13.41 = 16.1 V (tolerans 15.6–16.7 V). Falling 1.11·13.41 = 14.9 V (14.6–15.6 V) → ~3.0 V/cell cutoff. Divider akımı 22–31 µA (14.9–21 V), pin leakage'ın çok üstünde; 0.1% resistor'lar hatayı küçük tutar.</td><td><span class="ok">✓</span></td></tr>
+<tr><td>C101</td><td>100 nF</td><td>τ ≈ 9 ms, EN'deki spike/bounce filtresi.</td><td><span class="ok">✓</span></td></tr>
+<tr><td>SW101</td><td>Slide DIP</td><td>Storage switch. Sadece kontrol akımı taşır (&lt; 0.1 mA: EN divider + INP + Q104 yolu), güç yolunda değil.</td><td><span class="ok">✓</span></td></tr>
+</table>
+<div class="box w"><b>Not (UVLO hiccup):</b> Pack boşa yakınken (~16–17 V) 50 A'lık yük sag'i 14.9 V'u tetikleyebilir. Q101 kapanır, voltaj toparlanır, precharge'dan yeniden başlar. Bu döngü "battery boş" davranışı olarak kabul edilebilir. Makita pack'lerinde deşarj kesmeyi tool yaptığı için buradaki tek over-discharge koruması UVLO'dur.</div>
+
+<h3>3.7 NTC overtemperature (RT101, R112, R111)</h3>
+<table>
+<tr><th>Ref</th><th>Değer</th><th>Neden / hesap</th><th>Kontrol</th></tr>
+<tr><td>RT101</td><td>NCU18XH103F6SRB (10 k, B 3380, 0603)</td><td>Q101 drain tab'ının yanında. DS Fig 8-12'ye göre NTC "To Drain" bağlanır; burada drain = R103'ün çıkış sense noktası. Akım Kelvin hattında ihmal edilebilir hata yapar (&lt;1 mA).</td><td>−55…150 °C, AEC-Q200 <span class="ok">✓</span></td></tr>
+<tr><td>R112</td><td>330 Ω (RTMP)</td><td>DS: 10 k NTC için 330 Ω linearizasyon.</td><td><span class="ok">✓</span></td></tr>
+<tr><td>R111</td><td>5.11 kΩ (RITMPO)</td><td>Trip: 0.5·(R111+RINT)/(RNTC+330) = 2 V → RNTC ≈ 998 Ω → <b>~100 °C</b> (NCU18XH103, B25/85 = 3434 K ile hesap). RINT (90–340 Ω) ve V<sub>REF_TMP</sub> (±5%) toleransı ile yaklaşık ±5–8 °C.</td><td>ITMPO ≤ 5 V <span class="ok">✓</span></td></tr>
+</table>
+<div class="box">NTC ve IMON sadece active/load-wakeup modunda çalışır. LPM'de Q101 kapalı, Q103 en fazla 0.2 A taşıyor, yani OT koruması gerekmez <span class="ok">✓</span>.</div>
+
+<h3>3.8 Load enable (Q104, Q105, D105, R119, R120, R121, C112, TP101)</h3>
+<table>
+<tr><th>Ref</th><th>Parça</th><th>Neden</th><th>Kontrol</th></tr>
+<tr><td>Q104</td><td>SBC857B PNP</td><td>VOUT &lt; SW_EN − 1.2 V iken açık. Precharge sürerken veya path kapalıyken converter'ları kilitler.</td><td>R119 1 MΩ → base akımı ~13–20 µA, β ≥ 200, collector yükü ~30 µA, saturasyon yeterli <span class="ok">✓</span></td></tr>
+<tr><td>D105</td><td>SBAS16</td><td>VOUT &gt; SW_EN durumunda (ör. SW101 kapalı, cap dolu) Q104'ün E–B'sini ters gerilimden korur (VEBO 5 V).</td><td>VR 100 V <span class="ok">✓</span></td></tr>
+<tr><td>R119, R120, R121</td><td>1 MΩ</td><td>Yüksek empedans: Q104 iletimdeyken (precharge, UVLO, fault) toplam çekiş ~40 µA. UVLO sonrası derin deşarjı önlemek için.</td><td>R121 → Q105 base ~14 µA <span class="ok">✓</span></td></tr>
+<tr><td>R120 + C112</td><td>1 MΩ + 100 nF</td><td>Precharge bittikten sonra ~0.1 s bekleme, sonra EN_LOADS bırakılır.</td><td>C112 100 nF 50 V X7R <span class="ok">✓</span></td></tr>
+<tr><td>Q105</td><td>SBC847B NPN</td><td>Open-collector EN_LOADS. Converter EN pull-up'ları kendi üzerlerinde olacak.</td><td>VCEO 45 V, IC 100 mA <span class="ok">✓</span></td></tr>
+</table>
+<div class="box">Gelecekteki converter'lar için not: EN pin'leri open-collector ile sürülebilir olmalı, pull-up'lar ≤ 45 V ve toplam <b>≤ ~2 mA</b> olmalı (Q105 base ~14 µA × β 200 ≈ 2.8 mA sink). Fault ve UVLO durumunda VOUT düşer, Q104/Q105 converter'ları otomatik kapatır; bu sayede reset sonrası precharge temiz başlar <span class="ok">✓</span>.</div>
+
+<h3>3.9 Çıkış LED'i ve FLT test point (R126, D108, TP102)</h3>
+<table>
+<tr><th>Ref</th><th>Parça</th><th>Neden</th><th>Kontrol</th></tr>
+<tr><td>R126 + D108</td><td>8.2 kΩ + Rohm SML-D12P8WT86C yeşil</td><td>VOUT → GND. <b>Yanık = çıkışta voltaj var</b> (precharge/LPM veya Q101 açık). Sönük = SW101 kapalı, UVLO (pack boş) veya latch'li fault. Akımı UVLO kendisi keser, bu yüzden LED derin deşarja katkı yapmaz.</td><td>15 V'ta 1.6 mA, 21 V'ta 2.3 mA; R126 44 mW (0603 100 mW). IF max 20 mA, AEC-Q102 <span class="ok">✓</span>. 2.3 mA ≪ 0.2 A load wakeup eşiği, yani LED Q101'i uyandırmaz <span class="ok">✓</span></td></tr>
+<tr><td>TP102</td><td>Test pad 1.5 mm</td><td>FLT debug için. Open-drain, low = fault veya charge-pump UVLO. Akım çekmez.</td><td>FLT ROC ≤ 15 V; pad boşta <span class="ok">✓</span></td></tr>
+<tr><td>WAKE, I_DIR</td><td>Boşta (no-connect)</td><td>Open-drain çıkışlar, kullanılmıyor.</td><td><span class="ok">✓</span></td></tr>
+</table>
+<div class="box"><b>Notlar:</b>
+<ul>
+<li>SW101 açık ve LED sönükse sebep fault ya da boş pack olabilir; ayırt etmek için TP102 ölçülür (low = fault). Fault'ta SW101 kapat-aç ile reset; boş pack'te şarj gerekir.</li>
+<li>LED "Q101 açık" değil, "VOUT var" gösterir. LPM'de de VOUT ≈ VBAT olduğu için yanar.</li>
+<li>UVLO'da Q104'ün base akımı (~13 µA) R119 üzerinden VOUT'a akar. Çıkışta yük yoksa bu akım LED'den geçer; anma akımının ~1/150'si olduğu için pratikte görünmez.</li>
+</ul></div>
+<h3>3.10 Çıkışlar ve test (J3, J4, J105)</h3>
+<ul>
+<li><b>J3/J4 XT30PW-F:</b> 15 A sürekli. Toplam 50 A'nın büyük kısmı ileride kart üstü converter'lara gidecek, XT30'lar bu yükün bir parçası.</li>
+<li><b>J105 DIAG:</b> ITMPO, IMON ve GND. Ölçü aleti ile okunur, yük yok <span class="ok">✓</span>.</li>
+</ul>
+
+<h2>4. Mantıklı / Bilinçli Tercihler (değiştirmeye gerek yok)</h2>
+<ul>
+<li><b>Latch-off:</b> Auto-retry ile kısa devreye tekrar tekrar girmek yerine kullanıcı müdahalesi (SW101) istenir. Overdesign felsefesine uygun.</li>
+<li><b>Bypass precharge (Q101 slew-rate yerine):</b> Büyük FET'i lineer modda yakmadan precharge yapılır. TI 8.3.2.1'in önerisi bu.</li>
+<li><b>VS doğrudan VBAT'tan, EN SW101'den:</b> Storage modunda µA seviyesinde çekiş var ve latch reset kolay.</li>
+<li><b>Battery-side shunt:</b> Bypass akımı da shunt'tan geçer, yani IMON toplam akımı gösterir.</li>
+<li><b>TI 9.4 opsiyonel filtreleri:</b> RVS/CVS, RDRN/CDRN ve CISCP placeholder'ın hepsi mevcut.</li>
+<li><b>Reverse polarity FET ve fuse yok:</b> Makita yuvası ters takmayı engelliyor, korumayı elektronik yapıyor. Not: Q101 short-fail ederse yedek koruma yok. İstersen ileride seri bir fuse değerlendirilebilir (fonksiyon eklemesi olduğu için senin kararın).</li>
+</ul>
+
+<h2>5. Akım Tüketimi Özeti</h2>
+<table>
+<tr><th>Durum</th><th>Battery'den çekiş</th></tr>
+<tr><td>SW101 kapalı (storage)</td><td>~1–5 µA (U101 shutdown 0.9–3.4 µA + kaçaklar)</td></tr>
+<tr><td>SW101 açık, LPM, yük yok</td><td>U101 20–24 µA + LED 1.6–2.3 mA + divider ~31 µA ≈ <b>1.7–2.4 mA</b></td></tr>
+<tr><td>SW101 açık, active (Q101 açık)</td><td>U101 ~0.5–1.3 mA + LED → ~2–3.6 mA + yük</td></tr>
+<tr><td>SW101 açık, UVLO sonrası (pack boş)</td><td>EN divider ~22 µA + Q104/Q105 yolu ~40 µA + U101 (UVLO bandındaki Iq datasheet'te yok, ≤ 24 µA varsayıldı) ≈ <b>60–85 µA</b></td></tr>
+</table>
+
+<h2>6. Datasheet Klasörü Notu</h2>
+<ul>
+<li><b>Klasörde bu tasarımda kullanılmayan dosyalar:</b> TPS1211, PSMN1R0-40YLD, SQJQ140E, NVR5198NL, NVMJS serisi, IAUAN04S7S005, Bourns CSS4J, WSL2512, OSRAM LR Q976. İstersen <code>datasheets/archive/</code> altına taşınabilir.</li>
+<li><b>Eksik datasheet'ler:</b> XT30PW-F, SW101, J105 header. Bunlar bekleyen adım 6 kapsamında.</li>
+</ul>
+
+
+
+</body>
+</html>

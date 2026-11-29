@@ -1,0 +1,4 @@
+(sym_lib_table
+  (version 7)
+  (lib (name "makita_lxt_pdb")(type "KiCad")(uri "${KIPRJMOD}/lib/makita_lxt_pdb.kicad_sym")(options "")(descr "Makita LXT PDB project symbols"))
+)

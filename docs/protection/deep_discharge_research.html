@@ -1,0 +1,146 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<title>Derin Deşarj Araştırması</title>
+<style>
+  @page { size: A4; margin: 16mm 14mm; }
+  body { font-family: "DejaVu Sans", Arial, sans-serif; font-size: 10pt; line-height: 1.45; color: #1d1d1f; background: #fff; }
+  h1 { font-size: 18pt; margin: 0 0 4px; }
+  h2 { font-size: 13pt; margin: 22px 0 6px; border-bottom: 2px solid #1f5fa8; padding-bottom: 2px; color: #1f5fa8; }
+  h3 { font-size: 11pt; margin: 14px 0 4px; }
+  .sub { color: #555; margin-bottom: 12px; }
+  table { border-collapse: collapse; width: 100%; margin: 6px 0 10px; font-size: 8.8pt; page-break-inside: auto; }
+  tr { page-break-inside: avoid; }
+  th, td { border: 1px solid #c8ccd2; padding: 3px 5px; vertical-align: top; text-align: left; }
+  th { background: #eef2f7; }
+  code, pre { font-family: "DejaVu Sans Mono", monospace; font-size: 8.6pt; }
+  pre { background: #f3f4f6; padding: 6px 8px; border: 1px solid #c8ccd2; page-break-inside: avoid; }
+  .ok { color: #13703a; font-weight: bold; }
+  .warn { color: #a45a00; font-weight: bold; }
+  .bad { color: #b3261e; font-weight: bold; }
+  .box { border: 1px solid #c8ccd2; border-left: 4px solid #1f5fa8; padding: 6px 10px; margin: 8px 0; background: #f8fafc; }
+  .box.w { border-left-color: #a45a00; background: #fffaf2; }
+  .box.g { border-left-color: #13703a; background: #f4fbf6; }
+  ul { margin: 4px 0 8px 18px; padding: 0; }
+  li { margin: 2px 0; }
+  .src { font-size: 8.6pt; }
+</style>
+</head>
+<body>
+
+<h1>SW101 açık unutulursa derin deşarj – araştırma</h1>
+<div class="sub">Makita 5S PDB · TPS12120-Q1 · 2026-11-20 · Şematikte değişiklik yapılmadı, bu bir karar dokümanı.</div>
+
+<div class="box g"><b>Kısa cevap:</b> Haklısın. Endüstride genelde ikinci bir kesici eklenmez. Mevcut UVLO büyük yükü keser. UVLO'dan sonra açık kalan her şey de <b>µA seviyesinde</b> çekecek şekilde tasarlanır. Böylece kalan çekiş pack'in kendi self-discharge'ı ile aynı mertebeye iner. Bizde UVLO sonrası çekişin ~%90'ı tek bir yerden geliyor: <b>LED rail'indeki zener shunt (R23 + D6)</b>. Kalanın çoğu Q104/Q105 load-enable devresi. İkisi düzeltilirse UVLO sonrası çekiş <b>~5 mA'den ~0.1 mA'e</b> iner. Kalan pay ~1.5 gün yerine ~2–3 ayda biter. Gereken ek parça: 2 adet BC847 ve birkaç direnç değeri.</div>
+
+<h2>1. Bugün UVLO'dan sonra ne çekiyor?</h2>
+<p>Senaryo: SW101 açık, VBAT 14.9 V'a iniyor, U101 UVLO'ya giriyor. Datasheet'e göre UVLO'da GATE ve G kapanır (SLUSFL9 §8.3.8, "Bypass FET (G drive) is turned OFF when EN/UVLO falls below V(UVLOF)"). VOUT 0'a düşer. ODrive'lar ve ileride eklenecek converter'lar VOUT'tan beslendiği için <b>zaten tamamen kesilir</b>. Bu kısım doğru çalışıyor.</p>
+<p>Çekmeye devam eden kısım SW_EN'deki devreler:</p>
+<table>
+<tr><th>Yol</th><th>Akım @ 14.9 V</th><th>Neden</th></tr>
+<tr><td>R23 + D6 (5.1 V zener rail)</td><td class="bad">4.5 mA</td><td>Shunt zener, LED'ler sönükken de (VBAT − 5.1)/2.2k akımı yakar</td></tr>
+<tr><td>Q104 / Q105 load enable</td><td class="warn">~0.4 mA</td><td>VOUT = 0 olunca Q104 iletime girer. Akım yolları: R119 üzerinden base akımı ~0.14 mA, R120 ~0.14 mA, R121 üzerinden Q105'in base'i ~0.14 mA</td></tr>
+<tr><td>R101 + R102 (EN/UVLO divider)</td><td>22 µA</td><td>14.9 V / 685 kΩ</td></tr>
+<tr><td>U101 (UVLO durumunda)</td><td>? (1–24 µA arası tahmin)</td><td>Datasheet sadece EN &lt; 0.3 V (0.9–3.4 µA) ve LPM (20–24 µA) değerlerini veriyor. UVLO bandındaki Iq yazılmamış, ölçülmeli</td></tr>
+<tr><td>R117/INP, FLT/WAKE leakage, D101 leakage</td><td>&lt; 2 µA</td><td>Datasheet max değerleri (200 nA, 400 nA) ve TVS IR</td></tr>
+<tr><th>Toplam</th><th>≈ 4.9 mA</th><th></th></tr>
+</table>
+<div class="box w"><b>Bu ne kadar sürede zarar verir?</b> Li-ion hücrede 3.0 V/cell'den (UVLO 14.9 V) 2.5 V/cell'e kadar kalan kapasite eğrinin dik kısmıdır, yaklaşık %3–5 eder. 5 Ah pack için bu ~150–250 mAh demek. 4.9 mA ile <b>~30–50 saatte</b> hücreler 2.5 V/cell'in altına iner. Ardından pack'in kendi BMS'i pack'i kilitleyebilir (bkz. 2.2). Yani SW101 bir hafta sonu açık unutulursa pack kaybedilebilir.</div>
+
+<h2>2. Endüstride nasıl yapılıyor? (araştırma bulguları)</h2>
+
+<h3>2.1 Automotive: "dark current" bütçesi</h3>
+<p>Araçta da durum aynı: ECU'lar battery'ye sürekli bağlı ve ayrı bir kesici yok. OEM'ler bunun yerine park halinde her ECU'ya bir akım bütçesi koyuyor. TI'a göre birçok OEM, 12 V sistemde ECU başına <b>&lt; 100 µA</b>, 24 V sistemde &lt; 500 µA istiyor. Power Systems Design'a göre always-on converter'lar için hedef artık <b>&lt; 10 µA</b>. ADI de büyüklüğü şöyle örnekliyor: sürekli 25 mA çekiş, 21 günde 12.6 Ah kayıp demek.</p>
+<p><b>Ders:</b> Yükü UVLO/enable ile kes, geri kalan her şeyi low-Iq yap. Eklenen her mA, ikinci bir kesiciyle değil tasarımla yok ediliyor. Bizim PDB'nin hedefi de böyle olmalı: UVLO sonrası toplam ≲ 100 µA.</p>
+
+<h3>2.2 Makita power tool ekosistemi</h3>
+<ul>
+<li><b>Koruma tool tarafında:</b> Makita, STAR protection'ı tool ile battery arasında gerçek zamanlı bir haberleşme olarak tanımlıyor. Over-discharge, overload veya overheat görüldüğünde <b>tool kendini durduruyor</b>. Koruma sadece STAR işaretli battery ile ve STAR işaretli ya da sarı terminalli tool ile çalışıyor.</li>
+<li><b>Pack'in kendi kesmesi:</b> Pack akımı kendisi kesiyor mu, yoksa sadece sinyal mi veriyor? Makita bunu yayınlamıyor. Bulduğum tek ölçüm bir hobi projesi (Instructables). Orada sinyal pin'i dolu pack'te ~19 V, boşalmış pack'te &gt; 12 V ölçülmüş, over-discharge korumasında 0 V'a düşüyor. Proje bu sinyalle bir P-MOSFET sürüyor. Tek kaynak, doğrulanmadı.</li>
+<li><b>Kilitlenme riski:</b> Forum raporlarına göre aşırı boşalmış Makita pack'leri BMS tarafından kilitlenebiliyor; şarj cihazı kırmızı/yeşil yanıp söner ve şarj etmez. Resmi kaynak yok, ama "pack'i 2.5 V/cell altına indirme" kuralının pratik nedeni bu.</li>
+<li><b>Hazır adapter'lar:</b> Piyasadaki Makita→XT/Power Wheels adapter'larının çoğu sadece sigorta + switch. Koruması olanlar adapter içine ayrı bir low-voltage cutoff kartı ("blinker board") koyuyor. Bu, bir önceki mesajda önerdiğim yaklaşım. Yükü kendileri kontrol edemedikleri için eklenti kesici kullanıyorlar. Bizim durumumuzda yük zaten TPS12120'nin arkasında, bu yüzden gerek yok.</li>
+</ul>
+<p><b>Ders:</b> Makita'da derin deşarjdan <b>yük (tool)</b> sorumlu: pack sinyal verir, tool durur. Bizim PDB de bir "tool" gibi davranmalı. UVLO bunu yapıyor; eksik olan, UVLO sonrası kalan çekiş.</p>
+
+<h3>2.3 Tüketici elektroniği: ship mode / storage mode</h3>
+<p>TI'ın charger ve load switch notlarında (SDAA416, SLVA821, BQ2512x) battery bir PFET veya load switch ile tamamen ayrılıyor; shutdown akımı 10 nA mertebesinde. Bazı charger'lar düşük voltajda BATFET'i kendisi kapatıp latch'liyor. Bunlar düşük akımlı ve MCU'lu cihazlar için; bizim 50 A ve MCU'suz sistemimize doğrudan uymuyor. <b>Bizdeki karşılığı SW101</b>, yani zaten bir "storage switch".</p>
+
+<h3>2.4 Referans ölçek: pack'in kendi self-discharge'ı</h3>
+<p>NMC 18650 hücreler oda sıcaklığında ayda ~%1–3 kaybeder; yeni ve iyi hücrelerde bu %0.2–0.5'e iner. 5 Ah pack için ayda 10–150 mAh, yani ortalama <b>~15–200 µA</b> eşdeğer akım. Bundan çok düşük bir PDB çekişi pratikte fark yaratmaz. Hedef: <b>UVLO sonrası ≲ 100 µA</b>.</p>
+
+<h2>3. Yöntemler</h2>
+<table>
+<tr><th>#</th><th>Yöntem</th><th>Mevcut UVLO'yu kullanır mı?</th><th>Ek parça</th><th>UVLO sonrası çekiş</th><th>Artı / eksi</th></tr>
+<tr><td><b>M1</b></td><td><b>UVLO sonrası low-Iq</b>: LED rail ve Q104 yolu düzeltilir (automotive yaklaşımı)</td><td class="ok">Evet, tek koruma UVLO</td><td>+2 BC847, birkaç değer değişikliği</td><td class="ok">~0.1 mA</td><td>+ Az parça, ek eşik yok. + LED parlaklığı VBAT'tan bağımsız olur (D seçeneğindeki sönükleşme sorunu çözülür). − FLT'nin UVLO'daki durumu bench'te doğrulanmalı</td></tr>
+<tr><td>M2</td><td>Pack'in over-discharge sinyalini EN/UVLO'ya bağlamak (Makita tool yaklaşımı)</td><td class="ok">Evet, sinyal UVLO'yu tetikler</td><td>Adapter'de sinyal kontağı + 1 pin + 1–2 direnç</td><td>U101 1 µA'e iner. LED rail düzeltilmezse yine ~5 mA</td><td>+ Hücre bazlı koruma (en düşük hücreyi pack biliyor). − Sinyal davranışı belgesiz, pack nesline göre değişebilir. − Tek başına yetmez, M1 ile birlikte anlamlı</td></tr>
+<tr><td>M3</td><td>Ayrı low-voltage cutoff latch (önceki öneri, hazır adapter'lardaki gibi)</td><td class="bad">Hayır, ikinci eşik</td><td>~6–8 parça</td><td>nA</td><td>+ Sıfır çekiş. − UVLO'yu tekrarlar, iki eşik koordine edilmeli. Yük kontrol edilemediğinde mantıklı, bizde gereksiz</td></tr>
+<tr><td>M4</td><td>LED rail'i VOUT'tan beslemek</td><td>Evet</td><td>0</td><td>~0.4 mA (Q104 kalır)</td><td class="bad">− Latch-off fault'ta VOUT = 0, yani kırmızı LED hiç yanmaz. Fault göstergesi kaybolur, kabul edilemez</td></tr>
+<tr><td>M5</td><td>Zener yerine low-Iq LDO (raporda D seçeneği)</td><td>Evet</td><td>1 LDO (40 V, AEC)</td><td>~0.4 mA + LDO Iq</td><td>+ Çalışır. − Cascode'dan pahalı. − LED'ler hâlâ sabit voltajdan sürülür</td></tr>
+</table>
+
+<h2>4. Öneri: M1 detayı</h2>
+
+<h3>4.1 LED rail → cascode constant-current sink</h3>
+<p>D6 zener'i kalır, sadece bias'ı yüksek empedanslı olur. Her LED, base'i zener'e bağlı bir NPN ile sürülür. FLT/WAKE pin'i emitter direncinin altına bağlanır:</p>
+<pre>SW_EN ──┬──────────────┬──────────────┐
+        │             LED red        LED green
+      R23 220k         │              │
+        │          C [Q_R] E──R 2.4k──► FLT
+        ├── B ─────────┘              │
+        │                      C [Q_G] E──R 1.2k──► WAKE
+        ├── B ────────────────────────┘
+      D6 5.1V (BZX84C5V1)
+        │
+       GND</pre>
+<ul>
+<li><b>LED yanarken:</b> pin low, emitter direncinden geçen akım = (V<sub>Z</sub> − 0.65 V)/R<sub>E</sub>. Kırmızı ~1.5 mA, yeşil ~3 mA (bugünkü değerler). Akım VBAT'tan bağımsız: 15 V'ta da 21 V'ta da aynı parlaklık.</li>
+<li><b>LED sönükken:</b> pin open, emitter V<sub>Z</sub> − 0.65 ≈ 4 V'ta durur, akım 0. Pin hiçbir zaman ~4.5 V'u geçmez; ROC 15 V'un çok altında <span class="ok">✓</span>.</li>
+<li><b>Sürekli çekiş:</b> sadece zener bias, (VBAT − 5.1)/220k = <b>45 µA @ 14.9 V</b>, 72 µA @ 21 V. Bugün 4.5–7.2 mA, yani ~100 kat düşük.</li>
+<li><b>Base akımı:</b> yeşil 3 mA/β 200 = 15 µA, kırmızı 7.5 µA. İkisi birden yansa bile 22 µA &lt; 45 µA bias <span class="ok">✓</span>.</li>
+<li><b>NPN kaybı (en kötü, yeşil @ 21 V):</b> V<sub>CE</sub> ≈ 21 − 2.0 − 3.8 = 15 V; 15 V × 3 mA = 46 mW. SOT-23 için rahat <span class="ok">✓</span>.</li>
+<li><b>Parça:</b> 2× SBC847B (BOM'da zaten var). R23 2.2k → 220k; R24 2.2k → 2.4k ve R126 1k → 1.2k, ikisi de emitter direnci olarak.</li>
+</ul>
+
+<h3>4.2 Q104/Q105 load enable → 10× yüksek empedans</h3>
+<ul>
+<li>R119, R120 ve R121 100k → 1M; C112 1 µF → 100 nF. R120·C112 = 0.1 s olduğu için hold-off süresi aynı kalır.</li>
+<li>UVLO sonrası çekiş ~0.4 mA → <b>~40 µA</b>.</li>
+<li>Q105 sink kapasitesi: 14 µA × β 200 ≈ 2.8 mA. Converter EN pull-up'ları için yeterli (raporda toplam ≤ 20 mA demiştik; bu limit ~2 mA'e iner, not edilmeli) <span class="warn">!</span></li>
+<li>Q104 eşiği (VOUT, SW_EN'e ~1.2 V yaklaşınca bırakır) düşük akımda ~1.0 V'a kayar. Fonksiyon aynı.</li>
+</ul>
+
+<h3>4.3 Sonuç</h3>
+<table>
+<tr><th>Durum</th><th>UVLO sonrası çekiş</th><th>150–250 mAh'lık kalan pay</th></tr>
+<tr><td>Bugün</td><td>~4.9 mA</td><td class="bad">~1.5–2 gün</td></tr>
+<tr><td>Sadece 4.1 (LED cascode)</td><td>~0.5 mA</td><td class="warn">~2–3 hafta</td></tr>
+<tr><td>4.1 + 4.2 (M1 tam)</td><td>~0.1 mA (+ U101 ?)</td><td class="ok">~2–3 ay (self-discharge ile aynı mertebe)</td></tr>
+</table>
+<p>SW101 açıkken normal LPM tüketimi de ~5–7 mA'den ~0.1 mA + U101 20 µA'e iner. Bu bir yan kazanç: pack PDB'ye takılı beklerken de daha yavaş boşalır.</p>
+
+<div class="box w"><b>Uygulamadan önce doğrulanması gerekenler</b>
+<ul>
+<li><b>FLT, EN-UVLO durumunda low mu kalıyor?</b> Datasheet "FLT goes low during charge pump UVLO" diyor. UVLO'da charge pump durup BST boşalınca FLT low'a geçerse kırmızı LED UVLO'da sürekli ~1.5 mA çeker ve kazanç kaybolur. Bunu datasheet'ten kesinleştiremedim. Bench'te ölçülmeli: SW101 açık, VBAT'ı lab supply ile 14.5 V'a indir, FLT'ye bak. Low kalırsa çözüm: kırmızı LED'in emitter direncini FLT ile WAKE'in kombinasyonuna bağlamak, ya da LED rail'in kendisini bir PNP ile EN/UVLO durumuna bağlamak. Bu senaryo için ayrıca çalışırım.</li>
+<li><b>U101'in UVLO bandındaki Iq'su</b> (0.3 V &lt; EN &lt; 1.11 V) datasheet'te verilmemiş. Bütçeyi değiştirmez ama ölçülmeli.</li>
+<li><b>Q104/Q105 timing:</b> 1M/100n ile LTspice veya bench üzerinde kontrol edilmeli.</li>
+</ul></div>
+
+<h2>5. Opsiyonel: M2 (pack sinyali)</h2>
+<p>Makita adapter'ı sinyal kontağını da çıkarıyorsa bu sinyal R101/R102 divider'ın tepesine (SW_EN yerine) bir direnç/diyot ile bağlanabilir. Pack "dur" dediğinde EN/UVLO 0.3 V altına iner ve U101 shutdown'a geçer (0.9–3.4 µA). Avantajı: pack en düşük hücreyi bilir, bizim pack-voltajı UVLO'muz bilmez. Dezavantajı: sinyal belgesiz. Bu bir fonksiyonel ekleme ve connector değişikliği; önce kendi pack'inde multimetreyle ölçmek gerekir.</p>
+
+<h2>Kaynaklar</h2>
+<ul class="src">
+<li>TI TPS1212-Q1 datasheet SLUSFL9 (datasheets/TPS1212-Q1_SLUSFL9.pdf): I(SHDN), LPM Iq, §8.3.8 UVLO, FLT pin tanımı</li>
+<li><a href="https://ti.com/document-viewer/lit/html/SSZT115/GUID-00477FC7-D651-4198-868A-D1BBA9F9CAEA">TI SSZT115 – ECU başına &lt;100 µA (12 V) / &lt;500 µA (24 V) park akımı</a></li>
+<li><a href="https://www.powersystemsdesign.com/articles/advanced-automotive-designs-demand-advanced-power-solutions/22/7578">Power Systems Design – always-on converter hedefi &lt;10 µA</a></li>
+<li><a href="https://www.analog.com/en/resources/technical-articles/automotive-linear-regulators-minimize-quiescent-current.html">ADI – Automotive Linear Regulators Minimize Quiescent Current</a></li>
+<li><a href="https://makitatools.com/products/details/XML08PT1">Makita USA – STAR Protection açıklaması</a>, <a href="https://makitatools.com/products/details/BL1850BDC1">BL1850B</a></li>
+<li><a href="https://www.instructables.com/Making-a-Over-Discharge-Protection-for-Makita-Batt/">Instructables – Makita sinyal pin'i ile over-discharge koruması (hobi, doğrulanmadı)</a></li>
+<li><a href="https://www.candlepowerforums.com/threads/makita-18v-lxt-batteries.280754/post-4044878">CandlePowerForums – Makita pack kilitlenmesi (anekdot)</a>, <a href="https://www.slashgear.com/1924393/makita-batteries-why-should-never-fully-discharge-before-charging-reason">SlashGear</a></li>
+<li><a href="https://partsbuilt.com/makita-18v-battery-adapter">PartsBuilt – low-voltage cutoff'lu Makita adapter</a>, <a href="https://forum.buildhub.org.uk/topic/4156-makita-to-aldilidleinhell-battey-adapter">BuildHub forum</a></li>
+<li><a href="https://www.ti.com/jp/lit/pdf/sdaa416">TI SDAA416 – ship mode</a>, <a href="https://ti.com/lit/pdf/SLVA821">TI SLVA821 – load switch ile battery disconnect</a></li>
+<li><a href="https://www.batterydesign.net/battery-cell/self-discharge-of-cells/">batterydesign.net – self-discharge</a></li>
+</ul>
+</body>
+</html>
