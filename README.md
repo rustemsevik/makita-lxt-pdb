@@ -42,30 +42,6 @@ Details: [`docs/protection/design_report.pdf`](docs/protection/design_report.pdf
 [`system_flowchart.pdf`](docs/protection/system_flowchart.pdf) ·
 [`deep_discharge_research.pdf`](docs/protection/deep_discharge_research.pdf)
 
-## Repository layout
-
-```
-hardware/                    KiCad 9 project (one board)
-  makita_lxt_pdb.kicad_pro
-  makita_lxt_pdb.kicad_sch   root sheet: battery in, outputs, block sheets
-  makita_lxt_pdb.kicad_pcb
-  sheets/                    one schematic per block (protection, converters, ...)
-  lib/                       project symbols, footprints, 3D models
-docs/                        design reports per block
-outputs/                     exported schematic PDF (BOM / gerbers on releases)
-datasheets.md                links to part datasheets
-```
-
-## Reference designators
-
-Each sheet has its own number range so references never clash:
-
-| Sheet | Range |
-|---|---|
-| Root (connectors) | 1–99 (J1–J4) |
-| Protection | 100–199 (R101, U101, ...) |
-| Converter sheets | 200–299, 300–399, ... |
-
 ## Opening the project
 
 Open `hardware/makita_lxt_pdb.kicad_pro` with **KiCad 9**. The symbol and footprint libraries are
