@@ -20,6 +20,15 @@ Vendor datasheets are not stored in this repository. Links to the main parts are
 | Q104 | SBC857BLT1G | onsemi | [bc856alt1-d.pdf](https://www.onsemi.com/pdf/datasheet/bc856alt1-d.pdf) |
 | Q105 | SBC847BLT1G | onsemi | [bc846alt1-d.pdf](https://www.onsemi.com/pdf/datasheet/bc846alt1-d.pdf) |
 
+## USB-PD sheet (`hardware/sheets/usb_pd.kicad_sch`)
+
+| Ref | Part | Manufacturer | Datasheet |
+|---|---|---|---|
+| U201 | MPQ4242GVE-AEC1 (USB PD buck controller) | MPS | — |
+| Q201 | NTTFS5D1N06HLTAG (high-side FET) | onsemi | — |
+| U202 | TPD4E05U06DQA (USB ESD) | Texas Instruments | [tpd4e05u06.pdf](https://www.ti.com/lit/ds/symlink/tpd4e05u06.pdf) |
+| J201 | UJ20-C-H-G-SMT-1-P16-TR (USB-C receptacle) | Same Sky | — |
+
 ## Root sheet
 
 | Ref | Part | Manufacturer | Datasheet |

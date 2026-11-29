@@ -7382,7 +7382,7 @@
 				)
 				(uuid "05c7db6b-647b-410d-8056-2eb5e5eeb9fe")
 			)
-			(table_cell "Plug in the ODrives with SW101 off."
+			(table_cell "Plug in the loads with SW101 off."
 				(exclude_from_sim no)
 				(at 58 270.6 0)
 				(size 100 4.2)

@@ -1,7 +1,7 @@
 # Makita LXT PDB
 
 Power distribution board for **Makita LXT 18 V** battery packs (5S Li-ion, 15–21 V).
-It protects the battery and the loads, precharges large output capacitors (ODrive motor drivers),
+It protects the battery and the loads, precharges large output capacitors (e.g. motor drivers),
 and will also carry the on-board DC/DC converters.
 
 > Not affiliated with Makita. "Makita" and "LXT" are trademarks of Makita Corporation and are used here
@@ -12,14 +12,15 @@ and will also carry the on-board DC/DC converters.
 | Block | Sheet | Status |
 |---|---|---|
 | Protection (TPS12120-Q1 high-side switch) | `hardware/sheets/protection.kicad_sch` | Schematic done |
-| DC/DC converters | — | Not started |
+| USB-C PD output (MPQ4242) | `hardware/sheets/usb_pd.kicad_sch` | Schematic adapted, values not reviewed yet |
+| Other DC/DC converters | — | Not started |
 | PCB layout | `hardware/makita_lxt_pdb.kicad_pcb` | Not started |
 
 ## Block diagram
 
 ```
  Makita LXT pack        Protection (TPS12120-Q1)                 Outputs
- J1 BAT+ ──VBAT──► [ UVLO ─ precharge (Q103) ─ main FET (Q101) ] ──VOUT──► J3/J4 XT30 (ODrives)
+ J1 BAT+ ──VBAT──► [ UVLO ─ precharge (Q103) ─ main FET (Q101) ] ──VOUT──► J3/J4 XT30 (loads)
  J2 BAT- ──GND                      │                             └──────► DC/DC converters (planned)
                                     └─ EN_LOADS ──────────────────────────► converter enables (planned)
 ```
