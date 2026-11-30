@@ -501,5 +501,16 @@
 		(thermal_bridge_angle 0)
 		(uuid "fc0400a6-c1aa-4903-a2ad-cca8ea3bf422")
 	)
+	(model "${KIPRJMOD}/lib/3d/IAUAN04S7N004.stp"
+		(offset
+			(xyz 0.5 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
 	(embedded_fonts no)
 )

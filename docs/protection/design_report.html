@@ -54,7 +54,7 @@ Hesaplanan koruma eşikleri hedeflerle örtüşüyor: I²t start 50 A, SCP 80 A,
 <h3>3.1 Power path girişi (J1, J2, D101, C102/C103/C109, R125/C110)</h3>
 <table>
 <tr><th>Ref</th><th>Parça</th><th>Neden</th><th>Datasheet kontrolü</th></tr>
-<tr><td>J1 / J2</td><td>KLS8-01128-PC-250A ×2</td><td>Her pole için tek terminal (root sayfada). Tüm battery akımı bu terminalden geçer; terminal ve kablo akım değeri I²t başlangıcına (50 A) göre seçilmeli.</td><td>Placeholder</td></tr>
+<tr><td>J1 / J2</td><td>Batarya terminali ×2 (henüz seçilmedi)</td><td>Her pole için tek terminal (root sayfada). Tüm battery akımı bu terminalden geçer; terminal ve kablo akım değeri I²t başlangıcına (50 A) göre seçilmeli.</td><td>Placeholder</td></tr>
 <tr><td>D101</td><td>SZ1SMC22AT3G</td><td>Input TVS, 1500 W. Hot-plug ringing ve kesilme spike'ını sınırlar. VWM 22 V ≥ 21 V max pack; 21 V'u kesmeyen en düşük seri, clamp 35.5 V ile Q101'in 40 V'una ~4.5 V marj bırakır.</td><td>VBR 24.4–26.9 V, Vc 35.5 V @ 42.2 A, IR ≤ 5 µA @ 22 V, AEC-Q101 <span class="ok">✓</span></td></tr>
 <tr><td>C102, C103, C109</td><td>10 µF 50 V X7R 1210</td><td>Input decoupling. Kesilmede inductive enerjiyi kısmen alır. TI 9.4: TVS + input cap kombinasyonu.</td><td>50 V/21 V = %42 kullanım <span class="ok">✓</span>. DC-bias ile efektif ~%50.</td></tr>
 <tr><td>R125 + C110</td><td>0.22 Ω + 100 µF (DNP)</td><td>Hot-plug ringing görülürse damping RC. DNP bırakmak takma kıvılcımını küçük tutar.</td><td>Opsiyon, test sırasında karar verilir.</td></tr>

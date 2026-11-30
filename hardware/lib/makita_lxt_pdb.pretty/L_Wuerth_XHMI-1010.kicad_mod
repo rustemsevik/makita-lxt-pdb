@@ -3,10 +3,10 @@
 	(generator "pcbnew")
 	(generator_version "9.0")
 	(layer "F.Cu")
-	(descr "Wurth WE-XHMI 1010 power inductor (e.g. 744393605220), body 11.3 x 10.0 mm, land pattern per Wurth datasheet: pads 2.5 x 9.0 mm, 3.9 mm gap, no vias/traces between pads")
+	(descr "Wurth WE-XHMI 1010 power inductor (e.g. 744393605220), body 10.0 (pad axis) x 11.3 mm, land pattern per Wurth datasheet: pads 2.5 x 9.0 mm, 3.9 mm gap, no vias/traces between pads")
 	(tags "inductor Wurth WE-XHMI 1010 744393605220")
 	(property "Reference" "REF**"
-		(at 0 -6.2 0)
+		(at 0 -6.65 0)
 		(layer "F.SilkS")
 		(uuid "0b8f6a3e-6d0e-4c5b-9f1a-2a6c7c1d1001")
 		(effects
@@ -17,7 +17,7 @@
 		)
 	)
 	(property "Value" "L_Wuerth_XHMI-1010"
-		(at 0 6.2 0)
+		(at 0 6.65 0)
 		(layer "F.Fab")
 		(uuid "0b8f6a3e-6d0e-4c5b-9f1a-2a6c7c1d1002")
 		(effects
@@ -53,8 +53,8 @@
 	)
 	(attr smd)
 	(fp_line
-		(start -5.76 -5.11)
-		(end 5.76 -5.11)
+		(start -5.11 -5.76)
+		(end 5.11 -5.76)
 		(stroke
 			(width 0.12)
 			(type solid)
@@ -63,8 +63,8 @@
 		(uuid "0b8f6a3e-6d0e-4c5b-9f1a-2a6c7c1d1006")
 	)
 	(fp_line
-		(start -5.76 5.11)
-		(end 5.76 5.11)
+		(start -5.11 5.76)
+		(end 5.11 5.76)
 		(stroke
 			(width 0.12)
 			(type solid)
@@ -73,8 +73,8 @@
 		(uuid "0b8f6a3e-6d0e-4c5b-9f1a-2a6c7c1d1007")
 	)
 	(fp_rect
-		(start -5.9 -5.25)
-		(end 5.9 5.25)
+		(start -5.25 -5.9)
+		(end 5.25 5.9)
 		(stroke
 			(width 0.05)
 			(type solid)
@@ -84,8 +84,8 @@
 		(uuid "0b8f6a3e-6d0e-4c5b-9f1a-2a6c7c1d1008")
 	)
 	(fp_rect
-		(start -5.65 -5)
-		(end 5.65 5)
+		(start -5 -5.65)
+		(end 5 5.65)
 		(stroke
 			(width 0.1)
 			(type solid)
@@ -150,6 +150,17 @@
 			(pts
 				(xy -1.95 -4.5) (xy 1.95 -4.5) (xy 1.95 4.5) (xy -1.95 4.5)
 			)
+		)
+	)
+	(model "${KIPRJMOD}/lib/3d/744393605220.stp"
+		(offset
+			(xyz 0 0 0.5)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 90)
 		)
 	)
 	(embedded_fonts no)

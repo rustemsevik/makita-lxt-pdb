@@ -49,30 +49,6 @@
 			)
 		)
 	)
-	(property "JLC_3DModel" "28929f5993da47d78f839caafe0aea8f"
-		(at 0 0 0)
-		(layer "Cmts.User")
-		(hide yes)
-		(uuid "b13e66a7-5d70-424d-bbd8-df9a59e93c8d")
-		(effects
-			(font
-				(size 1.27 1.27)
-				(thickness 0.15)
-			)
-		)
-	)
-	(property "JLC_3D_Size" "3.05 3.052"
-		(at 0 0 0)
-		(layer "Cmts.User")
-		(hide yes)
-		(uuid "00e01675-0a92-4867-84c7-b5069afd0576")
-		(effects
-			(font
-				(size 1.27 1.27)
-				(thickness 0.15)
-			)
-		)
-	)
 	(fp_line
 		(start -1.55 -1.4499)
 		(end -1.55 -0.266)

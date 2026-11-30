@@ -44,5 +44,5 @@ Vendor datasheets are not stored in this repository. Links to the main parts are
 
 | Ref | Part | Manufacturer | Datasheet |
 |---|---|---|---|
-| J1, J2 | KLS8-01128-PC-250A (battery terminal) | KLS | — |
+| J1, J2 | Battery terminal (part not chosen yet) | — | — |
 | J3, J4 | XT30 (output to ODrives) | Amass | — |
