@@ -13,7 +13,7 @@ and will also carry the on-board DC/DC converters.
 |---|---|---|
 | Protection (TPS12120-Q1 high-side switch) | `hardware/sheets/protection.kicad_sch` | Schematic done |
 | 100W USB-C PD output (MPQ4242B) | `hardware/sheets/usb_pd.kicad_sch` | Schematic done |
-| 5V 5A buck output (AP64500Q) | `hardware/sheets/buck_5v.kicad_sch` | Schematic done |
+| 5V 5A buck output (AP64500Q) | `hardware/sheets/5v5a.kicad_sch` | Schematic done |
 | Other DC/DC converters | — | Not started |
 | PCB layout | `hardware/makita_lxt_pdb.kicad_pcb` | Not started |
 

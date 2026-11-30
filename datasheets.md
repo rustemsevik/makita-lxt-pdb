@@ -29,7 +29,7 @@ Vendor datasheets are not stored in this repository. Links to the main parts are
 | U202 | TPD4E05U06DQA (USB ESD) | Texas Instruments | [tpd4e05u06.pdf](https://www.ti.com/lit/ds/symlink/tpd4e05u06.pdf) |
 | J201 | UJ20-C-H-G-SMT-1-P16-TR (USB-C receptacle) | Same Sky | — |
 
-## 5V buck sheet (`hardware/sheets/buck_5v.kicad_sch`)
+## 5V buck sheet (`hardware/sheets/5v5a.kicad_sch`)
 
 | Ref | Part | Manufacturer | Datasheet |
 |---|---|---|---|
@@ -37,6 +37,7 @@ Vendor datasheets are not stored in this repository. Links to the main parts are
 | L302 | 744393605220 (22 µH, WE-XHMI 1010, AEC-Q200) | Würth Elektronik | [744393605220.pdf](https://www.we-online.com/components/products/datasheet/744393605220.pdf) |
 | L301 | TFM201210ALMAR33MTAA (330 nH input filter) | TDK | — |
 | TP301, TP303 | RCU-0C (test point) | TE Connectivity | — |
+| D301 | SML-D12P8WT86C (green LED, 5 V present) | Rohm | [datasheet](https://www.rohm.com/datasheet?p=SML-D12P8W(C)) |
 | J301 | XT30 (5 V output) | Amass | — |
 
 ## Root sheet

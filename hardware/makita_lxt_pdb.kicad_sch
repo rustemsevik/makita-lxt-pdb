@@ -1462,7 +1462,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Sheetfile" "sheets/buck_5v.kicad_sch"
+		(property "Sheetfile" "sheets/5v5a.kicad_sch"
 			(at 177.8 152.9846 0)
 			(effects
 				(font
