@@ -1,0 +1,156 @@
+(footprint "L_Wuerth_XHMI-1010"
+	(version 20241229)
+	(generator "pcbnew")
+	(generator_version "9.0")
+	(layer "F.Cu")
+	(descr "Wurth WE-XHMI 1010 power inductor (e.g. 744393605220), body 11.3 x 10.0 mm, land pattern per Wurth datasheet: pads 2.5 x 9.0 mm, 3.9 mm gap, no vias/traces between pads")
+	(tags "inductor Wurth WE-XHMI 1010 744393605220")
+	(property "Reference" "REF**"
+		(at 0 -6.2 0)
+		(layer "F.SilkS")
+		(uuid "0b8f6a3e-6d0e-4c5b-9f1a-2a6c7c1d1001")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "L_Wuerth_XHMI-1010"
+		(at 0 6.2 0)
+		(layer "F.Fab")
+		(uuid "0b8f6a3e-6d0e-4c5b-9f1a-2a6c7c1d1002")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" "https://www.we-online.com/components/products/datasheet/744393605220.pdf"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "0b8f6a3e-6d0e-4c5b-9f1a-2a6c7c1d1003")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Description" "Wurth WE-XHMI 1010 SMD power inductor"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "0b8f6a3e-6d0e-4c5b-9f1a-2a6c7c1d1004")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr smd)
+	(fp_line
+		(start -5.76 -5.11)
+		(end 5.76 -5.11)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "0b8f6a3e-6d0e-4c5b-9f1a-2a6c7c1d1006")
+	)
+	(fp_line
+		(start -5.76 5.11)
+		(end 5.76 5.11)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "0b8f6a3e-6d0e-4c5b-9f1a-2a6c7c1d1007")
+	)
+	(fp_rect
+		(start -5.9 -5.25)
+		(end 5.9 5.25)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.CrtYd")
+		(uuid "0b8f6a3e-6d0e-4c5b-9f1a-2a6c7c1d1008")
+	)
+	(fp_rect
+		(start -5.65 -5)
+		(end 5.65 5)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.Fab")
+		(uuid "0b8f6a3e-6d0e-4c5b-9f1a-2a6c7c1d1005")
+	)
+	(fp_text user "${REFERENCE}"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(uuid "0b8f6a3e-6d0e-4c5b-9f1a-2a6c7c1d1009")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(pad "1" smd roundrect
+		(at -3.2 0)
+		(size 2.5 9)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(roundrect_rratio 0.1)
+		(uuid "0b8f6a3e-6d0e-4c5b-9f1a-2a6c7c1d100a")
+	)
+	(pad "2" smd roundrect
+		(at 3.2 0)
+		(size 2.5 9)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(roundrect_rratio 0.1)
+		(uuid "0b8f6a3e-6d0e-4c5b-9f1a-2a6c7c1d100b")
+	)
+	(zone
+		(net 0)
+		(net_name "")
+		(layers "F&B.Cu")
+		(uuid "0b8f6a3e-6d0e-4c5b-9f1a-2a6c7c1d100c")
+		(name "XHMI_no_vias_traces")
+		(hatch edge 0.5)
+		(connect_pads
+			(clearance 0)
+		)
+		(min_thickness 0.25)
+		(filled_areas_thickness no)
+		(keepout
+			(tracks not_allowed)
+			(vias not_allowed)
+			(pads allowed)
+			(copperpour allowed)
+			(footprints allowed)
+		)
+		(placement
+			(enabled no)
+			(sheetname "")
+		)
+		(fill
+			(thermal_gap 0.5)
+			(thermal_bridge_width 0.5)
+		)
+		(polygon
+			(pts
+				(xy -1.95 -4.5) (xy 1.95 -4.5) (xy 1.95 4.5) (xy -1.95 4.5)
+			)
+		)
+	)
+	(embedded_fonts no)
+)

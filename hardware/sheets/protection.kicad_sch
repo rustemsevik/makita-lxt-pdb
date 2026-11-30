@@ -4542,12 +4542,6 @@
 		(uuid "5a40ada4-5561-464c-85d0-3ae8e6e14be7")
 	)
 	(junction
-		(at 59.69 107.95)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "63e42f35-6f7a-4531-9dac-ec6c16a22b74")
-	)
-	(junction
 		(at 80.01 82.55)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -6121,6 +6115,892 @@
 				(color 120 120 120 1)
 			)
 		)
+		(column_widths 26 37 39)
+		(row_heights 4.2 4.2 4.2 4.2 4.2 4.2 4.2 4.2 4.2)
+		(cells
+			(table_cell "What"
+				(exclude_from_sim no)
+				(at 300 80.8 0)
+				(size 26 4.2)
+				(margins 0.9525 0.9525 0.9525 0.9525)
+				(span 1 1)
+				(fill
+					(type color)
+					(color 218 245 222 1)
+				)
+				(effects
+					(font
+						(size 1.27 1.27)
+						(bold yes)
+						(color 30 30 30 1)
+					)
+					(justify left)
+				)
+				(uuid "3ff2b24f-749d-4e72-818d-821e014f1c4e")
+			)
+			(table_cell "Parts"
+				(exclude_from_sim no)
+				(at 326 80.8 0)
+				(size 37 4.2)
+				(margins 0.9525 0.9525 0.9525 0.9525)
+				(span 1 1)
+				(fill
+					(type color)
+					(color 218 245 222 1)
+				)
+				(effects
+					(font
+						(size 1.27 1.27)
+						(bold yes)
+						(color 30 30 30 1)
+					)
+					(justify left)
+				)
+				(uuid "dfea4458-4ade-4c5a-af7f-dd0f05ed5970")
+			)
+			(table_cell "Value / behaviour"
+				(exclude_from_sim no)
+				(at 363 80.8 0)
+				(size 39 4.2)
+				(margins 0.9525 0.9525 0.9525 0.9525)
+				(span 1 1)
+				(fill
+					(type color)
+					(color 218 245 222 1)
+				)
+				(effects
+					(font
+						(size 1.27 1.27)
+						(bold yes)
+						(color 30 30 30 1)
+					)
+					(justify left)
+				)
+				(uuid "3cd290c7-4bad-4282-86b1-c585876a08f2")
+			)
+			(table_cell "Start mode"
+				(exclude_from_sim no)
+				(at 300 85 0)
+				(size 26 4.2)
+				(margins 0.9525 0.9525 0.9525 0.9525)
+				(span 1 1)
+				(fill
+					(type none)
+				)
+				(effects
+					(font
+						(size 1.27 1.27)
+						(bold yes)
+						(color 30 30 30 1)
+					)
+					(justify left)
+				)
+				(uuid "8e6faa97-4440-4ada-8d69-ab3ac1a6c700")
+			)
+			(table_cell "R118 100k (LPM low)"
+				(exclude_from_sim no)
+				(at 326 85 0)
+				(size 37 4.2)
+				(margins 0.9525 0.9525 0.9525 0.9525)
+				(span 1 1)
+				(fill
+					(type none)
+				)
+				(effects
+					(font
+						(size 1.27 1.27)
+						(color 30 30 30 1)
+					)
+					(justify left)
+				)
+				(uuid "99678d31-acb1-413b-a218-706e9475f871")
+			)
+			(table_cell "always starts in precharge"
+				(exclude_from_sim no)
+				(at 363 85 0)
+				(size 39 4.2)
+				(margins 0.9525 0.9525 0.9525 0.9525)
+				(span 1 1)
+				(fill
+					(type none)
+				)
+				(effects
+					(font
+						(size 1.27 1.27)
+						(color 30 30 30 1)
+					)
+					(justify left)
+				)
+				(uuid "2d8034c6-7d60-4c53-ad72-6adbc0fe6e65")
+			)
+			(table_cell "Precharge path"
+				(exclude_from_sim no)
+				(at 300 89.2 0)
+				(size 26 4.2)
+				(margins 0.9525 0.9525 0.9525 0.9525)
+				(span 1 1)
+				(fill
+					(type none)
+				)
+				(effects
+					(font
+						(size 1.27 1.27)
+						(bold yes)
+						(color 30 30 30 1)
+					)
+					(justify left)
+				)
+				(uuid "76bb02bc-e13f-4fee-acf9-acc5d0ae70bc")
+			)
+			(table_cell "Q103 + R115 1 Ω"
+				(exclude_from_sim no)
+				(at 326 89.2 0)
+				(size 37 4.2)
+				(margins 0.9525 0.9525 0.9525 0.9525)
+				(span 1 1)
+				(fill
+					(type none)
+				)
+				(effects
+					(font
+						(size 1.27 1.27)
+						(color 30 30 30 1)
+					)
+					(justify left)
+				)
+				(uuid "76a1fa49-92b1-4a2e-9ac8-3ffbe0cc65dd")
+			)
+			(table_cell "short current limited to ~2 A"
+				(exclude_from_sim no)
+				(at 363 89.2 0)
+				(size 39 4.2)
+				(margins 0.9525 0.9525 0.9525 0.9525)
+				(span 1 1)
+				(fill
+					(type none)
+				)
+				(effects
+					(font
+						(size 1.27 1.27)
+						(color 30 30 30 1)
+					)
+					(justify left)
+				)
+				(uuid "f03958c9-a1c8-485e-9e02-54f40b6c584b")
+			)
+			(table_cell "Precharge speed"
+				(exclude_from_sim no)
+				(at 300 93.4 0)
+				(size 26 4.2)
+				(margins 0.9525 0.9525 0.9525 0.9525)
+				(span 1 1)
+				(fill
+					(type none)
+				)
+				(effects
+					(font
+						(size 1.27 1.27)
+						(bold yes)
+						(color 30 30 30 1)
+					)
+					(justify left)
+				)
+				(uuid "53305ab5-16f3-4999-a242-63d16526d5a3")
+			)
+			(table_cell "R116 330 Ω + C113 2.2 µF"
+				(exclude_from_sim no)
+				(at 326 93.4 0)
+				(size 37 4.2)
+				(margins 0.9525 0.9525 0.9525 0.9525)
+				(span 1 1)
+				(fill
+					(type none)
+				)
+				(effects
+					(font
+						(size 1.27 1.27)
+						(color 30 30 30 1)
+					)
+					(justify left)
+				)
+				(uuid "9c9a8332-adb3-47d3-bda6-181bfd8f2f54")
+			)
+			(table_cell "~70 V/s, full in 0.3-0.5 s"
+				(exclude_from_sim no)
+				(at 363 93.4 0)
+				(size 39 4.2)
+				(margins 0.9525 0.9525 0.9525 0.9525)
+				(span 1 1)
+				(fill
+					(type none)
+				)
+				(effects
+					(font
+						(size 1.27 1.27)
+						(color 30 30 30 1)
+					)
+					(justify left)
+				)
+				(uuid "6160b0ae-5f45-4898-89ed-f0da4902d459")
+			)
+			(table_cell "Switch to Q101"
+				(exclude_from_sim no)
+				(at 300 97.6 0)
+				(size 26 4.2)
+				(margins 0.9525 0.9525 0.9525 0.9525)
+				(span 1 1)
+				(fill
+					(type none)
+				)
+				(effects
+					(font
+						(size 1.27 1.27)
+						(bold yes)
+						(color 30 30 30 1)
+					)
+					(justify left)
+				)
+				(uuid "d4233bd3-664f-494e-8bde-1142731da01e")
+			)
+			(table_cell "R115 (load wakeup)"
+				(exclude_from_sim no)
+				(at 326 97.6 0)
+				(size 37 4.2)
+				(margins 0.9525 0.9525 0.9525 0.9525)
+				(span 1 1)
+				(fill
+					(type none)
+				)
+				(effects
+					(font
+						(size 1.27 1.27)
+						(color 30 30 30 1)
+					)
+					(justify left)
+				)
+				(uuid "f16063e2-46a9-4446-8e1f-7af443d6d29f")
+			)
+			(table_cell "when load > 0.2 A"
+				(exclude_from_sim no)
+				(at 363 97.6 0)
+				(size 39 4.2)
+				(margins 0.9525 0.9525 0.9525 0.9525)
+				(span 1 1)
+				(fill
+					(type none)
+				)
+				(effects
+					(font
+						(size 1.27 1.27)
+						(color 30 30 30 1)
+					)
+					(justify left)
+				)
+				(uuid "8eed21d1-55fa-43a9-991f-3bb368abb3c3")
+			)
+			(table_cell "Converter enable"
+				(exclude_from_sim no)
+				(at 300 101.8 0)
+				(size 26 4.2)
+				(margins 0.9525 0.9525 0.9525 0.9525)
+				(span 1 1)
+				(fill
+					(type none)
+				)
+				(effects
+					(font
+						(size 1.27 1.27)
+						(bold yes)
+						(color 30 30 30 1)
+					)
+					(justify left)
+				)
+				(uuid "69665561-a46c-4578-aaab-b42c114685f8")
+			)
+			(table_cell "Q104/Q105, 1M + C112 100n"
+				(exclude_from_sim no)
+				(at 326 101.8 0)
+				(size 37 4.2)
+				(margins 0.9525 0.9525 0.9525 0.9525)
+				(span 1 1)
+				(fill
+					(type none)
+				)
+				(effects
+					(font
+						(size 1.27 1.27)
+						(color 30 30 30 1)
+					)
+					(justify left)
+				)
+				(uuid "de1ae922-5d7c-431e-9054-9c768c8ab395")
+			)
+			(table_cell "ON when VOUT ready, +0.1 s"
+				(exclude_from_sim no)
+				(at 363 101.8 0)
+				(size 39 4.2)
+				(margins 0.9525 0.9525 0.9525 0.9525)
+				(span 1 1)
+				(fill
+					(type none)
+				)
+				(effects
+					(font
+						(size 1.27 1.27)
+						(color 30 30 30 1)
+					)
+					(justify left)
+				)
+				(uuid "c90d2c58-1220-4fbe-9efc-a6cb1b35f564")
+			)
+			(table_cell "Output LED"
+				(exclude_from_sim no)
+				(at 300 106 0)
+				(size 26 4.2)
+				(margins 0.9525 0.9525 0.9525 0.9525)
+				(span 1 1)
+				(fill
+					(type none)
+				)
+				(effects
+					(font
+						(size 1.27 1.27)
+						(bold yes)
+						(color 30 30 30 1)
+					)
+					(justify left)
+				)
+				(uuid "103de767-c573-4ea4-88dd-36f725754a78")
+			)
+			(table_cell "D108 + R126 8.2k"
+				(exclude_from_sim no)
+				(at 326 106 0)
+				(size 37 4.2)
+				(margins 0.9525 0.9525 0.9525 0.9525)
+				(span 1 1)
+				(fill
+					(type none)
+				)
+				(effects
+					(font
+						(size 1.27 1.27)
+						(color 30 30 30 1)
+					)
+					(justify left)
+				)
+				(uuid "38280445-a5a4-4014-9493-998dade832de")
+			)
+			(table_cell "ON = VOUT present, ~2 mA"
+				(exclude_from_sim no)
+				(at 363 106 0)
+				(size 39 4.2)
+				(margins 0.9525 0.9525 0.9525 0.9525)
+				(span 1 1)
+				(fill
+					(type none)
+				)
+				(effects
+					(font
+						(size 1.27 1.27)
+						(color 30 30 30 1)
+					)
+					(justify left)
+				)
+				(uuid "f41dd4ff-c304-46dc-9ebe-66e317d7ee12")
+			)
+			(table_cell "Output clamps"
+				(exclude_from_sim no)
+				(at 300 110.2 0)
+				(size 26 4.2)
+				(margins 0.9525 0.9525 0.9525 0.9525)
+				(span 1 1)
+				(fill
+					(type none)
+				)
+				(effects
+					(font
+						(size 1.27 1.27)
+						(bold yes)
+						(color 30 30 30 1)
+					)
+					(justify left)
+				)
+				(uuid "3b5ba7c7-4e7d-44e8-8ec3-2f16ce1382f8")
+			)
+			(table_cell "D102 Schottky, D104 TVS"
+				(exclude_from_sim no)
+				(at 326 110.2 0)
+				(size 37 4.2)
+				(margins 0.9525 0.9525 0.9525 0.9525)
+				(span 1 1)
+				(fill
+					(type none)
+				)
+				(effects
+					(font
+						(size 1.27 1.27)
+						(color 30 30 30 1)
+					)
+					(justify left)
+				)
+				(uuid "1bfccd03-1ad5-4e87-844a-b46b271815e3")
+			)
+			(table_cell "VOUT held in -0.5 ... ~39 V"
+				(exclude_from_sim no)
+				(at 363 110.2 0)
+				(size 39 4.2)
+				(margins 0.9525 0.9525 0.9525 0.9525)
+				(span 1 1)
+				(fill
+					(type none)
+				)
+				(effects
+					(font
+						(size 1.27 1.27)
+						(color 30 30 30 1)
+					)
+					(justify left)
+				)
+				(uuid "940aea76-7948-4ffb-84a8-186bd855811c")
+			)
+			(table_cell "Input clamp"
+				(exclude_from_sim no)
+				(at 300 114.4 0)
+				(size 26 4.2)
+				(margins 0.9525 0.9525 0.9525 0.9525)
+				(span 1 1)
+				(fill
+					(type none)
+				)
+				(effects
+					(font
+						(size 1.27 1.27)
+						(bold yes)
+						(color 30 30 30 1)
+					)
+					(justify left)
+				)
+				(uuid "662a31da-666a-4004-a217-2feceb336d8e")
+			)
+			(table_cell "D101 TVS 22 V"
+				(exclude_from_sim no)
+				(at 326 114.4 0)
+				(size 37 4.2)
+				(margins 0.9525 0.9525 0.9525 0.9525)
+				(span 1 1)
+				(fill
+					(type none)
+				)
+				(effects
+					(font
+						(size 1.27 1.27)
+						(color 30 30 30 1)
+					)
+					(justify left)
+				)
+				(uuid "e5bf515c-9f14-4e54-a2df-babc7d05c74a")
+			)
+			(table_cell "battery side spikes"
+				(exclude_from_sim no)
+				(at 363 114.4 0)
+				(size 39 4.2)
+				(margins 0.9525 0.9525 0.9525 0.9525)
+				(span 1 1)
+				(fill
+					(type none)
+				)
+				(effects
+					(font
+						(size 1.27 1.27)
+						(color 30 30 30 1)
+					)
+					(justify left)
+				)
+				(uuid "b009ab31-712e-41a1-8b47-26dd2cb7020d")
+			)
+		)
+	)
+	(table
+		(column_count 2)
+		(border
+			(external yes)
+			(header yes)
+			(stroke
+				(width 0.3)
+				(type solid)
+				(color 70 70 70 1)
+			)
+		)
+		(separators
+			(rows yes)
+			(cols yes)
+			(stroke
+				(width 0.12)
+				(type solid)
+				(color 120 120 120 1)
+			)
+		)
+		(column_widths 16 100)
+		(row_heights 4.2 4.2 4.2 4.2 4.2 4.2 4.2 4.2 4.2)
+		(cells
+			(table_cell "Step"
+				(exclude_from_sim no)
+				(at 42 237 0)
+				(size 16 4.2)
+				(margins 0.9525 0.9525 0.9525 0.9525)
+				(span 1 1)
+				(fill
+					(type color)
+					(color 220 232 255 1)
+				)
+				(effects
+					(font
+						(size 1.27 1.27)
+						(bold yes)
+						(color 30 30 30 1)
+					)
+					(justify left)
+				)
+				(uuid "62808fcc-26ca-4c2a-ac6e-9ee26b16cfe4")
+			)
+			(table_cell "What happens"
+				(exclude_from_sim no)
+				(at 58 237 0)
+				(size 100 4.2)
+				(margins 0.9525 0.9525 0.9525 0.9525)
+				(span 1 1)
+				(fill
+					(type color)
+					(color 220 232 255 1)
+				)
+				(effects
+					(font
+						(size 1.27 1.27)
+						(bold yes)
+						(color 30 30 30 1)
+					)
+					(justify left)
+				)
+				(uuid "b00c8e5d-6d9b-44a2-be88-d4555918e156")
+			)
+			(table_cell "1"
+				(exclude_from_sim no)
+				(at 42 241.2 0)
+				(size 16 4.2)
+				(margins 0.9525 0.9525 0.9525 0.9525)
+				(span 1 1)
+				(fill
+					(type none)
+				)
+				(effects
+					(font
+						(size 1.27 1.27)
+						(bold yes)
+						(color 30 30 30 1)
+					)
+					(justify left)
+				)
+				(uuid "172ce918-1bcd-414c-86d8-5ffad23a1869")
+			)
+			(table_cell "SW101 on. If the battery is above 16.1 V the chip starts."
+				(exclude_from_sim no)
+				(at 58 241.2 0)
+				(size 100 4.2)
+				(margins 0.9525 0.9525 0.9525 0.9525)
+				(span 1 1)
+				(fill
+					(type none)
+				)
+				(effects
+					(font
+						(size 1.27 1.27)
+						(color 30 30 30 1)
+					)
+					(justify left)
+				)
+				(uuid "74ae85ae-540d-472f-b94d-4c446016aadf")
+			)
+			(table_cell "2"
+				(exclude_from_sim no)
+				(at 42 245.4 0)
+				(size 16 4.2)
+				(margins 0.9525 0.9525 0.9525 0.9525)
+				(span 1 1)
+				(fill
+					(type none)
+				)
+				(effects
+					(font
+						(size 1.27 1.27)
+						(bold yes)
+						(color 30 30 30 1)
+					)
+					(justify left)
+				)
+				(uuid "ac9cccb4-c39e-4c2a-a040-dd2cf88a4493")
+			)
+			(table_cell "Only the small FET Q103 turns on (LPM low). Output caps charge slowly through R115."
+				(exclude_from_sim no)
+				(at 58 245.4 0)
+				(size 100 4.2)
+				(margins 0.9525 0.9525 0.9525 0.9525)
+				(span 1 1)
+				(fill
+					(type none)
+				)
+				(effects
+					(font
+						(size 1.27 1.27)
+						(color 30 30 30 1)
+					)
+					(justify left)
+				)
+				(uuid "9cf22166-6fd1-410d-b531-388a59c4d28c")
+			)
+			(table_cell "3"
+				(exclude_from_sim no)
+				(at 42 249.6 0)
+				(size 16 4.2)
+				(margins 0.9525 0.9525 0.9525 0.9525)
+				(span 1 1)
+				(fill
+					(type none)
+				)
+				(effects
+					(font
+						(size 1.27 1.27)
+						(bold yes)
+						(color 30 30 30 1)
+					)
+					(justify left)
+				)
+				(uuid "db8f54fc-47f6-4fcd-8fad-ab6ba7329c08")
+			)
+			(table_cell "Q104/Q105 keep the converters off (EN_LOADS low) until VOUT is near battery voltage."
+				(exclude_from_sim no)
+				(at 58 249.6 0)
+				(size 100 4.2)
+				(margins 0.9525 0.9525 0.9525 0.9525)
+				(span 1 1)
+				(fill
+					(type none)
+				)
+				(effects
+					(font
+						(size 1.27 1.27)
+						(color 30 30 30 1)
+					)
+					(justify left)
+				)
+				(uuid "658f4871-43f1-4743-afd2-17e5e3449cbc")
+			)
+			(table_cell "4"
+				(exclude_from_sim no)
+				(at 42 253.8 0)
+				(size 16 4.2)
+				(margins 0.9525 0.9525 0.9525 0.9525)
+				(span 1 1)
+				(fill
+					(type none)
+				)
+				(effects
+					(font
+						(size 1.27 1.27)
+						(bold yes)
+						(color 30 30 30 1)
+					)
+					(justify left)
+				)
+				(uuid "dc95f189-21f5-4a84-8acd-b299bd41519a")
+			)
+			(table_cell "Converters start. When load > 0.2 A the big FET Q101 turns on, then Q103 turns off."
+				(exclude_from_sim no)
+				(at 58 253.8 0)
+				(size 100 4.2)
+				(margins 0.9525 0.9525 0.9525 0.9525)
+				(span 1 1)
+				(fill
+					(type none)
+				)
+				(effects
+					(font
+						(size 1.27 1.27)
+						(color 30 30 30 1)
+					)
+					(justify left)
+				)
+				(uuid "303a615b-36a5-429d-b696-726ef5be90fb")
+			)
+			(table_cell "5"
+				(exclude_from_sim no)
+				(at 42 258 0)
+				(size 16 4.2)
+				(margins 0.9525 0.9525 0.9525 0.9525)
+				(span 1 1)
+				(fill
+					(type none)
+				)
+				(effects
+					(font
+						(size 1.27 1.27)
+						(bold yes)
+						(color 30 30 30 1)
+					)
+					(justify left)
+				)
+				(uuid "a848ec8e-7855-4a15-8b23-b2acd31a94b6")
+			)
+			(table_cell "Normal running: full current through Q101, all protections active."
+				(exclude_from_sim no)
+				(at 58 258 0)
+				(size 100 4.2)
+				(margins 0.9525 0.9525 0.9525 0.9525)
+				(span 1 1)
+				(fill
+					(type none)
+				)
+				(effects
+					(font
+						(size 1.27 1.27)
+						(color 30 30 30 1)
+					)
+					(justify left)
+				)
+				(uuid "90210da6-8c20-45e4-8a2a-90fc710e9bde")
+			)
+			(table_cell "Short"
+				(exclude_from_sim no)
+				(at 42 262.2 0)
+				(size 16 4.2)
+				(margins 0.9525 0.9525 0.9525 0.9525)
+				(span 1 1)
+				(fill
+					(type none)
+				)
+				(effects
+					(font
+						(size 1.27 1.27)
+						(bold yes)
+						(color 30 30 30 1)
+					)
+					(justify left)
+				)
+				(uuid "b96644e1-e522-4e0b-bd6a-190b6e02c265")
+			)
+			(table_cell "Output shorted at start: VOUT cannot rise -> Q101 on -> SCP trips -> latch off."
+				(exclude_from_sim no)
+				(at 58 262.2 0)
+				(size 100 4.2)
+				(margins 0.9525 0.9525 0.9525 0.9525)
+				(span 1 1)
+				(fill
+					(type none)
+				)
+				(effects
+					(font
+						(size 1.27 1.27)
+						(color 30 30 30 1)
+					)
+					(justify left)
+				)
+				(uuid "d51a1b50-86ba-484e-a8e1-63430ac7b53f")
+			)
+			(table_cell "Low batt"
+				(exclude_from_sim no)
+				(at 42 266.4 0)
+				(size 16 4.2)
+				(margins 0.9525 0.9525 0.9525 0.9525)
+				(span 1 1)
+				(fill
+					(type none)
+				)
+				(effects
+					(font
+						(size 1.27 1.27)
+						(bold yes)
+						(color 30 30 30 1)
+					)
+					(justify left)
+				)
+				(uuid "611b44e2-6206-4800-9c24-472b7eecdc76")
+			)
+			(table_cell "Battery below 14.9 V: everything turns off, LED off, battery is protected."
+				(exclude_from_sim no)
+				(at 58 266.4 0)
+				(size 100 4.2)
+				(margins 0.9525 0.9525 0.9525 0.9525)
+				(span 1 1)
+				(fill
+					(type none)
+				)
+				(effects
+					(font
+						(size 1.27 1.27)
+						(color 30 30 30 1)
+					)
+					(justify left)
+				)
+				(uuid "e6bc1470-e12e-4811-b8fa-b4eaf3c9acf8")
+			)
+			(table_cell "Tip"
+				(exclude_from_sim no)
+				(at 42 270.6 0)
+				(size 16 4.2)
+				(margins 0.9525 0.9525 0.9525 0.9525)
+				(span 1 1)
+				(fill
+					(type none)
+				)
+				(effects
+					(font
+						(size 1.27 1.27)
+						(bold yes)
+						(color 30 30 30 1)
+					)
+					(justify left)
+				)
+				(uuid "05c7db6b-647b-410d-8056-2eb5e5eeb9fe")
+			)
+			(table_cell "Plug in the loads with SW101 off."
+				(exclude_from_sim no)
+				(at 58 270.6 0)
+				(size 100 4.2)
+				(margins 0.9525 0.9525 0.9525 0.9525)
+				(span 1 1)
+				(fill
+					(type none)
+				)
+				(effects
+					(font
+						(size 1.27 1.27)
+						(color 30 30 30 1)
+					)
+					(justify left)
+				)
+				(uuid "c735dfa4-ce88-432d-9d35-93a54ecf3f5b")
+			)
+		)
+	)
+	(table
+		(column_count 3)
+		(border
+			(external yes)
+			(header yes)
+			(stroke
+				(width 0.3)
+				(type solid)
+				(color 70 70 70 1)
+			)
+		)
+		(separators
+			(rows yes)
+			(cols yes)
+			(stroke
+				(width 0.12)
+				(type solid)
+				(color 120 120 120 1)
+			)
+		)
 		(column_widths 18 20 46)
 		(row_heights 4.2 4.2 4.2 4.2 4.2 4.2 4.2)
 		(cells
@@ -7041,892 +7921,6 @@
 			)
 		)
 	)
-	(table
-		(column_count 2)
-		(border
-			(external yes)
-			(header yes)
-			(stroke
-				(width 0.3)
-				(type solid)
-				(color 70 70 70 1)
-			)
-		)
-		(separators
-			(rows yes)
-			(cols yes)
-			(stroke
-				(width 0.12)
-				(type solid)
-				(color 120 120 120 1)
-			)
-		)
-		(column_widths 16 100)
-		(row_heights 4.2 4.2 4.2 4.2 4.2 4.2 4.2 4.2 4.2)
-		(cells
-			(table_cell "Step"
-				(exclude_from_sim no)
-				(at 42 237 0)
-				(size 16 4.2)
-				(margins 0.9525 0.9525 0.9525 0.9525)
-				(span 1 1)
-				(fill
-					(type color)
-					(color 220 232 255 1)
-				)
-				(effects
-					(font
-						(size 1.27 1.27)
-						(bold yes)
-						(color 30 30 30 1)
-					)
-					(justify left)
-				)
-				(uuid "62808fcc-26ca-4c2a-ac6e-9ee26b16cfe4")
-			)
-			(table_cell "What happens"
-				(exclude_from_sim no)
-				(at 58 237 0)
-				(size 100 4.2)
-				(margins 0.9525 0.9525 0.9525 0.9525)
-				(span 1 1)
-				(fill
-					(type color)
-					(color 220 232 255 1)
-				)
-				(effects
-					(font
-						(size 1.27 1.27)
-						(bold yes)
-						(color 30 30 30 1)
-					)
-					(justify left)
-				)
-				(uuid "b00c8e5d-6d9b-44a2-be88-d4555918e156")
-			)
-			(table_cell "1"
-				(exclude_from_sim no)
-				(at 42 241.2 0)
-				(size 16 4.2)
-				(margins 0.9525 0.9525 0.9525 0.9525)
-				(span 1 1)
-				(fill
-					(type none)
-				)
-				(effects
-					(font
-						(size 1.27 1.27)
-						(bold yes)
-						(color 30 30 30 1)
-					)
-					(justify left)
-				)
-				(uuid "172ce918-1bcd-414c-86d8-5ffad23a1869")
-			)
-			(table_cell "SW101 on. If the battery is above 16.1 V the chip starts."
-				(exclude_from_sim no)
-				(at 58 241.2 0)
-				(size 100 4.2)
-				(margins 0.9525 0.9525 0.9525 0.9525)
-				(span 1 1)
-				(fill
-					(type none)
-				)
-				(effects
-					(font
-						(size 1.27 1.27)
-						(color 30 30 30 1)
-					)
-					(justify left)
-				)
-				(uuid "74ae85ae-540d-472f-b94d-4c446016aadf")
-			)
-			(table_cell "2"
-				(exclude_from_sim no)
-				(at 42 245.4 0)
-				(size 16 4.2)
-				(margins 0.9525 0.9525 0.9525 0.9525)
-				(span 1 1)
-				(fill
-					(type none)
-				)
-				(effects
-					(font
-						(size 1.27 1.27)
-						(bold yes)
-						(color 30 30 30 1)
-					)
-					(justify left)
-				)
-				(uuid "ac9cccb4-c39e-4c2a-a040-dd2cf88a4493")
-			)
-			(table_cell "Only the small FET Q103 turns on (LPM low). Output caps charge slowly through R115."
-				(exclude_from_sim no)
-				(at 58 245.4 0)
-				(size 100 4.2)
-				(margins 0.9525 0.9525 0.9525 0.9525)
-				(span 1 1)
-				(fill
-					(type none)
-				)
-				(effects
-					(font
-						(size 1.27 1.27)
-						(color 30 30 30 1)
-					)
-					(justify left)
-				)
-				(uuid "9cf22166-6fd1-410d-b531-388a59c4d28c")
-			)
-			(table_cell "3"
-				(exclude_from_sim no)
-				(at 42 249.6 0)
-				(size 16 4.2)
-				(margins 0.9525 0.9525 0.9525 0.9525)
-				(span 1 1)
-				(fill
-					(type none)
-				)
-				(effects
-					(font
-						(size 1.27 1.27)
-						(bold yes)
-						(color 30 30 30 1)
-					)
-					(justify left)
-				)
-				(uuid "db8f54fc-47f6-4fcd-8fad-ab6ba7329c08")
-			)
-			(table_cell "Q104/Q105 keep the converters off (EN_LOADS low) until VOUT is near battery voltage."
-				(exclude_from_sim no)
-				(at 58 249.6 0)
-				(size 100 4.2)
-				(margins 0.9525 0.9525 0.9525 0.9525)
-				(span 1 1)
-				(fill
-					(type none)
-				)
-				(effects
-					(font
-						(size 1.27 1.27)
-						(color 30 30 30 1)
-					)
-					(justify left)
-				)
-				(uuid "658f4871-43f1-4743-afd2-17e5e3449cbc")
-			)
-			(table_cell "4"
-				(exclude_from_sim no)
-				(at 42 253.8 0)
-				(size 16 4.2)
-				(margins 0.9525 0.9525 0.9525 0.9525)
-				(span 1 1)
-				(fill
-					(type none)
-				)
-				(effects
-					(font
-						(size 1.27 1.27)
-						(bold yes)
-						(color 30 30 30 1)
-					)
-					(justify left)
-				)
-				(uuid "dc95f189-21f5-4a84-8acd-b299bd41519a")
-			)
-			(table_cell "Converters start. When load > 0.2 A the big FET Q101 turns on, then Q103 turns off."
-				(exclude_from_sim no)
-				(at 58 253.8 0)
-				(size 100 4.2)
-				(margins 0.9525 0.9525 0.9525 0.9525)
-				(span 1 1)
-				(fill
-					(type none)
-				)
-				(effects
-					(font
-						(size 1.27 1.27)
-						(color 30 30 30 1)
-					)
-					(justify left)
-				)
-				(uuid "303a615b-36a5-429d-b696-726ef5be90fb")
-			)
-			(table_cell "5"
-				(exclude_from_sim no)
-				(at 42 258 0)
-				(size 16 4.2)
-				(margins 0.9525 0.9525 0.9525 0.9525)
-				(span 1 1)
-				(fill
-					(type none)
-				)
-				(effects
-					(font
-						(size 1.27 1.27)
-						(bold yes)
-						(color 30 30 30 1)
-					)
-					(justify left)
-				)
-				(uuid "a848ec8e-7855-4a15-8b23-b2acd31a94b6")
-			)
-			(table_cell "Normal running: full current through Q101, all protections active."
-				(exclude_from_sim no)
-				(at 58 258 0)
-				(size 100 4.2)
-				(margins 0.9525 0.9525 0.9525 0.9525)
-				(span 1 1)
-				(fill
-					(type none)
-				)
-				(effects
-					(font
-						(size 1.27 1.27)
-						(color 30 30 30 1)
-					)
-					(justify left)
-				)
-				(uuid "90210da6-8c20-45e4-8a2a-90fc710e9bde")
-			)
-			(table_cell "Short"
-				(exclude_from_sim no)
-				(at 42 262.2 0)
-				(size 16 4.2)
-				(margins 0.9525 0.9525 0.9525 0.9525)
-				(span 1 1)
-				(fill
-					(type none)
-				)
-				(effects
-					(font
-						(size 1.27 1.27)
-						(bold yes)
-						(color 30 30 30 1)
-					)
-					(justify left)
-				)
-				(uuid "b96644e1-e522-4e0b-bd6a-190b6e02c265")
-			)
-			(table_cell "Output shorted at start: VOUT cannot rise -> Q101 on -> SCP trips -> latch off."
-				(exclude_from_sim no)
-				(at 58 262.2 0)
-				(size 100 4.2)
-				(margins 0.9525 0.9525 0.9525 0.9525)
-				(span 1 1)
-				(fill
-					(type none)
-				)
-				(effects
-					(font
-						(size 1.27 1.27)
-						(color 30 30 30 1)
-					)
-					(justify left)
-				)
-				(uuid "d51a1b50-86ba-484e-a8e1-63430ac7b53f")
-			)
-			(table_cell "Low batt"
-				(exclude_from_sim no)
-				(at 42 266.4 0)
-				(size 16 4.2)
-				(margins 0.9525 0.9525 0.9525 0.9525)
-				(span 1 1)
-				(fill
-					(type none)
-				)
-				(effects
-					(font
-						(size 1.27 1.27)
-						(bold yes)
-						(color 30 30 30 1)
-					)
-					(justify left)
-				)
-				(uuid "611b44e2-6206-4800-9c24-472b7eecdc76")
-			)
-			(table_cell "Battery below 14.9 V: everything turns off, LED off, battery is protected."
-				(exclude_from_sim no)
-				(at 58 266.4 0)
-				(size 100 4.2)
-				(margins 0.9525 0.9525 0.9525 0.9525)
-				(span 1 1)
-				(fill
-					(type none)
-				)
-				(effects
-					(font
-						(size 1.27 1.27)
-						(color 30 30 30 1)
-					)
-					(justify left)
-				)
-				(uuid "e6bc1470-e12e-4811-b8fa-b4eaf3c9acf8")
-			)
-			(table_cell "Tip"
-				(exclude_from_sim no)
-				(at 42 270.6 0)
-				(size 16 4.2)
-				(margins 0.9525 0.9525 0.9525 0.9525)
-				(span 1 1)
-				(fill
-					(type none)
-				)
-				(effects
-					(font
-						(size 1.27 1.27)
-						(bold yes)
-						(color 30 30 30 1)
-					)
-					(justify left)
-				)
-				(uuid "05c7db6b-647b-410d-8056-2eb5e5eeb9fe")
-			)
-			(table_cell "Plug in the loads with SW101 off."
-				(exclude_from_sim no)
-				(at 58 270.6 0)
-				(size 100 4.2)
-				(margins 0.9525 0.9525 0.9525 0.9525)
-				(span 1 1)
-				(fill
-					(type none)
-				)
-				(effects
-					(font
-						(size 1.27 1.27)
-						(color 30 30 30 1)
-					)
-					(justify left)
-				)
-				(uuid "c735dfa4-ce88-432d-9d35-93a54ecf3f5b")
-			)
-		)
-	)
-	(table
-		(column_count 3)
-		(border
-			(external yes)
-			(header yes)
-			(stroke
-				(width 0.3)
-				(type solid)
-				(color 70 70 70 1)
-			)
-		)
-		(separators
-			(rows yes)
-			(cols yes)
-			(stroke
-				(width 0.12)
-				(type solid)
-				(color 120 120 120 1)
-			)
-		)
-		(column_widths 26 37 39)
-		(row_heights 4.2 4.2 4.2 4.2 4.2 4.2 4.2 4.2 4.2)
-		(cells
-			(table_cell "What"
-				(exclude_from_sim no)
-				(at 300 80.8 0)
-				(size 26 4.2)
-				(margins 0.9525 0.9525 0.9525 0.9525)
-				(span 1 1)
-				(fill
-					(type color)
-					(color 218 245 222 1)
-				)
-				(effects
-					(font
-						(size 1.27 1.27)
-						(bold yes)
-						(color 30 30 30 1)
-					)
-					(justify left)
-				)
-				(uuid "3ff2b24f-749d-4e72-818d-821e014f1c4e")
-			)
-			(table_cell "Parts"
-				(exclude_from_sim no)
-				(at 326 80.8 0)
-				(size 37 4.2)
-				(margins 0.9525 0.9525 0.9525 0.9525)
-				(span 1 1)
-				(fill
-					(type color)
-					(color 218 245 222 1)
-				)
-				(effects
-					(font
-						(size 1.27 1.27)
-						(bold yes)
-						(color 30 30 30 1)
-					)
-					(justify left)
-				)
-				(uuid "dfea4458-4ade-4c5a-af7f-dd0f05ed5970")
-			)
-			(table_cell "Value / behaviour"
-				(exclude_from_sim no)
-				(at 363 80.8 0)
-				(size 39 4.2)
-				(margins 0.9525 0.9525 0.9525 0.9525)
-				(span 1 1)
-				(fill
-					(type color)
-					(color 218 245 222 1)
-				)
-				(effects
-					(font
-						(size 1.27 1.27)
-						(bold yes)
-						(color 30 30 30 1)
-					)
-					(justify left)
-				)
-				(uuid "3cd290c7-4bad-4282-86b1-c585876a08f2")
-			)
-			(table_cell "Start mode"
-				(exclude_from_sim no)
-				(at 300 85 0)
-				(size 26 4.2)
-				(margins 0.9525 0.9525 0.9525 0.9525)
-				(span 1 1)
-				(fill
-					(type none)
-				)
-				(effects
-					(font
-						(size 1.27 1.27)
-						(bold yes)
-						(color 30 30 30 1)
-					)
-					(justify left)
-				)
-				(uuid "8e6faa97-4440-4ada-8d69-ab3ac1a6c700")
-			)
-			(table_cell "R118 100k (LPM low)"
-				(exclude_from_sim no)
-				(at 326 85 0)
-				(size 37 4.2)
-				(margins 0.9525 0.9525 0.9525 0.9525)
-				(span 1 1)
-				(fill
-					(type none)
-				)
-				(effects
-					(font
-						(size 1.27 1.27)
-						(color 30 30 30 1)
-					)
-					(justify left)
-				)
-				(uuid "99678d31-acb1-413b-a218-706e9475f871")
-			)
-			(table_cell "always starts in precharge"
-				(exclude_from_sim no)
-				(at 363 85 0)
-				(size 39 4.2)
-				(margins 0.9525 0.9525 0.9525 0.9525)
-				(span 1 1)
-				(fill
-					(type none)
-				)
-				(effects
-					(font
-						(size 1.27 1.27)
-						(color 30 30 30 1)
-					)
-					(justify left)
-				)
-				(uuid "2d8034c6-7d60-4c53-ad72-6adbc0fe6e65")
-			)
-			(table_cell "Precharge path"
-				(exclude_from_sim no)
-				(at 300 89.2 0)
-				(size 26 4.2)
-				(margins 0.9525 0.9525 0.9525 0.9525)
-				(span 1 1)
-				(fill
-					(type none)
-				)
-				(effects
-					(font
-						(size 1.27 1.27)
-						(bold yes)
-						(color 30 30 30 1)
-					)
-					(justify left)
-				)
-				(uuid "76bb02bc-e13f-4fee-acf9-acc5d0ae70bc")
-			)
-			(table_cell "Q103 + R115 1 Ω"
-				(exclude_from_sim no)
-				(at 326 89.2 0)
-				(size 37 4.2)
-				(margins 0.9525 0.9525 0.9525 0.9525)
-				(span 1 1)
-				(fill
-					(type none)
-				)
-				(effects
-					(font
-						(size 1.27 1.27)
-						(color 30 30 30 1)
-					)
-					(justify left)
-				)
-				(uuid "76a1fa49-92b1-4a2e-9ac8-3ffbe0cc65dd")
-			)
-			(table_cell "short current limited to ~2 A"
-				(exclude_from_sim no)
-				(at 363 89.2 0)
-				(size 39 4.2)
-				(margins 0.9525 0.9525 0.9525 0.9525)
-				(span 1 1)
-				(fill
-					(type none)
-				)
-				(effects
-					(font
-						(size 1.27 1.27)
-						(color 30 30 30 1)
-					)
-					(justify left)
-				)
-				(uuid "f03958c9-a1c8-485e-9e02-54f40b6c584b")
-			)
-			(table_cell "Precharge speed"
-				(exclude_from_sim no)
-				(at 300 93.4 0)
-				(size 26 4.2)
-				(margins 0.9525 0.9525 0.9525 0.9525)
-				(span 1 1)
-				(fill
-					(type none)
-				)
-				(effects
-					(font
-						(size 1.27 1.27)
-						(bold yes)
-						(color 30 30 30 1)
-					)
-					(justify left)
-				)
-				(uuid "53305ab5-16f3-4999-a242-63d16526d5a3")
-			)
-			(table_cell "R116 330 Ω + C113 2.2 µF"
-				(exclude_from_sim no)
-				(at 326 93.4 0)
-				(size 37 4.2)
-				(margins 0.9525 0.9525 0.9525 0.9525)
-				(span 1 1)
-				(fill
-					(type none)
-				)
-				(effects
-					(font
-						(size 1.27 1.27)
-						(color 30 30 30 1)
-					)
-					(justify left)
-				)
-				(uuid "9c9a8332-adb3-47d3-bda6-181bfd8f2f54")
-			)
-			(table_cell "~70 V/s, full in 0.3-0.5 s"
-				(exclude_from_sim no)
-				(at 363 93.4 0)
-				(size 39 4.2)
-				(margins 0.9525 0.9525 0.9525 0.9525)
-				(span 1 1)
-				(fill
-					(type none)
-				)
-				(effects
-					(font
-						(size 1.27 1.27)
-						(color 30 30 30 1)
-					)
-					(justify left)
-				)
-				(uuid "6160b0ae-5f45-4898-89ed-f0da4902d459")
-			)
-			(table_cell "Switch to Q101"
-				(exclude_from_sim no)
-				(at 300 97.6 0)
-				(size 26 4.2)
-				(margins 0.9525 0.9525 0.9525 0.9525)
-				(span 1 1)
-				(fill
-					(type none)
-				)
-				(effects
-					(font
-						(size 1.27 1.27)
-						(bold yes)
-						(color 30 30 30 1)
-					)
-					(justify left)
-				)
-				(uuid "d4233bd3-664f-494e-8bde-1142731da01e")
-			)
-			(table_cell "R115 (load wakeup)"
-				(exclude_from_sim no)
-				(at 326 97.6 0)
-				(size 37 4.2)
-				(margins 0.9525 0.9525 0.9525 0.9525)
-				(span 1 1)
-				(fill
-					(type none)
-				)
-				(effects
-					(font
-						(size 1.27 1.27)
-						(color 30 30 30 1)
-					)
-					(justify left)
-				)
-				(uuid "f16063e2-46a9-4446-8e1f-7af443d6d29f")
-			)
-			(table_cell "when load > 0.2 A"
-				(exclude_from_sim no)
-				(at 363 97.6 0)
-				(size 39 4.2)
-				(margins 0.9525 0.9525 0.9525 0.9525)
-				(span 1 1)
-				(fill
-					(type none)
-				)
-				(effects
-					(font
-						(size 1.27 1.27)
-						(color 30 30 30 1)
-					)
-					(justify left)
-				)
-				(uuid "8eed21d1-55fa-43a9-991f-3bb368abb3c3")
-			)
-			(table_cell "Converter enable"
-				(exclude_from_sim no)
-				(at 300 101.8 0)
-				(size 26 4.2)
-				(margins 0.9525 0.9525 0.9525 0.9525)
-				(span 1 1)
-				(fill
-					(type none)
-				)
-				(effects
-					(font
-						(size 1.27 1.27)
-						(bold yes)
-						(color 30 30 30 1)
-					)
-					(justify left)
-				)
-				(uuid "69665561-a46c-4578-aaab-b42c114685f8")
-			)
-			(table_cell "Q104/Q105, 1M + C112 100n"
-				(exclude_from_sim no)
-				(at 326 101.8 0)
-				(size 37 4.2)
-				(margins 0.9525 0.9525 0.9525 0.9525)
-				(span 1 1)
-				(fill
-					(type none)
-				)
-				(effects
-					(font
-						(size 1.27 1.27)
-						(color 30 30 30 1)
-					)
-					(justify left)
-				)
-				(uuid "de1ae922-5d7c-431e-9054-9c768c8ab395")
-			)
-			(table_cell "ON when VOUT ready, +0.1 s"
-				(exclude_from_sim no)
-				(at 363 101.8 0)
-				(size 39 4.2)
-				(margins 0.9525 0.9525 0.9525 0.9525)
-				(span 1 1)
-				(fill
-					(type none)
-				)
-				(effects
-					(font
-						(size 1.27 1.27)
-						(color 30 30 30 1)
-					)
-					(justify left)
-				)
-				(uuid "c90d2c58-1220-4fbe-9efc-a6cb1b35f564")
-			)
-			(table_cell "Output LED"
-				(exclude_from_sim no)
-				(at 300 106 0)
-				(size 26 4.2)
-				(margins 0.9525 0.9525 0.9525 0.9525)
-				(span 1 1)
-				(fill
-					(type none)
-				)
-				(effects
-					(font
-						(size 1.27 1.27)
-						(bold yes)
-						(color 30 30 30 1)
-					)
-					(justify left)
-				)
-				(uuid "103de767-c573-4ea4-88dd-36f725754a78")
-			)
-			(table_cell "D108 + R126 8.2k"
-				(exclude_from_sim no)
-				(at 326 106 0)
-				(size 37 4.2)
-				(margins 0.9525 0.9525 0.9525 0.9525)
-				(span 1 1)
-				(fill
-					(type none)
-				)
-				(effects
-					(font
-						(size 1.27 1.27)
-						(color 30 30 30 1)
-					)
-					(justify left)
-				)
-				(uuid "38280445-a5a4-4014-9493-998dade832de")
-			)
-			(table_cell "ON = VOUT present, ~2 mA"
-				(exclude_from_sim no)
-				(at 363 106 0)
-				(size 39 4.2)
-				(margins 0.9525 0.9525 0.9525 0.9525)
-				(span 1 1)
-				(fill
-					(type none)
-				)
-				(effects
-					(font
-						(size 1.27 1.27)
-						(color 30 30 30 1)
-					)
-					(justify left)
-				)
-				(uuid "f41dd4ff-c304-46dc-9ebe-66e317d7ee12")
-			)
-			(table_cell "Output clamps"
-				(exclude_from_sim no)
-				(at 300 110.2 0)
-				(size 26 4.2)
-				(margins 0.9525 0.9525 0.9525 0.9525)
-				(span 1 1)
-				(fill
-					(type none)
-				)
-				(effects
-					(font
-						(size 1.27 1.27)
-						(bold yes)
-						(color 30 30 30 1)
-					)
-					(justify left)
-				)
-				(uuid "3b5ba7c7-4e7d-44e8-8ec3-2f16ce1382f8")
-			)
-			(table_cell "D102 Schottky, D104 TVS"
-				(exclude_from_sim no)
-				(at 326 110.2 0)
-				(size 37 4.2)
-				(margins 0.9525 0.9525 0.9525 0.9525)
-				(span 1 1)
-				(fill
-					(type none)
-				)
-				(effects
-					(font
-						(size 1.27 1.27)
-						(color 30 30 30 1)
-					)
-					(justify left)
-				)
-				(uuid "1bfccd03-1ad5-4e87-844a-b46b271815e3")
-			)
-			(table_cell "VOUT held in -0.5 ... ~39 V"
-				(exclude_from_sim no)
-				(at 363 110.2 0)
-				(size 39 4.2)
-				(margins 0.9525 0.9525 0.9525 0.9525)
-				(span 1 1)
-				(fill
-					(type none)
-				)
-				(effects
-					(font
-						(size 1.27 1.27)
-						(color 30 30 30 1)
-					)
-					(justify left)
-				)
-				(uuid "940aea76-7948-4ffb-84a8-186bd855811c")
-			)
-			(table_cell "Input clamp"
-				(exclude_from_sim no)
-				(at 300 114.4 0)
-				(size 26 4.2)
-				(margins 0.9525 0.9525 0.9525 0.9525)
-				(span 1 1)
-				(fill
-					(type none)
-				)
-				(effects
-					(font
-						(size 1.27 1.27)
-						(bold yes)
-						(color 30 30 30 1)
-					)
-					(justify left)
-				)
-				(uuid "662a31da-666a-4004-a217-2feceb336d8e")
-			)
-			(table_cell "D101 TVS 22 V"
-				(exclude_from_sim no)
-				(at 326 114.4 0)
-				(size 37 4.2)
-				(margins 0.9525 0.9525 0.9525 0.9525)
-				(span 1 1)
-				(fill
-					(type none)
-				)
-				(effects
-					(font
-						(size 1.27 1.27)
-						(color 30 30 30 1)
-					)
-					(justify left)
-				)
-				(uuid "e5bf515c-9f14-4e54-a2df-babc7d05c74a")
-			)
-			(table_cell "battery side spikes"
-				(exclude_from_sim no)
-				(at 363 114.4 0)
-				(size 39 4.2)
-				(margins 0.9525 0.9525 0.9525 0.9525)
-				(span 1 1)
-				(fill
-					(type none)
-				)
-				(effects
-					(font
-						(size 1.27 1.27)
-						(color 30 30 30 1)
-					)
-					(justify left)
-				)
-				(uuid "b009ab31-712e-41a1-8b47-26dd2cb7020d")
-			)
-		)
-	)
 	(label "FLT"
 		(at 313.69 227.33 270)
 		(effects
@@ -8096,6 +8090,39 @@
 			(justify left bottom)
 		)
 		(uuid "ed914bc9-50e8-4f5f-a3d6-1bc4d51fbb73")
+	)
+	(hierarchical_label "VOUT"
+		(shape output)
+		(at 265.43 82.55 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "026586ad-e5eb-432b-bd18-77859ece3d7f")
+	)
+	(hierarchical_label "EN_LOADS"
+		(shape output)
+		(at 356.87 143.51 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "a30bf629-0f6a-4564-b54e-106132cead8e")
+	)
+	(hierarchical_label "VBAT"
+		(shape input)
+		(at 54.61 82.55 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "f99ac4a5-aecc-4937-b8af-313263e4f017")
 	)
 	(symbol
 		(lib_id "power:GND")
@@ -13509,38 +13536,4 @@
 			)
 		)
 	)
-	(hierarchical_label "VBAT"
-		(shape input)
-		(at 54.61 82.55 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "f99ac4a5-aecc-4937-b8af-313263e4f017")
-	)
-	(hierarchical_label "VOUT"
-		(shape output)
-		(at 265.43 82.55 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "026586ad-e5eb-432b-bd18-77859ece3d7f")
-	)
-	(hierarchical_label "EN_LOADS"
-		(shape output)
-		(at 356.87 143.51 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "a30bf629-0f6a-4564-b54e-106132cead8e")
-	)
-	(embedded_fonts no)
 )

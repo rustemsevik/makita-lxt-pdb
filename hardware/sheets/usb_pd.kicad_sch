@@ -10,107 +10,6 @@
 		(comment 1 "VIN from protection VOUT; EN held off by EN_LOADS until precharge is done")
 	)
 	(lib_symbols
-				(symbol "power:PWR_FLAG"
-			(power)
-			(pin_numbers
-				(hide yes)
-			)
-			(pin_names
-				(offset 0)
-				(hide yes)
-			)
-			(exclude_from_sim no)
-			(in_bom yes)
-			(on_board yes)
-			(property "Reference" "#FLG"
-				(at 0 1.905 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(hide yes)
-				)
-			)
-			(property "Value" "PWR_FLAG"
-				(at 0 3.81 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Footprint" ""
-				(at 0 0 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(hide yes)
-				)
-			)
-			(property "Datasheet" "~"
-				(at 0 0 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(hide yes)
-				)
-			)
-			(property "Description" "Special symbol for telling ERC where power comes from"
-				(at 0 0 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(hide yes)
-				)
-			)
-			(property "ki_keywords" "flag power"
-				(at 0 0 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(hide yes)
-				)
-			)
-			(symbol "PWR_FLAG_0_0"
-				(pin power_out line
-					(at 0 0 90)
-					(length 0)
-					(name "~"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-			)
-			(symbol "PWR_FLAG_0_1"
-				(polyline
-					(pts
-						(xy 0 0) (xy 0 1.27) (xy -1.016 1.905) (xy 0 2.54) (xy 1.016 1.905) (xy 0 1.27)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-			)
-			(embedded_fonts no)
-		)
 		(symbol "Connector_Generic:Conn_01x02"
 			(pin_names
 				(offset 1.016)
@@ -2527,7 +2426,7 @@
 			)
 			(embedded_fonts no)
 		)
-(symbol "makita_lxt_pdb:NTTFS5D1N06HLTAG"
+		(symbol "makita_lxt_pdb:NTTFS5D1N06HLTAG"
 			(pin_names
 				(hide yes)
 			)
@@ -3573,6 +3472,107 @@
 			)
 			(embedded_fonts no)
 		)
+		(symbol "power:PWR_FLAG"
+			(power)
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(property "Reference" "#FLG"
+				(at 0 1.905 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Value" "PWR_FLAG"
+				(at 0 3.81 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Datasheet" "~"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Description" "Special symbol for telling ERC where power comes from"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "ki_keywords" "flag power"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(symbol "PWR_FLAG_0_0"
+				(pin power_out line
+					(at 0 0 90)
+					(length 0)
+					(name "~"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(symbol "PWR_FLAG_0_1"
+				(polyline
+					(pts
+						(xy 0 0) (xy 0 1.27) (xy -1.016 1.905) (xy 0 2.54) (xy 1.016 1.905) (xy 0 1.27)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 		(symbol "power:VCC"
 			(power)
 			(pin_numbers
@@ -3806,6 +3806,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "51547886-6173-4e27-83f6-c00714eff126")
+	)
+	(junction
+		(at 137.16 53.34)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "5ef3cb18-c7cd-4b5b-a888-1ed65bfadc19")
 	)
 	(junction
 		(at 223.52 143.51)
@@ -4143,6 +4149,16 @@
 	)
 	(wire
 		(pts
+			(xy 165.1 24.13) (xy 185.42 24.13)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0a29fecb-355d-4a9e-839f-ef2e28aa6d27")
+	)
+	(wire
+		(pts
 			(xy 74.93 48.26) (xy 74.93 46.99)
 		)
 		(stroke
@@ -4233,7 +4249,7 @@
 	)
 	(wire
 		(pts
-			(xy 143.51 29.21) (xy 143.51 31.75)
+			(xy 143.51 24.13) (xy 143.51 40.64)
 		)
 		(stroke
 			(width 0)
@@ -4873,13 +4889,13 @@
 	)
 	(wire
 		(pts
-			(xy 143.51 31.75) (xy 143.51 40.64)
+			(xy 143.51 24.13) (xy 154.94 24.13)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "6de13df9-d8cd-4a86-8923-0c6a9994574c")
+		(uuid "731a5768-52be-49a6-b5bb-49322d36c862")
 	)
 	(wire
 		(pts
@@ -5063,7 +5079,7 @@
 	)
 	(wire
 		(pts
-			(xy 185.42 24.13) (xy 185.42 26.67)
+			(xy 185.42 24.13) (xy 185.42 41.91)
 		)
 		(stroke
 			(width 0)
@@ -5230,16 +5246,6 @@
 			(type default)
 		)
 		(uuid "a716a04c-d5ee-49a2-8e49-4b8d6147d48e")
-	)
-	(wire
-		(pts
-			(xy 185.42 26.67) (xy 185.42 29.21)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "a71c1a88-93d1-4664-a840-021b729cb4df")
 	)
 	(wire
 		(pts
@@ -5473,16 +5479,6 @@
 	)
 	(wire
 		(pts
-			(xy 143.51 26.67) (xy 143.51 29.21)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "cf6fd85c-4c86-4534-b149-a0e2b1382023")
-	)
-	(wire
-		(pts
 			(xy 209.55 71.12) (xy 219.71 71.12)
 		)
 		(stroke
@@ -5520,16 +5516,6 @@
 			(type default)
 		)
 		(uuid "d360b5bc-aac1-46f8-a1f7-fbbc38d6e9a0")
-	)
-	(wire
-		(pts
-			(xy 185.42 29.21) (xy 185.42 41.91)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "d572361c-206b-4fe7-b36d-68b1302b7f68")
 	)
 	(wire
 		(pts
@@ -5573,6 +5559,16 @@
 	)
 	(wire
 		(pts
+			(xy 137.16 53.34) (xy 130.81 53.34)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e0ee8dbd-a397-4097-b1f2-eb9a7c6f6d6d")
+	)
+	(wire
+		(pts
 			(xy 265.43 114.3) (xy 265.43 124.46)
 		)
 		(stroke
@@ -5580,16 +5576,6 @@
 			(type default)
 		)
 		(uuid "e2c33a52-25b4-48eb-8e88-c1635261b5b2")
-	)
-	(wire
-		(pts
-			(xy 143.51 24.13) (xy 143.51 26.67)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "e58d35c9-6caa-4bec-bfc3-57d16569ac6f")
 	)
 	(wire
 		(pts
@@ -5920,6 +5906,28 @@
 			(justify right bottom)
 		)
 		(uuid "d9461a79-c43f-478d-9d84-7ed1e166bf4f")
+	)
+	(hierarchical_label "VIN"
+		(shape input)
+		(at 64.77 39.37 90)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "21282063-1b38-4ba6-a856-9530e858031a")
+	)
+	(hierarchical_label "EN_LOADS"
+		(shape input)
+		(at 130.81 53.34 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "6f5cdcc0-bec1-4f98-b8d7-9a1d2e3d90bc")
 	)
 	(symbol
 		(lib_id "Device:C_Small")
@@ -7857,6 +7865,73 @@
 		)
 	)
 	(symbol
+		(lib_id "power:PWR_FLAG")
+		(at 265.43 128.27 270)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board no)
+		(dnp no)
+		(uuid "90404f8f-6756-452e-a535-ac230ec7d4bd")
+		(property "Reference" "#FLG201"
+			(at 264.16 125.73 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+				(hide yes)
+			)
+		)
+		(property "Value" "PWR_FLAG"
+			(at 266.7 125.73 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+				(hide yes)
+			)
+		)
+		(property "Footprint" ""
+			(at 265.43 128.27 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 265.43 128.27 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" ""
+			(at 265.43 128.27 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "56c3db9c-94fc-4a75-a750-158705276e60")
+		)
+		(instances
+			(project "makita_lxt_pdb"
+				(path "/89cf7178-f9f7-4db4-b668-60d720f06603/7e61040e-4801-4cf1-86ef-45b5259b98ee"
+					(reference "#FLG201")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Device:C_Small")
 		(at 85.09 44.45 0)
 		(unit 1)
@@ -9081,25 +9156,25 @@
 				(hide yes)
 			)
 		)
-		(property "Manufacturer" "MPS"
+		(property "Description" ""
 			(at 138.43 54.61 0)
-			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
+				(hide yes)
+			)
+		)
+		(property "Manufacturer" "MPS"
+			(at 138.43 54.61 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
 			)
 		)
 		(property "MPN" "MPQ4242BGVE-0000-AEC1"
-			(at 138.43 54.61 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
 			(at 138.43 54.61 0)
 			(effects
 				(font
@@ -9812,130 +9887,4 @@
 			)
 		)
 	)
-	(hierarchical_label "VIN"
-		(shape input)
-		(at 64.77 39.37 90)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "21282063-1b38-4ba6-a856-9530e858031a")
-	)
-	(hierarchical_label "EN_LOADS"
-		(shape input)
-		(at 130.81 53.34 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "6f5cdcc0-bec1-4f98-b8d7-9a1d2e3d90bc")
-	)
-	(wire
-		(pts
-			(xy 137.16 53.34) (xy 130.81 53.34)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "e0ee8dbd-a397-4097-b1f2-eb9a7c6f6d6d")
-	)
-	(junction
-		(at 137.16 53.34)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "5ef3cb18-c7cd-4b5b-a888-1ed65bfadc19")
-	)
-		(symbol
-		(lib_id "power:PWR_FLAG")
-		(at 265.43 128.27 270)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom no)
-		(on_board no)
-		(dnp no)
-		(uuid "90404f8f-6756-452e-a535-ac230ec7d4bd")
-		(property "Reference" "#FLG201"
-			(at 264.16 125.73 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-				(hide yes)
-			)
-		)
-		(property "Value" "PWR_FLAG"
-			(at 266.70 125.73 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-				(hide yes)
-			)
-		)
-		(property "Footprint" ""
-			(at 265.43 128.27 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" ""
-			(at 265.43 128.27 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" ""
-			(at 265.43 128.27 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "56c3db9c-94fc-4a75-a750-158705276e60")
-		)
-		(instances
-			(project "makita_lxt_pdb"
-				(path "/89cf7178-f9f7-4db4-b668-60d720f06603/7e61040e-4801-4cf1-86ef-45b5259b98ee"
-					(reference "#FLG201")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(wire
-		(pts
-			(xy 143.51 24.13) (xy 154.94 24.13)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "731a5768-52be-49a6-b5bb-49322d36c862")
-	)
-	(wire
-		(pts
-			(xy 165.1 24.13) (xy 185.42 24.13)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "0a29fecb-355d-4a9e-839f-ef2e28aa6d27")
-	)
-	(embedded_fonts no)
 )
