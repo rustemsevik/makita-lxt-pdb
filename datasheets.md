@@ -45,5 +45,5 @@ Vendor datasheets are not stored in this repository. Links to the main parts are
 
 | Ref | Part | Manufacturer | Datasheet |
 |---|---|---|---|
-| J1, J2 | Battery terminal (part not chosen yet) | — | — |
+| J1, J2 | Makita LXT battery blade terminal (custom, 1 x 20 x 30 mm, 4 tabs; footprint Makita_LXT_Battery_Terminal) | — | — |
 | J3, J4 | XT30 (output to ODrives) | Amass | — |

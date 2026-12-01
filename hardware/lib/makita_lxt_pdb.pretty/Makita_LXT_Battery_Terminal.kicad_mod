@@ -1,0 +1,159 @@
+(footprint "Makita_LXT_Battery_Terminal"
+	(version 20241229)
+	(generator "pcbnew")
+	(generator_version "9.0")
+	(layer "F.Cu")
+	(descr "Makita LXT battery blade terminal (custom, Onshape model terminal.step): 1.0 x 20 x 30 mm blade, 4 tabs 3.0 x 1.0 mm, 3 mm long, 5 mm pitch, tab group 0.75 mm off blade centre; plated slots 1.4 x 3.6 mm, pads 2.4 x 4.6 mm, joined by a 3.0 x 20.5 mm mask-free copper strip on F.Cu and B.Cu for soldering along the whole blade; all pad 1")
+	(tags "Makita LXT battery terminal blade")
+	(property "Reference" "REF**"
+		(at 0 -11.5 0)
+		(layer "F.SilkS")
+		(uuid "662073d0-9bc3-4257-9ae0-95cc2b80fbaf")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "Makita_LXT_Battery_Terminal"
+		(at 0 12 0)
+		(layer "F.Fab")
+		(uuid "c49d0236-2211-40d5-820a-5333e77da098")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "20442ed0-b8af-474a-9d68-bd86496dc942")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Description" "Makita LXT battery blade terminal"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "63527161-1923-42af-847a-fa688b06edb7")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr through_hole)
+	(fp_rect
+		(start -1.75 -10.25)
+		(end 1.75 10.75)
+		(stroke
+			(width 0.15)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.SilkS")
+		(uuid "6af11157-5521-47ef-a4e4-2d5b7e48e05e")
+	)
+	(fp_rect
+		(start -0.5 -9.75)
+		(end 0.5 10.25)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.Fab")
+		(uuid "81b5da4c-672b-4ed7-8d98-219471410dfb")
+	)
+	(fp_rect
+		(start -1.95 -10.45)
+		(end 1.95 10.95)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.CrtYd")
+		(uuid "ecfbe0d0-f02a-441c-8c22-0cb658b7e501")
+	)
+	(fp_text user "${REFERENCE}"
+		(at 0 0.25 90)
+		(layer "F.Fab")
+		(uuid "ec87b0dc-319a-4945-ba04-6e67d50dfc59")
+		(effects
+			(font
+				(size 0.8 0.8)
+				(thickness 0.12)
+			)
+		)
+	)
+	(pad "1" thru_hole roundrect
+		(at 0 -7.5)
+		(size 2.4 4.6)
+		(drill oval 1.4 3.6)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(roundrect_rratio 0.1)
+		(uuid "43960705-e180-4a9a-bc5e-7c775cc07ef0")
+	)
+	(pad "1" thru_hole roundrect
+		(at 0 -2.5)
+		(size 2.4 4.6)
+		(drill oval 1.4 3.6)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(roundrect_rratio 0.1)
+		(uuid "b2f11d0f-e6b0-45e9-bd45-866236f6b65d")
+	)
+	(pad "1" thru_hole roundrect
+		(at 0 2.5)
+		(size 2.4 4.6)
+		(drill oval 1.4 3.6)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(roundrect_rratio 0.1)
+		(uuid "8fe4c1fd-ee06-4d1e-9c9f-21852ff79bee")
+	)
+	(pad "1" thru_hole roundrect
+		(at 0 7.5)
+		(size 2.4 4.6)
+		(drill oval 1.4 3.6)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(roundrect_rratio 0.1)
+		(uuid "808b5a5d-468c-4b82-858f-ab65edf6ee58")
+	)
+	(pad "1" smd rect
+		(at 0 0.25)
+		(size 3 20.5)
+		(layers "F.Cu" "F.Mask")
+		(uuid "c56e8867-6e5f-4b81-9f0f-fd026aacab35")
+	)
+	(pad "1" smd rect
+		(at 0 0.25)
+		(size 3 20.5)
+		(layers "B.Cu" "B.Mask")
+		(uuid "1811ff21-f2e9-4c91-90b3-7ba6df65bd71")
+	)
+	(model "${KIPRJMOD}/lib/3d/Makita_LXT_Battery_Terminal.step"
+		(offset
+			(xyz -0.5 -10.25 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
+	(embedded_fonts no)
+)
