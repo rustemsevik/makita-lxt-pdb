@@ -1,5 +1,5 @@
 (footprint "SAMESKY_UJ20-C-H-G-SMT-1-P16-TR"
-	(descr "Same Sky UJ20-C-H-G-SMT-1-P16-TR USB-C receptacle. Taken from the manufactured usb-pd board (power pads 0.6 x 0.92 mm)")
+	(descr "Same Sky UJ20-C-H-G-SMT-1-P16-TR USB-C receptacle. Taken from the manufactured usb-pd board (power pads 0.6 x 0.92 mm); shield pad rings widened to 0.26 mm for JLC 2 oz")
 	(version 20241229)
 	(generator "pcbnew")
 	(generator_version "9.0")
@@ -359,7 +359,7 @@
 	)
 	(pad "SH1" thru_hole oval
 		(at -4.32 -6.78)
-		(size 1 2.1)
+		(size 1.12 2.22)
 		(drill oval 0.6 1.7)
 		(layers "*.Cu" "*.Mask")
 		(remove_unused_layers no)
@@ -367,7 +367,7 @@
 	)
 	(pad "SH2" thru_hole oval
 		(at 4.32 -6.78)
-		(size 1 2.1)
+		(size 1.12 2.22)
 		(drill oval 0.6 1.7)
 		(layers "*.Cu" "*.Mask")
 		(remove_unused_layers no)
@@ -375,7 +375,7 @@
 	)
 	(pad "SH3" thru_hole oval
 		(at -4.32 -2.6)
-		(size 1 1.8)
+		(size 1.12 1.92)
 		(drill oval 0.6 1.4)
 		(layers "*.Cu" "*.Mask")
 		(remove_unused_layers no)
@@ -383,7 +383,7 @@
 	)
 	(pad "SH4" thru_hole oval
 		(at 4.32 -2.6)
-		(size 1 1.8)
+		(size 1.12 1.92)
 		(drill oval 0.6 1.4)
 		(layers "*.Cu" "*.Mask")
 		(remove_unused_layers no)

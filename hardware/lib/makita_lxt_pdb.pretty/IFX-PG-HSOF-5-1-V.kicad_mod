@@ -56,18 +56,6 @@
 			)
 		)
 	)
-	(fp_poly
-		(pts
-			(xy -1.783 1.555) (xy -3.543 1.555) (xy -3.543 -3.155) (xy -1.783 -3.155)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(fill yes)
-		(layer "F.Cu")
-		(uuid "4cc74daf-1f3b-435b-966e-7eb36fd00277")
-	)
 	(fp_line
 		(start -0.5 0)
 		(end 0.5 0)
@@ -330,46 +318,6 @@
 		(uuid "a8c8e957-ff9e-4308-87b1-7bf62fc9e796")
 	)
 	(fp_line
-		(start 0 0.5)
-		(end 0 -0.5)
-		(stroke
-			(width 0.1)
-			(type solid)
-		)
-		(layer "F.CrtYd")
-		(uuid "2a68f88e-5ac1-4137-8fd8-a14b3adaea4b")
-	)
-	(fp_line
-		(start 0 0.5)
-		(end 0 -0.5)
-		(stroke
-			(width 0.1)
-			(type solid)
-		)
-		(layer "F.CrtYd")
-		(uuid "3cd8577f-ff48-439a-9e8f-5dfa5edeee82")
-	)
-	(fp_line
-		(start 0 0.5)
-		(end 0 -0.5)
-		(stroke
-			(width 0.1)
-			(type solid)
-		)
-		(layer "F.CrtYd")
-		(uuid "4ce0cdfe-b108-4ee5-9fcb-055fa3a5ba82")
-	)
-	(fp_line
-		(start 0.5 0)
-		(end -0.5 0)
-		(stroke
-			(width 0.1)
-			(type solid)
-		)
-		(layer "F.CrtYd")
-		(uuid "d38201a5-9f0e-4b2e-acd1-f56a64bc5795")
-	)
-	(fp_line
 		(start 6.5 -4.5)
 		(end 6.5 4.5)
 		(stroke
@@ -453,12 +401,25 @@
 			(justify left bottom)
 		)
 	)
-	(pad "1" smd rect
+	(pad "1" smd custom
 		(at -2.663 -2.75 180)
 		(size 1.75 0.8)
 		(layers "F.Cu")
 		(solder_mask_margin 0.1016)
 		(thermal_bridge_angle 0)
+		(options
+			(clearance outline)
+			(anchor rect)
+		)
+		(primitives
+			(gr_poly
+				(pts
+					(xy -0.88 -4.305) (xy 0.88 -4.305) (xy 0.88 0.405) (xy -0.88 0.405)
+				)
+				(width 0)
+				(fill yes)
+			)
+		)
 		(uuid "7ad67667-1af7-44c8-b5e5-a911822e0c21")
 	)
 	(pad "2" smd rect

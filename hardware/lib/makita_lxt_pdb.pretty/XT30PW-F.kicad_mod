@@ -3,7 +3,7 @@
 	(generator "pcbnew")
 	(generator_version "9.0")
 	(layer "F.Cu")
-	(descr "Amass XT30PW-F. Copy of KiCad AMASS_XT30PW-F_1x02_P2.50mm_Horizontal; 3D model from LCSC/EasyEDA C2913282. Connector XT30 Horizontal PCB Female, https://www.tme.eu/Document/f383737e340bfdab1f665284174b4ea2/XT30PW-F.pdf")
+	(descr "Amass XT30PW-F. Mounting peg pads 1.52 mm (0.26 mm ring, JLC 2 oz). Copy of KiCad AMASS_XT30PW-F_1x02_P2.50mm_Horizontal; 3D model from LCSC/EasyEDA C2913282. Connector XT30 Horizontal PCB Female, https://www.tme.eu/Document/f383737e340bfdab1f665284174b4ea2/XT30PW-F.pdf")
 	(tags "RC Connector XT30")
 	(property "Reference" "REF**"
 		(at 2.5 -15.5 0)
@@ -403,7 +403,7 @@
 	)
 	(pad "" thru_hole circle
 		(at -3 -5 90)
-		(size 1.4 1.4)
+		(size 1.52 1.52)
 		(drill 1)
 		(layers "*.Cu" "*.Mask")
 		(remove_unused_layers no)
@@ -411,7 +411,7 @@
 	)
 	(pad "" thru_hole circle
 		(at 8 -5)
-		(size 1.4 1.4)
+		(size 1.52 1.52)
 		(drill 1)
 		(layers "*.Cu" "*.Mask")
 		(remove_unused_layers no)

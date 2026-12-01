@@ -1,0 +1,16 @@
+(version 1)
+
+# JLCPCB 4-layer, 2 oz outer + 2 oz inner copper.
+# Base limits (track/space 0.15, hole 0.3, via 0.3/0.5+, mask web 0.2) are in Board Setup.
+
+(rule "PTH pad annular ring >= 0.25 mm (2 oz)"
+	(constraint annular_width (min 0.25mm))
+	(condition "A.Type == 'Pad' && A.Pad_Type == 'Through-hole' && A.Hole_Size_X > 0.3mm"))
+
+(rule "NPTH hole >= 0.5 mm"
+	(constraint hole_size (min 0.5mm))
+	(condition "A.Type == 'Pad' && A.Pad_Type == 'NPTH, mechanical'"))
+
+(rule "Silkscreen to pad >= 0.15 mm"
+	(constraint silk_clearance (min 0.15mm))
+	(condition "B.Type == 'Pad'"))

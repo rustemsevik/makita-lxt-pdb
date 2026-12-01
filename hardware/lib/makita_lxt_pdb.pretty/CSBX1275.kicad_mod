@@ -1,0 +1,174 @@
+(footprint "CSBX1275"
+	(version 20241229)
+	(generator "pcbnew")
+	(generator_version "9.0")
+	(layer "F.Cu")
+	(descr "Codaca CSBX1275 power inductor (e.g. CSBX1275-4R7M), body 12.8 x 13.8 max x 7.3 mm. Land pattern per Codaca datasheet rev 02/26/2024: pads 5.0 x 4.5 mm, 6.0 mm gap")
+	(tags "inductor Codaca CSBX1275")
+	(property "Reference" "REF**"
+		(at 0 -8.6 0)
+		(layer "F.SilkS")
+		(uuid "520c7894-7755-4335-b0df-7294cf313c2a")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "CSBX1275"
+		(at 0 8.6 0)
+		(layer "F.Fab")
+		(uuid "d14e6c5d-247a-4ede-b42d-9758e0847a27")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" "https://www.codaca.com/Private/Pdf/CSBX1275.pdf"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "c6d48df4-eb5b-4d40-87e4-c2b6a72248dc")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Description" "Codaca CSBX1275 SMD power inductor"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "7f1e0c0a-35ce-427b-86b4-866cff7f16f7")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr smd)
+	(fp_rect
+		(start -6.4 -6.9)
+		(end 6.4 6.9)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.Fab")
+		(uuid "f9f86719-fed5-4ba2-b92a-59db9c401b31")
+	)
+	(fp_line
+		(start -6.510000000000001 -7.010000000000001)
+		(end -2.75 -7.010000000000001)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "345c1519-08a3-4b9d-9918-89ba3b6face7")
+	)
+	(fp_line
+		(start 2.75 -7.010000000000001)
+		(end 6.510000000000001 -7.010000000000001)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "691e9d41-82a0-4da3-94fa-b682b0a02d66")
+	)
+	(fp_line
+		(start -6.510000000000001 7.010000000000001)
+		(end -2.75 7.010000000000001)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "2dc11569-869a-4fd0-95d1-84837dfc6dfd")
+	)
+	(fp_line
+		(start 2.75 7.010000000000001)
+		(end 6.510000000000001 7.010000000000001)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "1e9b82e0-48c7-4694-993d-ee990cd92205")
+	)
+	(fp_line
+		(start -6.510000000000001 -7.010000000000001)
+		(end -6.510000000000001 7.010000000000001)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "7dd77f62-f0c9-423c-81dc-d5a089d0afd2")
+	)
+	(fp_line
+		(start 6.510000000000001 -7.010000000000001)
+		(end 6.510000000000001 7.010000000000001)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "701e902b-63a1-4b06-8a12-98f887845099")
+	)
+	(fp_rect
+		(start -6.65 -7.75)
+		(end 6.65 7.75)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.CrtYd")
+		(uuid "7f996228-e676-434a-950c-d5a19ea7f66b")
+	)
+	(fp_text user "${REFERENCE}"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(uuid "3fd36812-9d09-4c87-8ec6-27d2aa02d65f")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(pad "1" smd roundrect
+		(at 0 -5.25)
+		(size 5 4.5)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(roundrect_rratio 0.05)
+		(uuid "49cfc37d-11e2-4a2b-8d8c-a43d223dc087")
+	)
+	(pad "2" smd roundrect
+		(at 0 5.25)
+		(size 5 4.5)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(roundrect_rratio 0.05)
+		(uuid "fb12d350-0a49-400e-a2fe-92f99938349d")
+	)
+	(model "${KIPRJMOD}/lib/3d/CSBX1275-4R7M.stp"
+		(offset
+			(xyz -33.039 135.904 0.268)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 90)
+		)
+	)
+	(embedded_fonts no)
+)

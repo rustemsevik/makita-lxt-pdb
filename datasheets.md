@@ -26,6 +26,7 @@ Vendor datasheets are not stored in this repository. Links to the main parts are
 |---|---|---|---|
 | U201 | MPQ4242BGVE-0000-AEC1 (USB PD buck-boost) | MPS | [product page](https://www.monolithicpower.com/en/mpq4242b-aec1.html) |
 | Q201 | NTTFS5D1N06HLTAG (high-side FET) | onsemi | — |
+| L201 | CSBX1275-4R7M (4.7 µH, Isat 30 A, AEC-Q200) | Codaca | [CSBX1275.pdf](https://www.codaca.com/Private/Pdf/CSBX1275.pdf) |
 | U202 | TPD4E05U06DQA (USB ESD) | Texas Instruments | [tpd4e05u06.pdf](https://www.ti.com/lit/ds/symlink/tpd4e05u06.pdf) |
 | J201 | UJ20-C-H-G-SMT-1-P16-TR (USB-C receptacle) | Same Sky | — |
 
