@@ -1,8 +1,9 @@
-(footprint "NTTFS5D1N06HL"
+(footprint "NVTFS5C658NL"
 	(version 20241229)
 	(generator "pcbnew")
 	(generator_version "9.0")
 	(layer "F.Cu")
+	(descr "onsemi WDFN8 3.3x3.3 0.65P (u8FL, CASE 511AB / 511DY) for NVTFS5C658NLTAG; pins 0.42 x 0.66, drain pad 2.4 x 2.3; 3D model is the NTTFS5D1N06HL body (same envelope)")
 	(property "Reference" "Ref**"
 		(at -0.15 -3.04 0)
 		(layer "F.SilkS")
@@ -14,7 +15,7 @@
 			)
 		)
 	)
-	(property "Value" "NTTFS5D1N06HL"
+	(property "Value" "NVTFS5C658NL"
 		(at -0.15 3.3321 0)
 		(layer "F.Fab")
 		(uuid "311a064e-7dfd-48c5-a884-c02248b23ca1")

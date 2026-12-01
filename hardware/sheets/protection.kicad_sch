@@ -8532,7 +8532,7 @@
 		(at 313.69 222.25 0)
 		(unit 1)
 		(exclude_from_sim no)
-		(in_bom yes)
+		(in_bom no)
 		(on_board yes)
 		(dnp no)
 		(uuid "1fc77520-39d8-4a61-830a-7cce2b82c243")
@@ -8916,7 +8916,7 @@
 		(at 356.87 143.51 0)
 		(unit 1)
 		(exclude_from_sim no)
-		(in_bom yes)
+		(in_bom no)
 		(on_board yes)
 		(dnp no)
 		(uuid "2ba14a0c-1c69-4b0f-b794-3c933a5ce725")
@@ -11281,7 +11281,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Button_Switch_SMD:SW_DIP_SPSTx01_Slide_6.7x4.1mm_W8.61mm_P2.54mm_LowProfile"
+		(property "Footprint" "makita_lxt_pdb:EG1215AA"
 			(at 57.15 128.27 0)
 			(effects
 				(font
@@ -11290,7 +11290,7 @@
 				(hide yes)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://configured-product-images.s3.amazonaws.com/Datasheets/EG1215.pdf"
 			(at 57.15 128.27 0)
 			(effects
 				(font
@@ -11299,7 +11299,25 @@
 				(hide yes)
 			)
 		)
-		(property "Description" "Storage/off switch, carries ~8 mA (LED rail + EN divider + INP), signal level only"
+		(property "Description" "Storage/off switch, carries ~8 mA (LED rail + EN divider + INP), signal level only. EG1215AA SPDT right-angle, 25 mA @ 24 VDC; only contacts 1-2 used (pos. 1 = ON), pin 3 unconnected"
+			(at 57.15 128.27 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Manufacturer" "E-Switch"
+			(at 57.15 128.27 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "MPN" "EG1215AA"
 			(at 57.15 128.27 0)
 			(effects
 				(font

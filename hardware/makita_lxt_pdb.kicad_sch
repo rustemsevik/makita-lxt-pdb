@@ -899,7 +899,7 @@
 				(hide yes)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/8e4f5fbe132d96575dda54e56e670896.pdf"
 			(at 200.66 71.12 0)
 			(effects
 				(font
@@ -909,6 +909,24 @@
 			)
 		)
 		(property "Description" "XT30PW-F, 15 A continuous"
+			(at 200.66 71.12 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Manufacturer" "Changzhou Amass Elec"
+			(at 200.66 71.12 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "MPN" "XT30PW-F"
 			(at 200.66 71.12 0)
 			(effects
 				(font
@@ -1234,7 +1252,7 @@
 				(hide yes)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/8e4f5fbe132d96575dda54e56e670896.pdf"
 			(at 200.66 83.82 0)
 			(effects
 				(font
@@ -1244,6 +1262,24 @@
 			)
 		)
 		(property "Description" "XT30PW-F, 15 A continuous"
+			(at 200.66 83.82 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Manufacturer" "Changzhou Amass Elec"
+			(at 200.66 83.82 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "MPN" "XT30PW-F"
 			(at 200.66 83.82 0)
 			(effects
 				(font

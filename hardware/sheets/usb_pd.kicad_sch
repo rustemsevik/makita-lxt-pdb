@@ -2426,7 +2426,7 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "makita_lxt_pdb:NTTFS5D1N06HLTAG"
+		(symbol "makita_lxt_pdb:NVTFS5C658NLTAG"
 			(pin_names
 				(hide yes)
 			)
@@ -2442,7 +2442,7 @@
 					(justify left)
 				)
 			)
-			(property "Value" "NTTFS5D1N06HLTAG"
+			(property "Value" "NVTFS5C658NLTAG"
 				(at 5.08 0 0)
 				(effects
 					(font
@@ -2451,7 +2451,7 @@
 					(justify left)
 				)
 			)
-			(property "Footprint" "makita_lxt_pdb:NTTFS5D1N06HL"
+			(property "Footprint" "makita_lxt_pdb:NVTFS5C658NL"
 				(at 5.08 -1.905 0)
 				(effects
 					(font
@@ -2490,7 +2490,7 @@
 					(hide yes)
 				)
 			)
-			(property "ki_fp_filters" "*NTTFS5D1N06HL*"
+			(property "ki_fp_filters" "*NVTFS5C658NL*"
 				(at 0 0 0)
 				(effects
 					(font
@@ -2499,7 +2499,7 @@
 					(hide yes)
 				)
 			)
-			(symbol "NTTFS5D1N06HLTAG_0_1"
+			(symbol "NVTFS5C658NLTAG_0_1"
 				(polyline
 					(pts
 						(xy 0.254 1.905) (xy 0.254 -1.905)
@@ -2666,7 +2666,7 @@
 					)
 				)
 			)
-			(symbol "NTTFS5D1N06HLTAG_1_1"
+			(symbol "NVTFS5C658NLTAG_1_1"
 				(pin input line
 					(at -5.08 0 0)
 					(length 2.54)
@@ -7547,7 +7547,7 @@
 				(hide yes)
 			)
 		)
-		(property "Datasheet" "~"
+		(property "Datasheet" "https://pim.murata.com/asset/pim4/ntcForTemperatureSensor/SPEC_NCU18S-150_PDF_NTCFORTEMPERATURESENSOR"
 			(at 116.84 85.09 0)
 			(effects
 				(font
@@ -7556,8 +7556,26 @@
 				(hide yes)
 			)
 		)
-		(property "Description" "Temperature dependent resistor, negative temperature coefficient"
+		(property "Description" "NTC 100k 1%, B25/50 4250 K, 0603, AEC-Q200"
 			(at 116.84 83.82 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Manufacturer" "Murata"
+			(at 116.84 85.09 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "MPN" "NCU18WF104F6SRB"
+			(at 116.84 85.09 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7598,7 +7616,7 @@
 				)
 			)
 		)
-		(property "Value" "TPD4E05U06DQA"
+		(property "Value" "TPD4E05U06-Q1"
 			(at 205.74 119.38 0)
 			(effects
 				(font
@@ -7617,7 +7635,7 @@
 				(hide yes)
 			)
 		)
-		(property "Datasheet" "https://www.ti.com/lit/ds/symlink/tpd4e05u06.pdf"
+		(property "Datasheet" "https://www.ti.com/lit/ds/symlink/tpd4e05u06-q1.pdf"
 			(at 207.645 143.51 0)
 			(effects
 				(font
@@ -7627,12 +7645,34 @@
 				(hide yes)
 			)
 		)
-		(property "Description" "4-Channel ESD Protection for Super-Speed USB 3.0 Interface, USON-10"
+		(property "Description" "4-channel USB ESD protection, USON-10 DQA, AEC-Q101"
 			(at 205.74 129.54 0)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
+				(hide yes)
+			)
+		)
+		(property "Manufacturer" "Texas Instruments"
+			(at 207.645 141.605 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(italic yes)
+				)
+				(justify left)
+				(hide yes)
+			)
+		)
+		(property "MPN" "TPD4E05U06QDQARQ1"
+			(at 207.645 141.605 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(italic yes)
+				)
+				(justify left)
 				(hide yes)
 			)
 		)
@@ -8053,7 +8093,7 @@
 				(hide yes)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://www.sameskydevices.com/product/resource/uj20-c-h-g-smt-1-p16-tr.pdf"
 			(at 48.26 124.46 0)
 			(effects
 				(font
@@ -8062,7 +8102,7 @@
 				(hide yes)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "USB 2.0 Type-C receptacle, 5 A, 48 V (not AEC)"
 			(at 48.26 124.46 0)
 			(effects
 				(font
@@ -8081,7 +8121,7 @@
 				(hide yes)
 			)
 		)
-		(property "MANUFACTURER" "Same Sky"
+		(property "Manufacturer" "Same Sky"
 			(at 48.26 124.46 0)
 			(effects
 				(font
@@ -8102,6 +8142,16 @@
 			)
 		)
 		(property "STANDARD" "Manufacturer Recommendations"
+			(at 48.26 124.46 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+				(hide yes)
+			)
+		)
+		(property "MPN" "UJ20-C-H-G-SMT-1-P16-TR"
 			(at 48.26 124.46 0)
 			(effects
 				(font
@@ -9480,7 +9530,7 @@
 		)
 	)
 	(symbol
-		(lib_id "makita_lxt_pdb:NTTFS5D1N06HLTAG")
+		(lib_id "makita_lxt_pdb:NVTFS5C658NLTAG")
 		(at 160.02 26.67 90)
 		(unit 1)
 		(exclude_from_sim no)
@@ -9497,7 +9547,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "NTTFS5D1N06HL"
+		(property "Value" "NVTFS5C658NL"
 			(at 167.64 19.05 90)
 			(effects
 				(font
@@ -9506,7 +9556,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "makita_lxt_pdb:NTTFS5D1N06HL"
+		(property "Footprint" "makita_lxt_pdb:NVTFS5C658NL"
 			(at 157.48 20.32 0)
 			(effects
 				(font
@@ -9515,7 +9565,7 @@
 				(hide yes)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://www.onsemi.com/download/data-sheet/pdf/nvtfs5c658nl-d.pdf"
 			(at 157.48 20.32 0)
 			(effects
 				(font
@@ -9524,7 +9574,25 @@
 				(hide yes)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "60 V 5.0 mOhm N-MOSFET, WDFN8 3.3x3.3, AEC-Q101 (MPQ4242 high-side switch)"
+			(at 157.48 20.32 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Manufacturer" "onsemi"
+			(at 157.48 20.32 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "MPN" "NVTFS5C658NLTAG"
 			(at 157.48 20.32 0)
 			(effects
 				(font

@@ -4210,7 +4210,7 @@
 				(hide yes)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/8e4f5fbe132d96575dda54e56e670896.pdf"
 			(at 233.68 139.7 0)
 			(effects
 				(font
@@ -4220,6 +4220,24 @@
 			)
 		)
 		(property "Description" "XT30PW-F, 15 A continuous"
+			(at 233.68 139.7 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Manufacturer" "Changzhou Amass Elec"
+			(at 233.68 139.7 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "MPN" "XT30PW-F"
 			(at 233.68 139.7 0)
 			(effects
 				(font
@@ -6137,7 +6155,7 @@
 		(mirror x)
 		(unit 1)
 		(exclude_from_sim no)
-		(in_bom yes)
+		(in_bom no)
 		(on_board yes)
 		(dnp no)
 		(uuid "8f6038ca-06d7-4655-822a-c5ee31edc69c")

@@ -1,0 +1,197 @@
+(footprint "EG1215AA"
+	(version 20241229)
+	(generator "pcbnew")
+	(generator_version "9.0")
+	(layer "F.Cu")
+	(descr "E-Switch EG1215AA SMT right-angle SPDT slide switch, body 6.7 x 2.6 x 1.4 mm, actuator 1.4 mm out of the +Y side; land pattern per E-Switch EG1215 datasheet (pads 0.7 x 1.5, mounting pads 1.0 x 0.8, 2x NPTH 0.9)")
+	(tags "slide switch SPDT right angle side actuated E-Switch EG1215")
+	(property "Reference" "REF**"
+		(at 0 -3.6 0)
+		(layer "F.SilkS")
+		(uuid "0a48e1bf-69c5-49af-a826-8496acc3c476")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "EG1215AA"
+		(at 0 4.0 0)
+		(layer "F.Fab")
+		(uuid "9b190dce-2f5b-4698-87a5-610202a1c58d")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" "https://configured-product-images.s3.amazonaws.com/Datasheets/EG1215.pdf"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "4a237284-1479-4df2-84c2-378d63343ab6")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Description" "E-Switch EG1215AA SMT right-angle SPDT slide switch"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "7f1d238b-81dd-4abe-9161-4b73ee276285")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr smd)
+	(fp_rect
+		(start -3.35 -1.3)
+		(end 3.35 1.3)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.Fab")
+		(uuid "b685186b-9c5c-4e42-b811-363cb77c8dd6")
+	)
+	(fp_rect
+		(start -1.4 1.3)
+		(end 1.4 2.7)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.Fab")
+		(uuid "53c1a20e-4916-4830-8de3-fe4a5f69f74d")
+	)
+	(fp_line
+		(start -2.9 1.3)
+		(end 2.9 1.3)
+		(stroke
+			(width 0.15)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "6832995f-c2eb-477c-9c35-d4e6f6743905")
+	)
+	(fp_line
+		(start -2.9 1.3)
+		(end -2.9 0.9)
+		(stroke
+			(width 0.15)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "1d82c20c-a95c-4db5-9662-95f08b3220f0")
+	)
+	(fp_line
+		(start 2.9 1.3)
+		(end 2.9 0.9)
+		(stroke
+			(width 0.15)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "9477be42-a39b-425f-8602-8ce803752ea7")
+	)
+	(fp_rect
+		(start -4.4 -2.75)
+		(end 4.4 2.95)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.CrtYd")
+		(uuid "fce7c9c9-0af5-46fe-b737-6a01fbe7eba4")
+	)
+	(fp_text user "${REFERENCE}"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(uuid "ff832fa3-a5b5-4700-a818-c8f9c28a3fa9")
+		(effects
+			(font
+				(size 0.8 0.8)
+				(thickness 0.12)
+			)
+		)
+	)
+	(pad "1" smd rect
+		(at -2.25 -1.75)
+		(size 0.7 1.5)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "229853bf-deee-4bd6-aff6-6cb06016a022")
+	)
+	(pad "2" smd rect
+		(at 0.75 -1.75)
+		(size 0.7 1.5)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "da3cf409-c559-41d4-8a15-5ccc1ec0bbf1")
+	)
+	(pad "3" smd rect
+		(at 2.25 -1.75)
+		(size 0.7 1.5)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "ffa94254-6034-46ed-a0cb-b8ab91224e2d")
+	)
+	(pad "" smd rect
+		(at -3.65 -1.05)
+		(size 1 0.8)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "55bc53d4-54bb-4647-8a5a-01e71ae49424")
+	)
+	(pad "" smd rect
+		(at -3.65 1.05)
+		(size 1 0.8)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "a3043f3d-600a-441c-bc5a-4e2f2a9e2a8e")
+	)
+	(pad "" smd rect
+		(at 3.65 -1.05)
+		(size 1 0.8)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "dc0c8192-970d-41a1-acfa-1fa7446812f1")
+	)
+	(pad "" smd rect
+		(at 3.65 1.05)
+		(size 1 0.8)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "2e020f4c-8c4b-41a2-8f29-bb95dd16829d")
+	)
+	(pad "" np_thru_hole circle
+		(at -1.5 0)
+		(size 0.9 0.9)
+		(drill 0.9)
+		(layers "*.Cu" "*.Mask")
+		(uuid "d5856486-f515-421c-a5a8-38cbde977a57")
+	)
+	(pad "" np_thru_hole circle
+		(at 1.5 0)
+		(size 0.9 0.9)
+		(drill 0.9)
+		(layers "*.Cu" "*.Mask")
+		(uuid "113a612f-68ed-4424-8278-2c6fbb2f3d64")
+	)
+	(model "${KIPRJMOD}/lib/3d/EG1215AA.stp"
+		(offset
+			(xyz 0 0 0.7)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 90)
+		)
+	)
+	(embedded_fonts no)
+)
