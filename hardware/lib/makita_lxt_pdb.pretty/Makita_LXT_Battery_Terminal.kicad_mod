@@ -103,6 +103,7 @@
 		(layers "*.Cu" "*.Mask")
 		(remove_unused_layers no)
 		(roundrect_rratio 0.1)
+		(zone_connect 2)
 		(uuid "43960705-e180-4a9a-bc5e-7c775cc07ef0")
 	)
 	(pad "1" thru_hole roundrect
@@ -112,6 +113,7 @@
 		(layers "*.Cu" "*.Mask")
 		(remove_unused_layers no)
 		(roundrect_rratio 0.1)
+		(zone_connect 2)
 		(uuid "b2f11d0f-e6b0-45e9-bd45-866236f6b65d")
 	)
 	(pad "1" thru_hole roundrect
@@ -121,6 +123,7 @@
 		(layers "*.Cu" "*.Mask")
 		(remove_unused_layers no)
 		(roundrect_rratio 0.1)
+		(zone_connect 2)
 		(uuid "8fe4c1fd-ee06-4d1e-9c9f-21852ff79bee")
 	)
 	(pad "1" thru_hole roundrect
@@ -130,18 +133,21 @@
 		(layers "*.Cu" "*.Mask")
 		(remove_unused_layers no)
 		(roundrect_rratio 0.1)
+		(zone_connect 2)
 		(uuid "808b5a5d-468c-4b82-858f-ab65edf6ee58")
 	)
 	(pad "1" smd rect
 		(at 0 0.25)
 		(size 3 20.5)
 		(layers "F.Cu" "F.Mask")
+		(zone_connect 2)
 		(uuid "c56e8867-6e5f-4b81-9f0f-fd026aacab35")
 	)
 	(pad "1" smd rect
 		(at 0 0.25)
 		(size 3 20.5)
 		(layers "B.Cu" "B.Mask")
+		(zone_connect 2)
 		(uuid "1811ff21-f2e9-4c91-90b3-7ba6df65bd71")
 	)
 	(model "${KIPRJMOD}/lib/3d/Makita_LXT_Battery_Terminal.step"

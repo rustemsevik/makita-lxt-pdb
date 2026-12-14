@@ -14,7 +14,7 @@ and will also carry the on-board DC/DC converters.
 | Protection (TPS12120-Q1 high-side switch) | `hardware/sheets/protection.kicad_sch` | Schematic done |
 | 100W USB-C PD output (MPQ4242B) | `hardware/sheets/usb_pd.kicad_sch` | Schematic done |
 | 5V 5A buck output (AP64500Q) | `hardware/sheets/5v5a.kicad_sch` | Schematic done |
-| Other DC/DC converters | — | Not started |
+| 12V 20A buck output (LM25139-Q1) | `hardware/sheets/12v20a.kicad_sch` | Schematic draft |
 | PCB layout | `hardware/makita_lxt_pdb.kicad_pcb` | Not started |
 
 ## Block diagram
@@ -23,7 +23,8 @@ and will also carry the on-board DC/DC converters.
  Makita LXT pack        Protection (TPS12120-Q1)                 Outputs
  J1 BAT+ ──VBAT──► [ UVLO ─ precharge (Q103) ─ main FET (Q101) ] ──VOUT──► J3/J4 XT30 (loads)
  J2 BAT- ──GND                      │                             ├──────► 100W USB-C PD (MPQ4242B)
-                                    │                             └──────► 5V 5A buck (AP64500Q) ─► J301 XT30
+                                    │                             ├──────► 5V 5A buck (AP64500Q) ─► J301 XT30
+                                    │                             └──────► 12V 20A buck (LM25139-Q1) ─► J401/J402 XT30
                                     └─ EN_LOADS ──────────────────────────► converter EN pins
 ```
 
@@ -36,7 +37,7 @@ and will also carry the on-board DC/DC converters.
 | Short circuit | 80 A, off within 5 µs |
 | Overtemperature | ~100 °C at the main FET (NTC) |
 | Fault behaviour | latch-off, reset with SW101 off → on |
-| Precharge | small FET Q103 charges output caps at ~70 V/s, then Q101 takes over when load > 0.2 A |
+| Precharge | small FET Q103 charges output caps at ~45 V/s (~0.5 s to 21 V), then Q101 takes over when load > 0.2 A |
 | Load enable | EN_LOADS keeps converters off until precharge is done |
 | Storage switch | SW101 off = controller shutdown, µA-level battery drain |
 | Indicator | green LED on = VOUT present |

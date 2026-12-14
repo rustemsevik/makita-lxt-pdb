@@ -3746,7 +3746,7 @@
 					)
 				)
 				(pin input line
-					(at 17.78 26.67 180)
+					(at 17.78 11.43 180)
 					(length 5.08)
 					(name "CS1-"
 						(effects
@@ -3764,7 +3764,7 @@
 					)
 				)
 				(pin input line
-					(at 17.78 19.05 180)
+					(at 17.78 26.67 180)
 					(length 5.08)
 					(name "DRN"
 						(effects
@@ -4236,6 +4236,18 @@
 		(uuid "f920f20b-b7fe-494e-ae2f-c7217bb027e2")
 	)
 	(junction
+		(at 173.99 146.05)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "4b1bf622-8f08-482e-b731-2cfea1c44610")
+	)
+	(junction
+		(at 191.77 146.05)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "ec933c46-7855-4c20-b68c-e944e9ff7c46")
+	)
+	(junction
 		(at 247.65 82.55)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -4252,12 +4264,6 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "056ecee0-bf41-4d6a-8127-402e518be4c4")
-	)
-	(junction
-		(at 191.77 146.05)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "08aa435c-d6c7-4b35-b9d5-5fe4c50451a6")
 	)
 	(junction
 		(at 59.69 82.55)
@@ -4314,12 +4320,6 @@
 		(uuid "2e1fe432-dd1c-4479-94f2-ea8898d3967c")
 	)
 	(junction
-		(at 173.99 146.05)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "426b5f42-94dd-4df6-9c24-9202daf3d397")
-	)
-	(junction
 		(at 199.39 82.55)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -4360,12 +4360,6 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "53ed95a8-10ad-44a9-84d5-37e818f6c529")
-	)
-	(junction
-		(at 191.77 153.67)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "5435aed9-9277-4a0d-8c4a-805a4a0bbe25")
 	)
 	(junction
 		(at 57.15 146.05)
@@ -4440,12 +4434,6 @@
 		(uuid "c13110a4-f130-4937-8bd9-4bfa38467c17")
 	)
 	(junction
-		(at 173.99 153.67)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "c39b66be-937d-4380-bab2-451d6650fe0e")
-	)
-	(junction
 		(at 212.09 52.07)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -4500,6 +4488,116 @@
 	(no_connect
 		(at 135.89 168.91)
 		(uuid "f3a5ad9b-2b72-40b9-a78e-b0bc651f90d9")
+	)
+	(wire
+		(pts
+			(xy 191.77 146.05) (xy 191.77 161.29)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0f907bd4-d24a-4edf-b6e8-df1575e5796a")
+	)
+	(wire
+		(pts
+			(xy 181.61 161.29) (xy 191.77 161.29)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "667a2219-9cf4-4072-a98e-1e12b498fe97")
+	)
+	(wire
+		(pts
+			(xy 171.45 161.29) (xy 176.53 161.29)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "77e21816-d36d-4102-b6b4-a15d51fb315f")
+	)
+	(wire
+		(pts
+			(xy 173.99 156.21) (xy 173.99 154.94)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a6f6ad78-4dd4-49cf-8d2d-34e899f1229c")
+	)
+	(wire
+		(pts
+			(xy 173.99 146.05) (xy 173.99 149.86)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "587c8965-1d6d-451c-9443-a8e002c1aa75")
+	)
+	(wire
+		(pts
+			(xy 173.99 144.78) (xy 173.99 146.05)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6612f58c-62c4-4dcf-813d-0f1805fc83c2")
+	)
+	(wire
+		(pts
+			(xy 181.61 146.05) (xy 191.77 146.05)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4018d191-a955-409a-9ab7-1ba6a22b055d")
+	)
+	(wire
+		(pts
+			(xy 173.99 146.05) (xy 176.53 146.05)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a9c101e7-aee6-4ede-9b74-7bcbbdc197b5")
+	)
+	(wire
+		(pts
+			(xy 171.45 146.05) (xy 173.99 146.05)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "784f0f64-ff8b-41de-86f3-ba155de015a2")
+	)
+	(wire
+		(pts
+			(xy 199.39 82.55) (xy 199.39 168.91)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "76cbe0b9-de64-4219-9653-d472334e26ce")
+	)
+	(wire
+		(pts
+			(xy 191.77 85.09) (xy 191.77 146.05)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "efb4ece9-0d96-4767-b2e4-3b1f362c5b9b")
 	)
 	(wire
 		(pts
@@ -4613,7 +4711,7 @@
 	)
 	(wire
 		(pts
-			(xy 190.5 168.91) (xy 191.77 168.91)
+			(xy 190.5 168.91) (xy 199.39 168.91)
 		)
 		(stroke
 			(width 0)
@@ -4653,16 +4751,6 @@
 	)
 	(wire
 		(pts
-			(xy 173.99 153.67) (xy 173.99 157.48)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "17b60ab2-9ffb-4fd2-bccd-110dd29d9ea4")
-	)
-	(wire
-		(pts
 			(xy 280.67 153.67) (xy 283.21 153.67)
 		)
 		(stroke
@@ -4690,16 +4778,6 @@
 			(type default)
 		)
 		(uuid "19664443-b485-456c-85e7-99e1baab4c74")
-	)
-	(wire
-		(pts
-			(xy 173.99 163.83) (xy 173.99 162.56)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "1b24487f-a529-4262-8dba-652602ca96b1")
 	)
 	(wire
 		(pts
@@ -4810,16 +4888,6 @@
 			(type default)
 		)
 		(uuid "2db37c82-46eb-40b2-86d4-669052876513")
-	)
-	(wire
-		(pts
-			(xy 191.77 153.67) (xy 191.77 168.91)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "2e8626ca-d163-4de3-a5d7-8a4d2ecb3ebc")
 	)
 	(wire
 		(pts
@@ -5073,16 +5141,6 @@
 	)
 	(wire
 		(pts
-			(xy 191.77 85.09) (xy 191.77 146.05)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "63a1752f-d2f6-4061-abb3-34fdab62912b")
-	)
-	(wire
-		(pts
 			(xy 217.17 62.23) (xy 219.71 62.23)
 		)
 		(stroke
@@ -5090,16 +5148,6 @@
 			(type default)
 		)
 		(uuid "64149690-a5a8-43dd-8296-543f6faf4b04")
-	)
-	(wire
-		(pts
-			(xy 173.99 153.67) (xy 176.53 153.67)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "64b1b649-55d8-40c8-8042-5aa11a1a6e05")
 	)
 	(wire
 		(pts
@@ -5220,26 +5268,6 @@
 			(type default)
 		)
 		(uuid "817433e1-ce63-46a6-a3ae-c27400b505d5")
-	)
-	(wire
-		(pts
-			(xy 173.99 144.78) (xy 173.99 146.05)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "84e5855b-4d2c-48e9-a231-1d6dcffb028b")
-	)
-	(wire
-		(pts
-			(xy 171.45 153.67) (xy 173.99 153.67)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "872a2f05-b9d7-405a-a74e-63dc877d38f6")
 	)
 	(wire
 		(pts
@@ -5383,16 +5411,6 @@
 	)
 	(wire
 		(pts
-			(xy 171.45 146.05) (xy 173.99 146.05)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "a4915d51-d724-451e-a40f-298a7956d2fa")
-	)
-	(wire
-		(pts
 			(xy 128.27 153.67) (xy 135.89 153.67)
 		)
 		(stroke
@@ -5493,16 +5511,6 @@
 	)
 	(wire
 		(pts
-			(xy 173.99 146.05) (xy 176.53 146.05)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "af1d5339-c52c-4f2d-a96d-20d88a24bb3b")
-	)
-	(wire
-		(pts
 			(xy 171.45 138.43) (xy 173.99 138.43)
 		)
 		(stroke
@@ -5530,16 +5538,6 @@
 			(type default)
 		)
 		(uuid "b172bb4b-cd4a-4893-9a7a-db9ae9f52724")
-	)
-	(wire
-		(pts
-			(xy 191.77 146.05) (xy 191.77 153.67)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "b24e3980-e02e-4086-97ad-bccc49d95109")
 	)
 	(wire
 		(pts
@@ -5573,16 +5571,6 @@
 	)
 	(wire
 		(pts
-			(xy 181.61 153.67) (xy 191.77 153.67)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "b7bf004a-1d2d-4951-af2b-5c3d7feb63c9")
-	)
-	(wire
-		(pts
 			(xy 209.55 52.07) (xy 212.09 52.07)
 		)
 		(stroke
@@ -5610,16 +5598,6 @@
 			(type default)
 		)
 		(uuid "c1bad465-6b88-46c9-baeb-ed9c00679093")
-	)
-	(wire
-		(pts
-			(xy 181.61 146.05) (xy 191.77 146.05)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "c1f1e973-64ca-4741-9aca-d34ae10e9772")
 	)
 	(wire
 		(pts
@@ -6101,7 +6079,7 @@
 				)
 				(uuid "9c9a8332-adb3-47d3-bda6-181bfd8f2f54")
 			)
-			(table_cell "~70 V/s, full in 0.3-0.5 s"
+			(table_cell "~45 V/s, full in ~0.5 s"
 				(exclude_from_sim no)
 				(at 363 93.4 0)
 				(size 39 4.2)
@@ -8012,7 +7990,25 @@
 				(hide yes)
 			)
 		)
-		(property "Description" "X7R AEC-Q200"
+		(property "Description" "X7S AEC-Q200"
+			(at 105.41 95.25 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Manufacturer" "Murata"
+			(at 105.41 95.25 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "MPN" "GCJ32EC71H106KA01L"
 			(at 105.41 95.25 0)
 			(effects
 				(font
@@ -8054,7 +8050,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "51.1k 0.1%"
+		(property "Value" "51.1k 1%"
 			(at 44.45 152.4 0)
 			(effects
 				(font
@@ -8087,6 +8083,24 @@
 				(font
 					(size 1.27 1.27)
 				)
+			)
+		)
+		(property "Manufacturer" "Vishay Dale"
+			(at 57.15 151.13 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "MPN" "CRCW060351K1FKEA"
+			(at 57.15 151.13 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
 			)
 		)
 		(pin "1"
@@ -8218,6 +8232,24 @@
 		)
 		(property "Description" "LPM pull-down: stay in LPM; Q101 turns on by load wakeup or short detect"
 			(at 125.73 153.67 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Manufacturer" "Vishay Dale"
+			(at 125.73 153.67 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "MPN" "CRCW0603100KFKEA"
+			(at 125.73 153.67 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8827,6 +8859,24 @@
 				(hide yes)
 			)
 		)
+		(property "Manufacturer" "Vishay Dale"
+			(at 124.46 184.15 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "MPN" "CRCW060324K9FKEA"
+			(at 124.46 184.15 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(pin "1"
 			(uuid "985d3ceb-7219-47b3-8929-925a4606f393")
 		)
@@ -8860,7 +8910,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "47n"
+		(property "Value" "47n 25V"
 			(at 125.73 223.52 270)
 			(effects
 				(font
@@ -8889,6 +8939,24 @@
 		)
 		(property "Description" "CTMR"
 			(at 124.46 219.71 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Manufacturer" "Samsung Electro-Mechanics"
+			(at 124.46 219.71 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "MPN" "CL10B473KA8WPNC"
+			(at 124.46 219.71 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -9031,6 +9099,24 @@
 				(hide yes)
 			)
 		)
+		(property "Manufacturer" "Vishay Dale"
+			(at 316.23 151.13 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "MPN" "CRCW06031M00FKEA"
+			(at 316.23 151.13 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(pin "1"
 			(uuid "1eef5973-48be-4b8a-868b-12b877ec39d3")
 		)
@@ -9048,7 +9134,7 @@
 	)
 	(symbol
 		(lib_id "Device:R_Small")
-		(at 179.07 146.05 90)
+		(at 179.07 161.29 90)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -9056,7 +9142,7 @@
 		(dnp no)
 		(uuid "2feb40ce-cc5f-4a9a-8a8f-6b290679778a")
 		(property "Reference" "R105"
-			(at 172.72 148.59 270)
+			(at 172.72 163.83 270)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -9065,7 +9151,7 @@
 			)
 		)
 		(property "Value" "249"
-			(at 180.34 148.59 270)
+			(at 180.34 163.83 270)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -9074,7 +9160,7 @@
 			)
 		)
 		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
-			(at 179.07 146.05 0)
+			(at 179.07 161.29 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -9083,7 +9169,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 179.07 146.05 0)
+			(at 179.07 161.29 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -9092,7 +9178,25 @@
 			)
 		)
 		(property "Description" "RSETR 1%"
-			(at 179.07 146.05 0)
+			(at 179.07 161.29 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Manufacturer" "Vishay Dale"
+			(at 179.07 161.29 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "MPN" "CRCW0603249RFKEA"
+			(at 179.07 161.29 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -9357,7 +9461,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "100n"
+		(property "Value" "100n 50V"
 			(at 69.85 152.4 0)
 			(effects
 				(font
@@ -9392,6 +9496,24 @@
 				)
 			)
 		)
+		(property "Manufacturer" "Murata"
+			(at 67.31 151.13 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "MPN" "GCJ188R71H104KA12D"
+			(at 67.31 151.13 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(pin "1"
 			(uuid "c9d629bd-0eff-4400-ab65-6eb2b5b3654b")
 		)
@@ -9409,7 +9531,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 173.99 163.83 0)
+		(at 173.99 156.21 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom no)
@@ -9417,7 +9539,7 @@
 		(dnp no)
 		(uuid "36a9dc2f-bbe3-4ed9-84bd-e256f736c1de")
 		(property "Reference" "#PWR11"
-			(at 176.53 162.56 0)
+			(at 176.53 154.94 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -9427,7 +9549,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 176.53 165.1 0)
+			(at 176.53 157.48 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -9437,7 +9559,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 173.99 163.83 0)
+			(at 173.99 156.21 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -9446,7 +9568,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 173.99 163.83 0)
+			(at 173.99 156.21 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -9455,7 +9577,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 173.99 163.83 0)
+			(at 173.99 156.21 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -9521,6 +9643,24 @@
 		)
 		(property "Description" "Q104 base feed; 1M keeps post-UVLO drain ~13 uA"
 			(at 278.13 153.67 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Manufacturer" "Vishay Dale"
+			(at 278.13 153.67 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "MPN" "CRCW06031M00FKEA"
+			(at 278.13 153.67 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -9597,6 +9737,24 @@
 				(hide yes)
 			)
 		)
+		(property "Manufacturer" "Vishay Dale"
+			(at 179.07 130.81 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "MPN" "CRCW0603249RFKEA"
+			(at 179.07 130.81 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(pin "1"
 			(uuid "bd58eb58-e9e1-4d7f-8cf1-6f00a42d1ff4")
 		)
@@ -9630,7 +9788,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "2.2u 50V"
+		(property "Value" "2.2u 100V"
 			(at 235.458 70.866 0)
 			(effects
 				(font
@@ -9639,7 +9797,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_1210_3225Metric"
+		(property "Footprint" "Capacitor_SMD:C_1206_3216Metric"
 			(at 233.68 68.58 0)
 			(effects
 				(font
@@ -9657,7 +9815,25 @@
 				(hide yes)
 			)
 		)
-		(property "Description" "Cg: dV/dt = 100 uA/Cg ~ 70 V/s -> ~0.3 s precharge; 10 mF draws ~0.7 A. X7R AEC-Q200"
+		(property "Description" "Cg: dV/dt = 100 uA/Cg ~ 45 V/s -> ~0.46 s precharge to 21 V; 10 mF draws ~0.45 A. X7S AEC-Q200, 100 V (>= 2x the ~38 V peak: D103 charges Cg to VOUT - 0.7 V on a VOUT transient)"
+			(at 233.68 68.58 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Manufacturer" "Samsung Electro-Mechanics"
+			(at 233.68 68.58 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "MPN" "CL31Y225KCHVPJE"
 			(at 233.68 68.58 0)
 			(effects
 				(font
@@ -9849,7 +10025,7 @@
 	)
 	(symbol
 		(lib_id "Device:R_Small")
-		(at 179.07 153.67 90)
+		(at 179.07 146.05 90)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -9857,7 +10033,7 @@
 		(dnp no)
 		(uuid "4923ea8a-82f3-41ec-93bc-3b0257e4c0fc")
 		(property "Reference" "R122"
-			(at 175.26 156.21 270)
+			(at 175.26 148.59 270)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -9866,7 +10042,7 @@
 			)
 		)
 		(property "Value" "10"
-			(at 182.88 156.21 270)
+			(at 182.88 148.59 270)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -9875,7 +10051,7 @@
 			)
 		)
 		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
-			(at 179.07 153.67 0)
+			(at 179.07 146.05 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -9884,7 +10060,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 179.07 153.67 0)
+			(at 179.07 146.05 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -9893,7 +10069,25 @@
 			)
 		)
 		(property "Description" "RDRN 1% (DS 9.4 optional filter)"
-			(at 179.07 153.67 0)
+			(at 179.07 146.05 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Manufacturer" "Vishay Dale"
+			(at 179.07 146.05 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "MPN" "CRCW060310R0FKEA"
+			(at 179.07 146.05 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -9970,6 +10164,24 @@
 				(hide yes)
 			)
 		)
+		(property "Manufacturer" "Vishay Dale"
+			(at 328.93 214.63 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "MPN" "CRCW06038K20FKEA"
+			(at 328.93 214.63 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(pin "1"
 			(uuid "1649c351-51ef-4491-90b6-4d2ea3df1b9c")
 		)
@@ -10012,7 +10224,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Package_TO_SOT_SMD:LFPAK56"
+		(property "Footprint" "makita_lxt_pdb:BUK7Y12-40E"
 			(at 219.71 54.61 0)
 			(effects
 				(font
@@ -10289,6 +10501,24 @@
 				(hide yes)
 			)
 		)
+		(property "Manufacturer" "Vishay Dale"
+			(at 124.46 214.63 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "MPN" "CRCW0603100KFKEA"
+			(at 124.46 214.63 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(pin "1"
 			(uuid "ecd6d246-988a-4425-b6c1-78b433a60fcd")
 		)
@@ -10497,6 +10727,24 @@
 				(hide yes)
 			)
 		)
+		(property "Manufacturer" "Vishay Dale"
+			(at 344.17 153.67 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "MPN" "CRCW06031M00FKEA"
+			(at 344.17 153.67 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(pin "1"
 			(uuid "1bb909ee-290e-4b1c-af5f-38f73716942f")
 		)
@@ -10557,7 +10805,25 @@
 				(hide yes)
 			)
 		)
-		(property "Description" "X7R AEC-Q200"
+		(property "Description" "X7S AEC-Q200"
+			(at 80.01 95.25 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Manufacturer" "Murata"
+			(at 80.01 95.25 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "MPN" "GCJ32EC71H106KA01L"
 			(at 80.01 95.25 0)
 			(effects
 				(font
@@ -10628,6 +10894,24 @@
 		)
 		(property "Description" "RITMPO 1%: OT trip ~100 C at NTC (RNTC 988 R @ 100 C, B25/85 3434 K)"
 			(at 124.46 191.77 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Manufacturer" "Vishay Dale"
+			(at 124.46 191.77 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "MPN" "CRCW06035K11FKEA"
+			(at 124.46 191.77 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -10834,7 +11118,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Diode_SMD:D_SMC"
+		(property "Footprint" "makita_lxt_pdb:SZ1SMC"
 			(at 247.65 95.25 0)
 			(effects
 				(font
@@ -10948,6 +11232,24 @@
 				(hide yes)
 			)
 		)
+		(property "Manufacturer" "Vishay Dale"
+			(at 179.07 168.91 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "MPN" "CRCW0603330RFKEA"
+			(at 179.07 168.91 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(pin "1"
 			(uuid "7189ebd7-6efd-4858-8f95-602871fb2a94")
 		)
@@ -10981,7 +11283,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "634k 0.1%"
+		(property "Value" "634k 1%"
 			(at 44.45 143.51 0)
 			(effects
 				(font
@@ -11014,6 +11316,24 @@
 				(font
 					(size 1.27 1.27)
 				)
+			)
+		)
+		(property "Manufacturer" "Panasonic"
+			(at 57.15 142.24 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "MPN" "ERJ-3EKF6343V"
+			(at 57.15 142.24 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
 			)
 		)
 		(pin "1"
@@ -11187,7 +11507,7 @@
 	)
 	(symbol
 		(lib_id "Device:C_Small")
-		(at 173.99 160.02 0)
+		(at 173.99 152.4 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -11195,7 +11515,7 @@
 		(dnp no)
 		(uuid "790cbd07-58ce-467b-ac0d-a6e8f6ce1105")
 		(property "Reference" "C115"
-			(at 176.276 162.814 0)
+			(at 176.276 155.194 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -11204,7 +11524,7 @@
 			)
 		)
 		(property "Value" "100n 50V"
-			(at 176.276 160.274 0)
+			(at 176.276 152.654 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -11213,7 +11533,7 @@
 			)
 		)
 		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
-			(at 173.99 160.02 0)
+			(at 173.99 152.4 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -11222,7 +11542,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 173.99 160.02 0)
+			(at 173.99 152.4 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -11231,7 +11551,25 @@
 			)
 		)
 		(property "Description" "CDRN X7R (DS 9.4), at DRN pin"
-			(at 173.99 160.02 0)
+			(at 173.99 152.4 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Manufacturer" "Murata"
+			(at 173.99 152.4 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "MPN" "GCJ188R71H104KA12D"
+			(at 173.99 152.4 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -11281,7 +11619,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "makita_lxt_pdb:EG1215AA"
+		(property "Footprint" "makita_lxt_pdb:EG1206A"
 			(at 57.15 128.27 0)
 			(effects
 				(font
@@ -11290,7 +11628,7 @@
 				(hide yes)
 			)
 		)
-		(property "Datasheet" "https://configured-product-images.s3.amazonaws.com/Datasheets/EG1215.pdf"
+		(property "Datasheet" "https://configured-product-images.s3.amazonaws.com/2D/specs/EG1206A.pdf"
 			(at 57.15 128.27 0)
 			(effects
 				(font
@@ -11299,7 +11637,7 @@
 				(hide yes)
 			)
 		)
-		(property "Description" "Storage/off switch, carries ~8 mA (LED rail + EN divider + INP), signal level only. EG1215AA SPDT right-angle, 25 mA @ 24 VDC; only contacts 1-2 used (pos. 1 = ON), pin 3 unconnected"
+		(property "Description" "Storage/off switch, carries < 0.1 mA (EN divider + INP + Q104), signal level only. EG1206A SPDT right-angle THT, 6 mm actuator for access through the enclosure wall, 0.2 A @ 30 VDC; footprint pads 1-2 used, pad 3 unconnected; footprint swaps pins 1 and 3 vs the datasheet (pad 1 = datasheet pin 3, at the +X end), so ON = actuator slid toward the pad 1 end"
 			(at 57.15 128.27 0)
 			(effects
 				(font
@@ -11317,7 +11655,7 @@
 				(hide yes)
 			)
 		)
-		(property "MPN" "EG1215AA"
+		(property "MPN" "EG1206A"
 			(at 57.15 128.27 0)
 			(effects
 				(font
@@ -11589,7 +11927,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Package_TO_SOT_SMD:TO-277A"
+		(property "Footprint" "makita_lxt_pdb:SS10P4"
 			(at 232.41 95.25 0)
 			(effects
 				(font
@@ -11670,7 +12008,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "1u 25V"
+		(property "Value" "1u 50V"
 			(at 179.07 190.5 0)
 			(effects
 				(font
@@ -11679,7 +12017,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
 			(at 176.53 187.96 0)
 			(effects
 				(font
@@ -11698,6 +12036,24 @@
 			)
 		)
 		(property "Description" "CBST X7R, tight to BST/SRC (>= Qg(Q101) / 1 V)"
+			(at 176.53 187.96 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Manufacturer" "TDK"
+			(at 176.53 187.96 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "MPN" "CGA3E3X7R1H105K080AB"
 			(at 176.53 187.96 0)
 			(effects
 				(font
@@ -11842,6 +12198,24 @@
 				(hide yes)
 			)
 		)
+		(property "Manufacturer" "Murata"
+			(at 232.41 130.81 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "MPN" "GCJ188R71H104KA12D"
+			(at 232.41 130.81 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(pin "1"
 			(uuid "13a84453-ca0a-4e0a-b758-42f9ef6851c0")
 		)
@@ -11904,6 +12278,24 @@
 		)
 		(property "Description" "INP high (only used in active mode)"
 			(at 125.73 138.43 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Manufacturer" "Vishay Dale"
+			(at 125.73 138.43 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "MPN" "CRCW0603100KFKEA"
+			(at 125.73 138.43 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -12047,6 +12439,24 @@
 				(hide yes)
 			)
 		)
+		(property "Manufacturer" "Vishay Dale"
+			(at 124.46 207.01 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "MPN" "CRCW06039K76FKEA"
+			(at 124.46 207.01 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(pin "1"
 			(uuid "a15c4e3a-0747-4865-b5a1-c1806b6e4e3a")
 		)
@@ -12080,7 +12490,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "3.3u"
+		(property "Value" "3.3u 25V"
 			(at 125.73 196.85 270)
 			(effects
 				(font
@@ -12107,7 +12517,25 @@
 				(hide yes)
 			)
 		)
-		(property "Description" "CI2t 10 V X7R: tOC_MIN ~ 0.23 s at 72 A (I2t ~ 1200 A2s)"
+		(property "Description" "CI2t 25 V X7R ±10% AEC-Q200: tOC_MIN ~ 0.23 s at 72 A (I2t ~ 1200 A2s)"
+			(at 124.46 199.39 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Manufacturer" "TDK"
+			(at 124.46 199.39 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "MPN" "CGA4J1X7R1E335K125AC"
 			(at 124.46 199.39 0)
 			(effects
 				(font
@@ -12185,6 +12613,24 @@
 				(hide yes)
 			)
 		)
+		(property "Manufacturer" "Vishay Dale"
+			(at 212.09 100.33 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "MPN" "CRCW06030000Z0EA"
+			(at 212.09 100.33 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(pin "1"
 			(uuid "18f381cc-53c3-4802-9ae2-f493b0250a17")
 		)
@@ -12245,7 +12691,25 @@
 				(hide yes)
 			)
 		)
-		(property "Description" "X7R AEC-Q200"
+		(property "Description" "X7S AEC-Q200"
+			(at 92.71 95.25 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Manufacturer" "Murata"
+			(at 92.71 95.25 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "MPN" "GCJ32EC71H106KA01L"
 			(at 92.71 95.25 0)
 			(effects
 				(font
@@ -12441,7 +12905,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "1n"
+		(property "Value" "1n 100V C0G"
 			(at 176.53 144.145 0)
 			(effects
 				(font
@@ -12468,7 +12932,25 @@
 				(hide yes)
 			)
 		)
-		(property "Description" "CISCP C0G placeholder (DS 9.4): ISCP to CS1-, fit only on nuisance SCP trips"
+		(property "Description" "CISCP 100 V C0G ±5% AEC-Q200 placeholder (DS 9.4, Fig 9-19): ISCP to DRN (SCP comparator inputs), fit only on nuisance SCP trips"
+			(at 173.99 142.24 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Manufacturer" "Murata"
+			(at 173.99 142.24 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "MPN" "GCM1885C2A102JA16D"
 			(at 173.99 142.24 0)
 			(effects
 				(font
@@ -12546,6 +13028,24 @@
 				(hide yes)
 			)
 		)
+		(property "Manufacturer" "Vishay Dale"
+			(at 227.33 62.23 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "MPN" "CRCW0603330RFKEA"
+			(at 227.33 62.23 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(pin "1"
 			(uuid "deaebc1e-e336-4980-896c-69ee1cced877")
 		)
@@ -12607,6 +13107,24 @@
 			)
 		)
 		(property "Description" "RVS (DS 9.4)"
+			(at 132.08 97.79 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Manufacturer" "Vishay Dale"
+			(at 132.08 97.79 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "MPN" "CRCW0603100RFKEA"
 			(at 132.08 97.79 0)
 			(effects
 				(font
@@ -12885,6 +13403,24 @@
 				(hide yes)
 			)
 		)
+		(property "Manufacturer" "Vishay Dale"
+			(at 179.07 138.43 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "MPN" "CRCW06031K54FKEA"
+			(at 179.07 138.43 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(pin "1"
 			(uuid "d6f559a8-75b9-4095-9f7c-0cda12a52a21")
 		)
@@ -12910,7 +13446,7 @@
 		(dnp no)
 		(uuid "ee6a1840-c8dc-4035-b106-9dab3e210e0c")
 		(property "Reference" "C114"
-			(at 109.22 128.27 270)
+			(at 118.364 126.238 270)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -12918,7 +13454,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "100n"
+		(property "Value" "100n 50V"
 			(at 118.11 128.27 270)
 			(effects
 				(font
@@ -12927,7 +13463,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
 			(at 125.73 130.81 0)
 			(effects
 				(font
@@ -12945,7 +13481,25 @@
 				(hide yes)
 			)
 		)
-		(property "Description" "CVS 50 V, >= 22 nF"
+		(property "Description" "CVS 50 V X7R ±10% AEC-Q200, >= 22 nF (~50 nF left at 21 V DC bias)"
+			(at 125.73 130.81 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Manufacturer" "Murata"
+			(at 125.73 130.81 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "MPN" "GCM155R71H104KE02J"
 			(at 125.73 130.81 0)
 			(effects
 				(font
@@ -12996,7 +13550,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
 			(at 328.93 151.13 0)
 			(effects
 				(font
@@ -13015,6 +13569,24 @@
 			)
 		)
 		(property "Description" "50 V X7R (node reaches SW_EN = 21 V); hold-off ~0.1 s after precharge ends (R120 x C112)"
+			(at 328.93 151.13 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Manufacturer" "Murata"
+			(at 328.93 151.13 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "MPN" "GCJ188R71H104KA12D"
 			(at 328.93 151.13 0)
 			(effects
 				(font
@@ -13132,7 +13704,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Diode_SMD:D_SMC"
+		(property "Footprint" "makita_lxt_pdb:SZ1SMC"
 			(at 67.31 95.25 0)
 			(effects
 				(font

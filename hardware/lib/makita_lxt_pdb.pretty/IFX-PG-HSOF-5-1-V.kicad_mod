@@ -90,57 +90,6 @@
 		(layer "F.Mask")
 		(uuid "a088e49e-1e36-4330-876f-98f971188787")
 	)
-	(fp_line
-		(start -4 -4)
-		(end 6 -4)
-		(stroke
-			(width 0.2)
-			(type solid)
-		)
-		(layer "F.SilkS")
-		(uuid "0096f8bf-6218-4355-a912-3c1cbb16db22")
-	)
-	(fp_line
-		(start -4 4)
-		(end -4 -4)
-		(stroke
-			(width 0.2)
-			(type solid)
-		)
-		(layer "F.SilkS")
-		(uuid "6df72199-799c-4e0b-be4d-7344a4377731")
-	)
-	(fp_line
-		(start 6 -4)
-		(end 6 4)
-		(stroke
-			(width 0.2)
-			(type solid)
-		)
-		(layer "F.SilkS")
-		(uuid "10bc23e4-c576-4431-9734-84f9a233f89b")
-	)
-	(fp_line
-		(start 6 4)
-		(end -4 4)
-		(stroke
-			(width 0.2)
-			(type solid)
-		)
-		(layer "F.SilkS")
-		(uuid "43c84ae6-7360-45de-8c89-4dfcc38b0463")
-	)
-	(fp_circle
-		(center -4.65 -2.75)
-		(end -4.525 -2.75)
-		(stroke
-			(width 0.25)
-			(type solid)
-		)
-		(fill no)
-		(layer "F.SilkS")
-		(uuid "328e8117-3534-4184-ad61-154fd15835b3")
-	)
 	(fp_poly
 		(pts
 			(xy -1.833 -2.395) (xy -3.493 -2.395) (xy -3.493 -3.105) (xy -1.833 -3.105)
@@ -298,46 +247,6 @@
 		(uuid "49860eb5-5b41-4466-a0c5-4363ee48941a")
 	)
 	(fp_line
-		(start -4.5 -4.5)
-		(end 6.5 -4.5)
-		(stroke
-			(width 0.1)
-			(type solid)
-		)
-		(layer "F.CrtYd")
-		(uuid "921c45b5-2213-4219-8c6d-d1ddba5484b8")
-	)
-	(fp_line
-		(start -4.5 4.5)
-		(end -4.5 -4.5)
-		(stroke
-			(width 0.1)
-			(type solid)
-		)
-		(layer "F.CrtYd")
-		(uuid "a8c8e957-ff9e-4308-87b1-7bf62fc9e796")
-	)
-	(fp_line
-		(start 6.5 -4.5)
-		(end 6.5 4.5)
-		(stroke
-			(width 0.1)
-			(type solid)
-		)
-		(layer "F.CrtYd")
-		(uuid "d61a79b6-f853-42cd-aca6-e7992c69c79d")
-	)
-	(fp_line
-		(start 6.5 4.5)
-		(end -4.5 4.5)
-		(stroke
-			(width 0.1)
-			(type solid)
-		)
-		(layer "F.CrtYd")
-		(uuid "a4cb56a5-d776-4cc5-9a25-48d65ccbb856")
-	)
-	(fp_line
 		(start -2.338 -3.5)
 		(end 4.362 -3.5)
 		(stroke
@@ -401,6 +310,77 @@
 			(justify left bottom)
 		)
 	)
+	(fp_line
+		(start -3.85 -4.05)
+		(end 5.85 -4.05)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "d2ecd0a3-9466-4e0d-a063-897878fb4960")
+	)
+	(fp_line
+		(start 5.85 -4.05)
+		(end 5.85 4.05)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "88eff40e-b75b-4545-ad1b-c08b1f94175a")
+	)
+	(fp_line
+		(start 5.85 4.05)
+		(end -3.85 4.05)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "52f851d0-559d-4a2b-b30a-3f66b5aefd90")
+	)
+	(fp_line
+		(start -3.85 4.05)
+		(end -3.85 -4.05)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "35e592d6-2402-4e6c-b268-0495c78258e9")
+	)
+	(fp_line
+		(start -1.5 -3.9)
+		(end 5.6 -3.9)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "232cca5e-a09c-4428-95b3-d8d55e71a8cb")
+	)
+	(fp_line
+		(start -1.5 3.9)
+		(end 5.6 3.9)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "cca4c45b-138e-4b46-8174-63a02379d40a")
+	)
+	(fp_circle
+		(center -2.663 -3.9)
+		(end -2.513 -3.9)
+		(stroke
+			(width 0)
+			(type solid)
+		)
+		(fill yes)
+		(layer "F.SilkS")
+		(uuid "9ade5d01-5d71-4e1c-9077-3e9ac4ec01aa")
+	)
 	(pad "1" smd custom
 		(at -2.663 -2.75 180)
 		(size 1.75 0.8)
@@ -420,6 +400,7 @@
 				(fill yes)
 			)
 		)
+		(zone_connect 2)
 		(uuid "7ad67667-1af7-44c8-b5e5-a911822e0c21")
 	)
 	(pad "2" smd rect
@@ -428,6 +409,7 @@
 		(layers "F.Cu")
 		(solder_mask_margin 0.1016)
 		(thermal_bridge_angle 0)
+		(zone_connect 2)
 		(uuid "c41e6bf1-5f7b-4bc4-89ee-6b528623b3a3")
 	)
 	(pad "3" smd rect
@@ -436,6 +418,7 @@
 		(layers "F.Cu")
 		(solder_mask_margin 0.1016)
 		(thermal_bridge_angle 0)
+		(zone_connect 2)
 		(uuid "52d1dd4e-b706-471a-8786-c7e14f94c611")
 	)
 	(pad "4" smd rect
@@ -444,6 +427,7 @@
 		(layers "F.Cu")
 		(solder_mask_margin 0.1016)
 		(thermal_bridge_angle 0)
+		(zone_connect 2)
 		(uuid "5612b6f7-6a79-4cce-ac1a-64175cc00313")
 	)
 	(pad "5" smd rect
@@ -460,6 +444,7 @@
 		(layers "F.Cu")
 		(solder_mask_margin 0.1016)
 		(thermal_bridge_angle 0)
+		(zone_connect 2)
 		(uuid "fc0400a6-c1aa-4903-a2ad-cca8ea3bf422")
 	)
 	(model "${KIPRJMOD}/lib/3d/IAUAN04S7N004.stp"

@@ -110,6 +110,7 @@
 		(size 2.5 9)
 		(layers "F.Cu" "F.Mask" "F.Paste")
 		(roundrect_rratio 0.1)
+		(zone_connect 2)
 		(uuid "0b8f6a3e-6d0e-4c5b-9f1a-2a6c7c1d100a")
 	)
 	(pad "2" smd roundrect
@@ -117,6 +118,7 @@
 		(size 2.5 9)
 		(layers "F.Cu" "F.Mask" "F.Paste")
 		(roundrect_rratio 0.1)
+		(zone_connect 2)
 		(uuid "0b8f6a3e-6d0e-4c5b-9f1a-2a6c7c1d100b")
 	)
 	(zone

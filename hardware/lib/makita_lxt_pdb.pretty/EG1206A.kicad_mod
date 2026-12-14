@@ -1,0 +1,221 @@
+(footprint "EG1206A"
+	(version 20241229)
+	(generator "pcbnew")
+	(generator_version "9.0")
+	(layer "F.Cu")
+	(descr "E-Switch EG1206A THT right-angle SPDT slide switch (non-shorting), body 13.0 x 5.6 x 6.0 mm, actuator 3.5 x 2.5 mm, 6.0 mm out of the +Y face, centre 3.5 mm above PCB, travel 2.5 mm; land pattern per E-Switch drawing P040021 rev C, pins 1 and 3 swapped vs drawing (pin 1 at +X) (3x 0.8 mm holes at 3.0 mm pitch, 2x 0.7 x 2.2 mm leg slots at 12.5 mm)")
+	(tags "slide switch SPDT right angle side actuated THT E-Switch EG1206A")
+	(property "Reference" "REF**"
+		(at 0 -4.3 0)
+		(layer "F.SilkS")
+		(uuid "5f84da4e-0aa9-495b-b606-bf09e493d7f6")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "EG1206A"
+		(at 0 10.2 0)
+		(layer "F.Fab")
+		(uuid "84182380-ad56-4a33-8c14-28ff8dd30a32")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" "https://configured-product-images.s3.amazonaws.com/2D/specs/EG1206A.pdf"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "104533d2-c0f8-4128-8c72-d45bb1242708")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Description" "E-Switch EG1206A THT right-angle SPDT slide switch, 6 mm actuator"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "9252d1c2-7ddc-4858-8019-972fdb92be3b")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr through_hole)
+	(fp_rect
+		(start -6.5 -2.8)
+		(end 6.5 2.8)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.Fab")
+		(uuid "4eea17ca-50cf-4e19-aeb5-79392ad9833e")
+	)
+	(fp_rect
+		(start -2.95 2.8)
+		(end 0.55 8.8)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.Fab")
+		(uuid "4a84ea3a-5e9e-4f0f-9805-affe12292f36")
+	)
+	(fp_line
+		(start -6.6 -2.9)
+		(end 6.6 -2.9)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "f0a65f2a-5151-4c8d-870e-9f59e79e2355")
+	)
+	(fp_line
+		(start -6.6 2.9)
+		(end 6.6 2.9)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "378e6554-5ab7-431d-92ce-d4b166599bfb")
+	)
+	(fp_line
+		(start -6.6 -2.9)
+		(end -6.6 -1.85)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "8149f806-c550-47f5-b72c-dcd88b7d855a")
+	)
+	(fp_line
+		(start -6.6 1.85)
+		(end -6.6 2.9)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "648f5c00-5632-491e-a6b2-44f55d196fd2")
+	)
+	(fp_line
+		(start 6.6 -2.9)
+		(end 6.6 -1.85)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "52a7c58b-b4e4-4b0a-bb66-f547da786b9b")
+	)
+	(fp_line
+		(start 6.6 1.85)
+		(end 6.6 2.9)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "8908cd6b-87f4-4ae8-8802-b2ac45ea7c0c")
+	)
+	(fp_line
+		(start 2.4 -3.3)
+		(end 3.6 -3.3)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "1c5458f6-429c-4e98-b6ab-f731e8b9f6c3")
+	)
+	(fp_rect
+		(start -7.25 -3.05)
+		(end 7.25 9.05)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.CrtYd")
+		(uuid "c2658a39-b42d-415f-95fc-6cee6af4f403")
+	)
+	(fp_text user "${REFERENCE}"
+		(at 0 -1.6 0)
+		(layer "F.Fab")
+		(uuid "ef2ef7db-0ab0-46b6-8880-a5f160775c77")
+		(effects
+			(font
+				(size 0.8 0.8)
+				(thickness 0.12)
+			)
+		)
+	)
+	(pad "1" thru_hole rect
+		(at 3 0)
+		(size 1.6 1.6)
+		(drill 0.9)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "37a611be-3cca-4b18-bf22-9a15ca928fdf")
+	)
+	(pad "2" thru_hole circle
+		(at 0 0)
+		(size 1.6 1.6)
+		(drill 0.9)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "e79dacf5-ac5c-4745-b2dd-d6bc244ef341")
+	)
+	(pad "3" thru_hole circle
+		(at -3 0)
+		(size 1.6 1.6)
+		(drill 0.9)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "72b69c06-ec66-4415-959a-c9e5c5041048")
+	)
+	(pad "" thru_hole oval
+		(at -6.25 0)
+		(size 1.5 3.0)
+		(drill oval 0.8 2.3)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "c38020da-f60c-4719-a3dd-8c8a2442659f")
+	)
+	(pad "" thru_hole oval
+		(at 6.25 0)
+		(size 1.5 3.0)
+		(drill oval 0.8 2.3)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "0354d39d-1673-4f95-814c-6a6707075fa0")
+	)
+	(model "${KIPRJMOD}/lib/3d/EG1206A.wrl"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
+	(embedded_fonts no)
+)

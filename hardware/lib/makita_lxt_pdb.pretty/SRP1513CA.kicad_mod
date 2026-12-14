@@ -1,0 +1,136 @@
+(footprint "SRP1513CA"
+	(version 20241229)
+	(generator "pcbnew")
+	(generator_version "9.0")
+	(layer "F.Cu")
+	(descr "Bourns SRP1513CA power inductor (e.g. SRP1513CA-4R7M), body 15.5 (pad axis) x 16.5 x 12.7 mm, recommended layout per Bourns datasheet REV. 07/26: pads 4.5 x 15.0 mm, 6.0 mm gap, 15.0 mm outer span")
+	(tags "inductor Bourns SRP1513CA")
+	(property "Reference" "REF**"
+		(at 0 -9.5 0)
+		(layer "F.SilkS")
+		(uuid "c8a5a9d3-f081-414a-802e-ada1b6deac1d")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "SRP1513CA"
+		(at 0 9.5 0)
+		(layer "F.Fab")
+		(uuid "d0f423ac-ac93-40c8-a9d0-4caf198409b7")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" "https://www.bourns.com/docs/product-datasheets/srp1513ca.pdf"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "bde3ff01-033c-4b19-8865-7e0d731069b0")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Description" "Bourns SRP1513CA SMD power inductor"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "830203fb-6ed9-4618-b05d-ccd839c0b0e3")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr smd)
+	(fp_rect
+		(start -7.75 -8.25)
+		(end 7.75 8.25)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.Fab")
+		(uuid "e83f248c-cfae-4ee3-849a-3bc03df806d3")
+	)
+	(fp_line
+		(start -2.8 -8.4)
+		(end 2.8 -8.4)
+		(stroke
+			(width 0.15)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "6f82ec57-d55d-444e-9a83-46053a89e95e")
+	)
+	(fp_line
+		(start -2.8 8.4)
+		(end 2.8 8.4)
+		(stroke
+			(width 0.15)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "d9968d83-6781-406a-acc2-4fa1a99ec126")
+	)
+	(fp_rect
+		(start -8.0 -8.65)
+		(end 8.0 8.65)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.CrtYd")
+		(uuid "11c8ebfd-5933-4df0-952d-d77bd19af70c")
+	)
+	(fp_text user "${REFERENCE}"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(uuid "979c91e3-b43a-4320-a025-28193402258d")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(pad "1" smd roundrect
+		(at -5.25 0)
+		(size 4.5 15)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(roundrect_rratio 0.05)
+		(zone_connect 2)
+		(uuid "057e1c17-2f07-49bf-ac13-b625070c93e7")
+	)
+	(pad "2" smd roundrect
+		(at 5.25 0)
+		(size 4.5 15)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(roundrect_rratio 0.05)
+		(zone_connect 2)
+		(uuid "f002156b-360e-47c5-b36f-3c640d92683c")
+	)
+	(model "${KIPRJMOD}/lib/3d/SRP1513CA-4R7M.stp"
+		(offset
+			(xyz 0 0 2.86)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
+	(embedded_fonts no)
+)

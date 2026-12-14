@@ -152,6 +152,7 @@
 		(solder_mask_margin 0)
 		(solder_paste_margin -100)
 		(thermal_bridge_angle 0)
+		(zone_connect 2)
 		(uuid "327d6a3e-e28e-4ea1-be80-baa668e23aa0")
 	)
 	(pad "2" smd rect
@@ -161,6 +162,7 @@
 		(solder_mask_margin 0)
 		(solder_paste_margin -100)
 		(thermal_bridge_angle 0)
+		(zone_connect 2)
 		(uuid "b6f4f23d-d7e7-429b-8e25-96e2f85a8a0a")
 	)
 	(pad "3" smd rect
@@ -170,6 +172,7 @@
 		(solder_mask_margin 0)
 		(solder_paste_margin -100)
 		(thermal_bridge_angle 0)
+		(zone_connect 2)
 		(uuid "85496954-8a45-4003-ac71-28ece0f4a1c5")
 	)
 	(pad "4" smd rect
@@ -188,6 +191,7 @@
 		(solder_mask_margin 0)
 		(solder_paste_margin -100)
 		(thermal_bridge_angle 0)
+		(zone_connect 2)
 		(uuid "fa115b4b-2ddc-49b9-8ace-2b0426731531")
 	)
 	(pad "6" smd rect
@@ -197,6 +201,7 @@
 		(solder_mask_margin 0)
 		(solder_paste_margin -100)
 		(thermal_bridge_angle 0)
+		(zone_connect 2)
 		(uuid "f95a3b86-563a-44bc-8d71-94618c1ecbf3")
 	)
 	(pad "7" smd rect
@@ -206,6 +211,7 @@
 		(solder_mask_margin 0)
 		(solder_paste_margin -100)
 		(thermal_bridge_angle 0)
+		(zone_connect 2)
 		(uuid "f2f7a2e6-e67d-4383-881d-44989bfd8211")
 	)
 	(pad "8" smd rect
@@ -215,6 +221,7 @@
 		(solder_mask_margin 0)
 		(solder_paste_margin -100)
 		(thermal_bridge_angle 0)
+		(zone_connect 2)
 		(uuid "97713942-cf20-4c70-87a2-c211b2eb1c97")
 	)
 	(pad "9" smd rect
@@ -224,6 +231,7 @@
 		(solder_mask_margin 0)
 		(solder_paste_margin -100)
 		(thermal_bridge_angle 0)
+		(zone_connect 2)
 		(uuid "040edede-e803-4713-bdc1-08f514cba693")
 	)
 	(zone

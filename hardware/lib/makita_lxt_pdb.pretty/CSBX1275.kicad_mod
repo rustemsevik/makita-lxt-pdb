@@ -150,6 +150,7 @@
 		(size 5 4.5)
 		(layers "F.Cu" "F.Mask" "F.Paste")
 		(roundrect_rratio 0.05)
+		(zone_connect 2)
 		(uuid "49cfc37d-11e2-4a2b-8d8c-a43d223dc087")
 	)
 	(pad "2" smd roundrect
@@ -157,6 +158,7 @@
 		(size 5 4.5)
 		(layers "F.Cu" "F.Mask" "F.Paste")
 		(roundrect_rratio 0.05)
+		(zone_connect 2)
 		(uuid "fb12d350-0a49-400e-a2fe-92f99938349d")
 	)
 	(model "${KIPRJMOD}/lib/3d/CSBX1275-4R7M.stp"

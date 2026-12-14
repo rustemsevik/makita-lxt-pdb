@@ -424,6 +424,7 @@
 		(layers "*.Cu" "*.Mask")
 		(remove_unused_layers no)
 		(roundrect_rratio 0.22)
+		(zone_connect 2)
 		(uuid "571f3cb6-f888-4d95-8d81-b0437fe7a050")
 	)
 	(pad "2" thru_hole circle
@@ -432,6 +433,7 @@
 		(drill 1.9)
 		(layers "*.Cu" "*.Mask")
 		(remove_unused_layers no)
+		(zone_connect 2)
 		(uuid "1cae0270-809d-4f73-be8e-9e5dcaa1e347")
 	)
 	(embedded_fonts no)
