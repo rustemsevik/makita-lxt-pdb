@@ -7675,6 +7675,26 @@
 			)
 		)
 	)
+	(label "SHUNT_P"
+		(at 186.69 100.33 90)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "649ff491-58e2-4914-8e0b-1447c20eb928")
+	)
+	(label "SHUNT_N"
+		(at 191.77 100.33 90)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "735e0139-102f-480e-96af-86c04322d2ea")
+	)
 	(label "FLT"
 		(at 313.69 227.33 270)
 		(effects
