@@ -22,3 +22,6 @@ datasheets/
 Thumbs.db
 .vscode/
 .idea/
+
+# Personal schematic style guide, not part of the project
+sematik_stil_rehberi.md

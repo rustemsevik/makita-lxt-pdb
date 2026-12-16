@@ -48,5 +48,5 @@ Details: [`docs/protection/design_report.pdf`](docs/protection/design_report.pdf
 
 ## Opening the project
 
-Open `hardware/makita_lxt_pdb.kicad_pro` with **KiCad 9**. The symbol and footprint libraries are
+Open `hardware/makita_lxt_pdb.kicad_pro` with **KiCad 10**. The symbol and footprint libraries are
 project-local (`hardware/lib/`), no extra setup needed.
