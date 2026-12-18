@@ -6780,7 +6780,7 @@
 		(exclude_from_sim no)
 		(in_bom no)
 		(on_board yes)
-		(in_pos_files yes)
+		(in_pos_files no)
 		(dnp no)
 		(uuid "8f6038ca-06d7-4655-822a-c5ee31edc69c")
 		(property "Reference" "TP302"

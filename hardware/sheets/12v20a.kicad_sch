@@ -7279,7 +7279,7 @@
 		(exclude_from_sim no)
 		(in_bom no)
 		(on_board yes)
-		(in_pos_files yes)
+		(in_pos_files no)
 		(dnp no)
 		(uuid "74be9f84-9690-49d4-92c6-a87cec5f47e6")
 		(property "Reference" "TP401"

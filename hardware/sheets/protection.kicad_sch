@@ -9045,7 +9045,7 @@
 		(exclude_from_sim no)
 		(in_bom no)
 		(on_board yes)
-		(in_pos_files yes)
+		(in_pos_files no)
 		(dnp no)
 		(uuid "1fc77520-39d8-4a61-830a-7cce2b82c243")
 		(property "Reference" "TP102"
@@ -9541,7 +9541,7 @@
 		(exclude_from_sim no)
 		(in_bom no)
 		(on_board yes)
-		(in_pos_files yes)
+		(in_pos_files no)
 		(dnp no)
 		(uuid "2ba14a0c-1c69-4b0f-b794-3c933a5ce725")
 		(property "Reference" "TP101"
